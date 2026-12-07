@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://bogart-workshop.duckdns.org/</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/checkprogress.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/budgetsum.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/cardsheet.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/lenconv.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/loglevels.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/runcount.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/tidylines.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/csvbench.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/mdkit.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/tabletools.html</loc></url>
