@@ -5,3 +5,9 @@
 Reads a Markdown-style checklist and prints each task with its state plus a done/total percentage. Helps anyone tracking to-do lists in plain text; set mode=open to show only unfinished tasks.
 
 Free - [Get it on Polar](https://buy.polar.sh/polar_cl_lhAIAccQ4HIze053veLtFTUYgt8O4SKsm7Tj04cb6Sm)
+
+### Budget Summary
+
+Reads a simple category,amount CSV and totals spending per category, then shows income, total spent and balance. Helps anyone tracking a monthly budget, with an optional per-category limit that flags overspending.
+
+Free - [Get it on Polar](https://buy.polar.sh/polar_cl_LnsANfsl9Z6ZohEDX1CXjU7vgKsmqPNNlHMWY1OJQR6)
