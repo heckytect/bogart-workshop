@@ -23,3 +23,9 @@ Six printable pages for planning a house move from first notice to first night: 
 A printable monthly budget template made for college students with irregular income, financial aid refunds, and tight spending. It includes income and expense trackers, a semester planning table, savings goals, and a prompt to help you adjust your plan. It helps first-time budgeters see where money 
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yn1pulKxSRODODA8py44Gj06n54CgjB6EZvja34CyyM)
+
+### ChatGPT Prompts to Align Resume With Job Description
+
+A pack of 12 ready-to-paste prompts that help you compare your resume with a job posting, find missing keywords, and rewrite bullets so they match what the employer asks for, without inventing experience. It helps job seekers, career changers and recent graduates who want a tailored resume for each 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_819Hi8SsakY4a03XwFxKkf1nh1IrTwgTx4L3F4XUGpz)
