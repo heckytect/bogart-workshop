@@ -11,3 +11,9 @@ Free - [Get it on Polar](https://buy.polar.sh/polar_cl_lhAIAccQ4HIze053veLtFTUYg
 Reads a simple category,amount CSV and totals spending per category, then shows income, total spent and balance. Helps anyone tracking a monthly budget, with an optional per-category limit that flags overspending.
 
 Free - [Get it on Polar](https://buy.polar.sh/polar_cl_LnsANfsl9Z6ZohEDX1CXjU7vgKsmqPNNlHMWY1OJQR6)
+
+### Cardsheet: flashcard list formatter
+
+Turns a two-column text file of terms and answers into a numbered question and answer study sheet. Students can flip the sides with a single option and bad lines are skipped and counted.
+
+Free - [Get it on Polar](https://buy.polar.sh/polar_cl_WzSFBz8oBJmFfcJKJFjvMlfoj0iWlptYE990G0m8CXy)
