@@ -17,3 +17,9 @@ Free - [Get it on Polar](https://buy.polar.sh/polar_cl_LnsANfsl9Z6ZohEDX1CXjU7vg
 Turns a two-column text file of terms and answers into a numbered question and answer study sheet. Students can flip the sides with a single option and bad lines are skipped and counted.
 
 Free - [Get it on Polar](https://buy.polar.sh/polar_cl_WzSFBz8oBJmFfcJKJFjvMlfoj0iWlptYE990G0m8CXy)
+
+### Length Unit Converter
+
+Reads lines of the form 'number unit' and converts each length to a target unit. Helps anyone cleaning up mixed metric and imperial measurements in a list.
+
+Free - [Get it on Polar](https://buy.polar.sh/polar_cl_xHzGyIZc58Ay0OKCyACNnGCzR5FfCVAdmFfG32rLAyc)
