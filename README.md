@@ -29,3 +29,9 @@ Free - [Get it on Polar](https://buy.polar.sh/polar_cl_xHzGyIZc58Ay0OKCyACNnGCzR
 Counts how many log lines exist per level (INFO, ERROR, WARN and so on) in a log file, or lists only the lines of one level with their line numbers. Helps anyone who needs a quick look at a log file.
 
 Free - [Get it on Polar](https://buy.polar.sh/polar_cl_1rMIgHmfYTpi3g5zV6ZZIX7dSX2go4WgBEsjS26am9u)
+
+### Runcount: collapse repeated lines with counts
+
+Collapses runs of identical consecutive lines into one line prefixed by the run length, like uniq -c. Helps anyone tidying logs or text files, with options to hide short runs or ignore case.
+
+Free - [Get it on Polar](https://buy.polar.sh/polar_cl_YTNEXULJApNTPY7zsW6CrDuWVN7wBN8n56rt44YLU3x)
