@@ -23,3 +23,9 @@ Free - [Get it on Polar](https://buy.polar.sh/polar_cl_WzSFBz8oBJmFfcJKJFjvMlfoj
 Reads lines of the form 'number unit' and converts each length to a target unit. Helps anyone cleaning up mixed metric and imperial measurements in a list.
 
 Free - [Get it on Polar](https://buy.polar.sh/polar_cl_xHzGyIZc58Ay0OKCyACNnGCzR5FfCVAdmFfG32rLAyc)
+
+### Log Level Counter and Filter
+
+Counts how many log lines exist per level (INFO, ERROR, WARN and so on) in a log file, or lists only the lines of one level with their line numbers. Helps anyone who needs a quick look at a log file.
+
+Free - [Get it on Polar](https://buy.polar.sh/polar_cl_1rMIgHmfYTpi3g5zV6ZZIX7dSX2go4WgBEsjS26am9u)
