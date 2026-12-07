@@ -35,3 +35,9 @@ Free - [Get it on Polar](https://buy.polar.sh/polar_cl_1rMIgHmfYTpi3g5zV6ZZIX7dS
 Collapses runs of identical consecutive lines into one line prefixed by the run length, like uniq -c. Helps anyone tidying logs or text files, with options to hide short runs or ignore case.
 
 Free - [Get it on Polar](https://buy.polar.sh/polar_cl_YTNEXULJApNTPY7zsW6CrDuWVN7wBN8n56rt44YLU3x)
+
+### Tidylines: Text Line Cleaner
+
+Cleans a text file by trimming lines, collapsing runs of spaces and tabs, stripping carriage returns, and dropping blank lines. Optionally lowercases lines and removes duplicates, which helps anyone tidying messy lists or exports.
+
+Free - [Get it on Polar](https://buy.polar.sh/polar_cl_92sw9WnGZCE5IbN0FvXpfroNfKndRjhLc84Rl3ZoJIi)
