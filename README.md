@@ -2,7 +2,7 @@
 
 ### Household Budget Printable Pack with Spreadsheet Files
 
-A set of six printable pages for running a household budget: income, bills, daily spending, a monthly plan against actual, savings and debt goals, and a month-end checklist. It helps families, couples and single people see where their money goes and plan the next month. Each table is also saved as a
+A pack of eight printable pages for running a household budget: monthly income, fixed bills, yearly and irregular costs, a plan against actual, a daily spending log, savings and debt goals, a month-end checklist and a year-at-a-glance sheet. It helps families, couples and single people see where the
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_cZkJQTFfavP5TUiPn6wZHohKYmNsGPD92rRed0OfHvQ)
 
