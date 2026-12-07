@@ -41,3 +41,9 @@ Free - [Get it on Polar](https://buy.polar.sh/polar_cl_YTNEXULJApNTPY7zsW6CrDuWV
 Cleans a text file by trimming lines, collapsing runs of spaces and tabs, stripping carriage returns, and dropping blank lines. Optionally lowercases lines and removes duplicates, which helps anyone tidying messy lists or exports.
 
 Free - [Get it on Polar](https://buy.polar.sh/polar_cl_92sw9WnGZCE5IbN0FvXpfroNfKndRjhLc84Rl3ZoJIi)
+
+### CSV Bench: Five awk Tools for Spreadsheet Exports
+
+CSV Bench is a set of five small awk tools for working with simple CSV exports from spreadsheets: pick columns, filter rows, drop duplicates, count values and total a column. It helps anyone who needs quick answers from a spreadsheet export without opening a spreadsheet program.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_PqMfsCWd9H4lq4qHBZHJ71KdWYO2mD8d6rtt10wnwmL)
