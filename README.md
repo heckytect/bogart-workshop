@@ -59,3 +59,9 @@ MDKit is a set of four small awk tools for Markdown files. They build an outline
 TableTools is a set of four small awk programs for working with CSV-like and colon-separated text files: pick columns, compute statistics, remove duplicate rows, and total values by group. It helps analysts, sysadmins and developers who need quick answers from data files without a spreadsheet or dat
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ionTB74leJBa5HIO5pDm8uH58k7tnwJBnXMhE29xjry)
+
+### Household Budget Printable Pack with Spreadsheet Files
+
+A set of six printable pages for running a household budget: income, bills, daily spending, a monthly plan against actual, savings and debt goals, and a month-end checklist. It helps families, couples and single people see where their money goes and plan the next month. Each table is also saved as a
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_cZkJQTFfavP5TUiPn6wZHohKYmNsGPD92rRed0OfHvQ)
