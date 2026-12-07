@@ -17,3 +17,9 @@ A pack of six printable pages for tracking the money you earn and spend: an inco
 Six printable pages for planning a house move from first notice to first night: a countdown checklist, a moving company quotes comparison, a moving budget, a change of address list, a box packing log and a moving day checklist. It helps anyone moving home who wants everything in one place on paper.
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VPl2CDnLt3xcLP5F1RgnJlh5pQQx5BNepv5NB37hyg3)
+
+### Budget Template for College Student: Monthly Planner
+
+A printable monthly budget template made for college students with irregular income, financial aid refunds, and tight spending. It includes income and expense trackers, a semester planning table, savings goals, and a prompt to help you adjust your plan. It helps first-time budgeters see where money 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yn1pulKxSRODODA8py44Gj06n54CgjB6EZvja34CyyM)
