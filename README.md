@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Edit a Photo: 12 Ready-to-Use Prompts
+
+A pack of 12 copy-and-paste prompts for chatbots that can edit or advise on photos, covering lighting fixes, background cleanup, color grading, portraits, product shots, cropping and more. It helps beginners, small sellers, hobbyists and social media users get cleaner, more polished photos without l
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ibI9D8KwhQpEXShk8djRsm0l1vzEcx89xOArQ0WwXkg)
+
 ### AI Tools for Accounting and Finance: 14 Chatbot Prompts
 
 A pack of 14 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into a practical helper for accounting and finance tasks. It covers month-end close, variance commentary, spreadsheet formulas, invoice reminders, cash flow planning and choosing AI tools. It helps small business owners, bookkee
