@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Active Recall: 12 Study Prompts
+
+A pack of 12 ready-to-paste prompts that turn a chatbot into a quiz master, flashcard maker and study coach for active recall. It is for students and self-learners who want to test themselves instead of just rereading notes. A short guide explains how to fill in the blanks and run a study session.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ql1Tb8zP2iRymrSWb9MRoPsHu9bSL7Tpd3occ08gv9I)
+
 ### ChatGPT Prompts to Ask About Yourself: Self-Discovery Pack
 
 A pack of 12 ready-to-use prompts that turn a chatbot into a thoughtful interviewer, so you can learn more about your values, strengths, habits and goals. It helps anyone who is curious about themselves, facing a life or career change, or wants a structured way to reflect. It is a reflection tool, n
