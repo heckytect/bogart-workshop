@@ -6,12 +6,6 @@ A pack of 12 ready-to-use prompts that turn a chatbot into a thoughtful intervie
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_LUxPzLHH6fb1RLVB9uQSFFDvUIdK8Sdzrj4Vi2HYJ6t)
 
-### ChatGPT Prompts to Analyze Yourself: Self-Insight Pack
-
-A pack of 12 ready-to-use prompts that help you reflect on your strengths, habits, values, motivations and blind spots using a chatbot. It is for anyone who wants clearer self-understanding for personal growth, career choices or better daily routines. It includes a short guide with a worked example.
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_DEUCqt8twtB9BiFlFBunEtftfIlb0WLm7Tmxt2dC8jO)
-
 ### ChatGPT Prompts to Apply for Jobs: 12-Prompt Starter Pack
 
 A set of 12 ready-to-paste prompts that help you move through a job application: reading the job post, tailoring your resume, writing a cover letter, and preparing for interviews. It is for job seekers at any level who want a chatbot to help them write clearly and honestly, without making things up.
