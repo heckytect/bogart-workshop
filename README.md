@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Academic Research: 12 Chatbot Prompts
+
+A pack of 12 ready-to-use prompts that turn a chatbot such as ChatGPT, Claude or Gemini into a research helper. It covers narrowing a topic, planning a literature search, reading papers, comparing studies, checking methods, and drafting and revising your own writing. It helps students, graduate rese
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ju1WGrE4PeI12iqc3TMmFf4fOaTnvZi567Qkc15dvxY)
+
 ### AI Tools for Administrative Tasks: 12 Ready-to-Use Prompts
 
 A pack of 12 copy-and-paste prompts that turn a chatbot such as ChatGPT, Claude or Gemini into an administrative assistant. It covers emails, meeting notes, scheduling, reports, templates and process documents. It helps office administrators, executive assistants, small business owners and anyone wh
