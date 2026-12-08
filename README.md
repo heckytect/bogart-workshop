@@ -42,6 +42,12 @@ A pack of 12 ready-to-paste prompts that turn a chatbot into a quiz master, flas
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ql1Tb8zP2iRymrSWb9MRoPsHu9bSL7Tpd3occ08gv9I)
 
+### ChatGPT Prompts for Better Answers: 14 Prompt Pack
+
+A pack of 14 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from a chatbot such as ChatGPT, Claude or Gemini. It helps anyone who gets vague, too-long or off-target replies and wants a simple method to fix that. It includes a short guide with a worked example
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_gwaa7YLblrHN1D5EvCLtTpg9knwpViBbfmlZV08sRrb)
+
 ### ChatGPT Prompts to Ask About Yourself: Self-Discovery Pack
 
 A pack of 12 ready-to-use prompts that turn a chatbot into a thoughtful interviewer, so you can learn more about your values, strengths, habits and goals. It helps anyone who is curious about themselves, facing a life or career change, or wants a structured way to reflect. It is a reflection tool, n
