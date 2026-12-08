@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Accounting and Finance: 14 Chatbot Prompts
+
+A pack of 14 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into a practical helper for accounting and finance tasks. It covers month-end close, variance commentary, spreadsheet formulas, invoice reminders, cash flow planning and choosing AI tools. It helps small business owners, bookkee
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dpktjN5DCcCWv3vD0OHMUwvndCLmxoDkjEZCg0yHEEj)
+
 ### How to Use ChatGPT for Automation: 12 Prompts
 
 A pack of 12 ready-to-use prompts that help you use a chatbot to find tasks worth automating, map them into steps, and build simple automations with spreadsheets, email rules, templates and small scripts. It is made for office workers, freelancers and small business owners who are not programmers bu
