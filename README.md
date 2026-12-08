@@ -1,11 +1,5 @@
 ## Products
 
-### ChatGPT Questions to Ask About Yourself: 12 Prompts
-
-A pack of 12 ready-to-use prompts that turn a chatbot into a thoughtful interviewer, so you can learn more about your values, strengths, habits and goals. It is for anyone who wants clearer self-awareness, whether you are facing a career change, a fresh start, or simply curious. A short guide explai
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_j0Qf69PUa9C0QnvHesbqNWLBCUblN3VyMBcau3jHMWg)
-
 ### ChatGPT Prompts to Ask About Yourself: Self-Discovery Pack
 
 A pack of 12 ready-to-use prompts that turn a chatbot into a thoughtful interviewer, so you can learn more about your values, strengths, habits and goals. It helps anyone who is curious about themselves, facing a life or career change, or wants a structured way to reflect. It is a reflection tool, n
