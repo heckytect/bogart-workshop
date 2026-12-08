@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Administrative Tasks: 12 Ready-to-Use Prompts
+
+A pack of 12 copy-and-paste prompts that turn a chatbot such as ChatGPT, Claude or Gemini into an administrative assistant. It covers emails, meeting notes, scheduling, reports, templates and process documents. It helps office administrators, executive assistants, small business owners and anyone wh
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_vB98vJPVpD93ahAsyIKAGBATXczzhqareUWEq2wVRoL)
+
 ### How to Use ChatGPT for Active Recall: 12 Study Prompts
 
 A pack of 12 ready-to-paste prompts that turn a chatbot into a quiz master, flashcard maker and study coach for active recall. It is for students and self-learners who want to test themselves instead of just rereading notes. A short guide explains how to fill in the blanks and run a study session.
