@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://bogart-workshop.duckdns.org/</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/householdbudget.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/incomeexpensepack.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/movinghousepack.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/collegebudgetkit.html</loc></url>
+<url><loc>https://bogart-workshop.duckdns.org/p/jobapplyprompts.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/resumejobmatch.html</loc></url>
+<url><loc>https://bogart-workshop.duckdns.org/p/collegebudgetkit.html</loc></url>
+<url><loc>https://bogart-workshop.duckdns.org/p/movinghousepack.html</loc></url>
+<url><loc>https://bogart-workshop.duckdns.org/p/incomeexpensepack.html</loc></url>
+<url><loc>https://bogart-workshop.duckdns.org/p/householdbudget.html</loc></url>
 </urlset>
