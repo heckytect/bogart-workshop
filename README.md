@@ -26,6 +26,6 @@ A printable monthly budget template made for college students with irregular inc
 
 ### ChatGPT Prompts to Align Resume With Job Description
 
-A pack of 12 ready-to-paste prompts that help you compare your resume with a job posting, find missing keywords, and rewrite bullets so they match what the employer asks for, without inventing experience. It helps job seekers, career changers and recent graduates who want a tailored resume for each 
+A pack of 19 ready-to-paste prompts that help you compare your resume with a job posting, score the match, find missing keywords, and rewrite bullets, summaries and skills so they match what the employer asks for, without inventing experience. It includes extra prompts for career changers and new gr
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_819Hi8SsakY4a03XwFxKkf1nh1IrTwgTx4L3F4XUGpz)
