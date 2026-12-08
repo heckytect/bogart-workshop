@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Ask About Yourself: Self-Discovery Pack
+
+A pack of 12 ready-to-use prompts that turn a chatbot into a thoughtful interviewer, so you can learn more about your values, strengths, habits and goals. It helps anyone who is curious about themselves, facing a life or career change, or wants a structured way to reflect. It is a reflection tool, n
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_LUxPzLHH6fb1RLVB9uQSFFDvUIdK8Sdzrj4Vi2HYJ6t)
+
 ### ChatGPT Prompts to Analyze Yourself: Self-Insight Pack
 
 A pack of 12 ready-to-use prompts that help you reflect on your strengths, habits, values, motivations and blind spots using a chatbot. It is for anyone who wants clearer self-understanding for personal growth, career choices or better daily routines. It includes a short guide with a worked example.
