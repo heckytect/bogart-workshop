@@ -110,7 +110,7 @@ A pack of 15 ready-to-paste prompts that take you through a research paper: choo
 
 ### ChatGPT Prompts for Reporting: 14 Work Report Prompts
 
-A pack of 14 ready-to-paste prompts that help you write clear work reports with a chatbot: weekly status updates, monthly progress reports, executive summaries, incident reports, results write-ups and recommendations. It helps team members, project leads, managers and small business owners who need 
+A pack of 18 ready-to-paste prompts that help you write clear work reports with a chatbot: weekly and monthly updates, executive summaries, incident reports, results write-ups, risks, recommendations, and report editing and review. It helps team members, project leads, managers and small business ow
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2v7tAt8hdQJP4VENkusIIC9mk7LknKaVpJo1H0rikdK)
 
@@ -164,7 +164,7 @@ A pack of 18 ready-to-paste prompts that turn a chatbot into a quiz master, flas
 
 ### ChatGPT Prompts for Better Answers: 14 Prompt Pack
 
-A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from ChatGPT, Claude or Gemini. It follows a five-step routine of asking, shaping, checking, repairing and acting, with a problem chooser, a request scorecard, steering phrases, a double-check list, 
+A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from ChatGPT, Claude or Gemini. It follows a five-step routine of asking, shaping, checking, repairing and acting, with a problem chooser, a request scorecard, ready-made combinations and worked exam
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_gwaa7YLblrHN1D5EvCLtTpg9knwpViBbfmlZV08sRrb)
 
