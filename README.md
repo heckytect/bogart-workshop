@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Pictures of Yourself: 14 Photo Prompts
+
+A pack of 14 ready-to-paste prompts for creating and improving pictures of yourself with a chatbot. It covers aesthetic portraits, avatars, profile photos, and pose and outfit planning. It helps anyone who wants a new profile picture, a stylized self-portrait, or better photos of themselves without 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_42ZSmMx2m0sS1XHWidZ8e6OgBlNxLGBMEHBkq3C5sWh)
+
 ### ChatGPT Prompts for Research Paper Writing: 15 Prompts
 
 A pack of 15 ready-to-paste prompts that take you through a research paper: choosing a topic, forming a question, outlining, reading sources, drafting, revising and proofreading. It helps students and early researchers who want a chatbot to act as a coach and editor while the ideas, sources and writ
