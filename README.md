@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Studying: 12 Ready-to-Use Study Prompts
+
+A pack of 12 copy-and-paste prompts that turn a chatbot into a study partner. It covers summaries, quizzes, flashcards, explanations, study plans and exam practice. It helps students, self-learners and adult learners study more effectively with any subject.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2bqkJngOlL3UpesFlxOlOBqw7llHhr6Ypskg14WEDY8)
+
 ### ChatGPT Prompts for Pictures of Yourself: 14 Photo Prompts
 
 A pack of 14 ready-to-paste prompts for creating and improving pictures of yourself with a chatbot. It covers aesthetic portraits, avatars, profile photos, and pose and outfit planning. It helps anyone who wants a new profile picture, a stylized self-portrait, or better photos of themselves without 
