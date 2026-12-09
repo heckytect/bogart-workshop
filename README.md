@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Advertising: 14 Ad Copy and Campaign Prompts
+
+A pack of 14 ready-to-paste prompts that help you plan and write advertising with a chatbot. It covers audience research, selling points, ad angles, search and social ad copy, video scripts, landing pages, testing and honest-claims checks. It suits small business owners, freelancers and marketers wh
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fv5Xk2R9bppXDORC6ti3y0zkYL0CWVw5y5PBU3AvFva)
+
 ### Printable Conversion Chart for mm to Inches: 6-Page Pack
 
 Six printable pages for changing millimeters to inches and back: a 1 to 24 mm chart with decimals and nearest fractions, a chart for larger sizes, an inches-to-mm fraction chart, common everyday sizes, a personal measurement log and a checklist for getting it right. It helps sewers, woodworkers, cra
