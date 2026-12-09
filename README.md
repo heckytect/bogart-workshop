@@ -104,7 +104,7 @@ A pack of 16 ready-to-paste prompts that help teachers plan lessons, build rubri
 
 ### ChatGPT Prompts for Studying: 12 Ready-to-Use Study Prompts
 
-A pack of 12 copy-and-paste prompts that turn a chatbot into a study partner. It covers summaries, quizzes, flashcards, explanations, study plans and exam practice. It helps students, self-learners and adult learners study more effectively with any subject.
+A pack of 18 copy-and-paste prompts that turn ChatGPT, Claude or Gemini into a study partner. It covers study plans, summaries, quizzes, flashcards, step-by-step problem coaching, spaced review, exam practice and last-minute revision. It helps school students, college students, adult learners and se
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2bqkJngOlL3UpesFlxOlOBqw7llHhr6Ypskg14WEDY8)
 
