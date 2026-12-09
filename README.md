@@ -44,7 +44,7 @@ A pack of 12 ready-to-paste prompts that turn a chatbot into a quiz master, flas
 
 ### ChatGPT Prompts for Better Answers: 14 Prompt Pack
 
-A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from ChatGPT, Claude or Gemini. It follows a five-step routine of asking, shaping, checking, repairing and acting, with a problem chooser, a quick request check, ready-made combinations and three wor
+A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from ChatGPT, Claude or Gemini. It follows a five-step routine of asking, shaping, checking, repairing and acting, with a problem chooser, a request scorecard, ready-made combinations and four worked
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_gwaa7YLblrHN1D5EvCLtTpg9knwpViBbfmlZV08sRrb)
 
