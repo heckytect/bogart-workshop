@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Ring Size Chart Pack: Measure and Track Sizes
+
+Seven printable pages for finding and keeping track of ring sizes: a size chart in millimetres and inches, step-by-step measuring instructions, a finger measuring log, a family and gift size list, a band width guide, a shop comparison page and a before-you-order checklist. It helps anyone buying a r
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QYenq2wI4lJhrZLO8w5mditFHoWXSTRhEKCoE1ZFB0A)
+
 ### Printable Decimal Chart for Inches: Fraction Pack
 
 Eight printable pages for turning inch fractions into decimals and millimeters: a 16ths chart, a 32nds chart, a whole inches chart up to 24 inches, a decimal to fraction finder that shows the gap, a mixed number worksheet, a measurement log, a cut list and a measuring checklist. It helps woodworkers
