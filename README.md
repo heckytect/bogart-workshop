@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Enhancing Photos: 14 Prompt Pack
+
+A pack of 14 ready-to-paste prompts that help you improve photos you already have: diagnose what is wrong, get step-by-step edit settings for your editing app, write clear instructions for AI image tools, and fix common problems like dark, blurry, flat or cluttered shots. It helps phone photographer
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_izefBghGXqcw58CFGhU1dBXG1CadogqjKKwsy3lFxAG)
+
 ### ChatGPT Prompts to Edit a Photo: 12 Ready-to-Use Prompts
 
 A pack of 12 copy-and-paste prompts for chatbots that can edit or advise on photos, covering lighting fixes, background cleanup, color grading, portraits, product shots, cropping and more. It helps beginners, small sellers, hobbyists and social media users get cleaner, more polished photos without l
