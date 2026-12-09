@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Teachers: 16 Printable Prompt Pack
+
+A pack of 16 ready-to-paste prompts that help teachers plan lessons, build rubrics and quizzes, differentiate work, write parent emails and feedback, and turn the results into clean handouts. It is for classroom teachers, tutors and homeschool parents who want to save prep time while keeping their o
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xMogiqCQKQxmBoqt8cMRjb7AxcbN7WgT6P5We09tVNF)
+
 ### ChatGPT Prompts for Studying: 12 Ready-to-Use Study Prompts
 
 A pack of 12 copy-and-paste prompts that turn a chatbot into a study partner. It covers summaries, quizzes, flashcards, explanations, study plans and exam practice. It helps students, self-learners and adult learners study more effectively with any subject.
