@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Astrology: 12 Prompt Pack
+
+A pack of 12 ready-to-paste prompts that help you use a chatbot to learn astrology, understand your birth chart, reflect on the week ahead, and explore compatibility. It is for curious beginners, hobbyists and journal-keepers who want clear, thoughtful and honest astrology help for reflection and fu
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VeNx3oDKNIn6OnV7m122CfI9935PgHa2m2M4C2IWlg1)
+
 ### AI Tools for Architects: 14 ChatGPT Prompts for Practice
 
 A pack of 14 ready-to-paste prompts that turn a chatbot into a practical assistant for architects and architecture students. It covers client briefs, meeting notes, concept statements, site analysis, specifications, RFIs, proposals and portfolio writing. It helps small practices, solo architects and
