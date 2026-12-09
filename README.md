@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Templates for AI: 14 Fill-in-the-Blank Templates
+
+A pack of 14 reusable fill-in-the-blank prompt templates for any chatbot, covering everyday work such as emails, summaries, plans, comparisons, feedback and brainstorming. It also includes templates that build and fix your own prompts. It helps beginners and busy people get clear, usable answers wit
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0ltSy3y3DsmPalEGM1DVTkrLEdf8S2j2bVcWe24aPd1)
+
 ### How to Use ChatGPT for Assignments: 12 Prompt Pack
 
 A pack of 12 ready-to-paste prompts that show how to use ChatGPT or any chatbot as a helper for school and college assignments. It covers understanding the brief, planning your time, outlining, getting feedback, and checking your work, while keeping the thinking and writing yours. It helps students 
