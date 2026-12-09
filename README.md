@@ -110,7 +110,7 @@ A pack of 18 copy-and-paste prompts that turn ChatGPT, Claude or Gemini into a s
 
 ### ChatGPT Prompts for Pictures of Yourself: 14 Photo Prompts
 
-A pack of 20 ready-to-paste prompts for creating, restyling and improving pictures of yourself with a chatbot. It covers finding your look, aesthetic portraits, avatars, headshots, pose and outfit planning, photo feedback, and fixing results that miss the mark. It helps anyone who wants a new profil
+A pack of 20 ready-to-paste prompts for creating, restyling and improving pictures of yourself with a chatbot. It walks you from finding your look, to making portraits, headshots and avatars, to planning real photos, fixing results that miss the mark, and writing the words that go with the picture. 
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_42ZSmMx2m0sS1XHWidZ8e6OgBlNxLGBMEHBkq3C5sWh)
 
