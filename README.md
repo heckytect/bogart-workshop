@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Examples for AI Image Generator: 12 Templates
+
+A pack of 12 fill-in-the-blank prompts for AI image generators and chatbots that can make pictures. It covers product shots, portraits, landscapes, logos, illustrations, interiors, food and more, plus helpers that improve a rough idea or fix a disappointing result. It helps beginners, small business
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Her0JzmT3JZNbpl2YPPLDfi0JApUQQmDKzffq3xc7kt)
+
 ### How to Use ChatGPT for Astrology: 12 Prompt Pack
 
 A pack of 12 ready-to-paste prompts that help you use a chatbot to learn astrology, understand your birth chart, reflect on the week ahead, and explore compatibility. It is for curious beginners, hobbyists and journal-keepers who want clear, thoughtful and honest astrology help for reflection and fu
