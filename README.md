@@ -128,7 +128,7 @@ A pack of 18 ready-to-paste prompts that help you write clear work reports with 
 
 ### ChatGPT Prompts for Enhancing Photos: 14 Prompt Pack
 
-A pack of 20 ready-to-paste prompts that help you improve photos you already have. You can diagnose what is wrong, get step-by-step slider settings for your editing app, write clear instructions for AI image editors, and fix specific problems such as backlit subjects, indoor color casts, blur, clutt
+A pack of 20 ready-to-paste prompts that turn a chatbot into a patient photo-editing coach. You get a diagnosis of what is wrong, exact slider steps for your own editing app, clear instructions for AI image editors, and fixes for backlit subjects, color casts, blur, clutter, night shots, products, f
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_izefBghGXqcw58CFGhU1dBXG1CadogqjKKwsy3lFxAG)
 
