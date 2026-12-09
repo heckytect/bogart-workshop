@@ -140,7 +140,7 @@ A pack of 20 ready-to-paste prompts that walk you through matching your resume t
 
 ### Budget Template for College Student: Monthly Planner
 
-A printable monthly budget template for college students with irregular income, financial aid refunds, and tight spending. It walks you through a weekly spending limit, one-time term costs, fixed and flexible expenses, a weekly tracker, savings goals, and a monthly review. It helps first-time budget
+A printable monthly budget template for college students with uneven income, financial aid refunds, and tight spending. It turns your refund and paychecks into a weekly spending limit, tracks one-time term costs, and shows how long your refund will last. It helps first-time budgeters see where the m
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yn1pulKxSRODODA8py44Gj06n54CgjB6EZvja34CyyM)
 
