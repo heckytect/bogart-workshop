@@ -146,7 +146,7 @@ A printable monthly budget template for college students with uneven income, fin
 
 ### Moving House Checklist Pack: Printable Planner and Logs
 
-Eight printable pages for planning a house move from first notice to first night: a week-by-week countdown, questions to ask movers, a quotes comparison, a budget, a change of address list, a utilities and meter tracker, a box packing log and a moving day checklist. It helps anyone moving home who w
+Eight printable pages for planning a house move from first notice to first night: a week-by-week countdown, a movers questions and quotes grid, a budget, a change of address list, a utilities and meter tracker, a box packing log, a contacts and helpers sheet and a moving day checklist. It helps anyo
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VPl2CDnLt3xcLP5F1RgnJlh5pQQx5BNepv5NB37hyg3)
 
