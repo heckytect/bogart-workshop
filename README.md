@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Reporting: 14 Work Report Prompts
+
+A pack of 14 ready-to-paste prompts that help you write clear work reports with a chatbot: weekly status updates, monthly progress reports, executive summaries, incident reports, results write-ups and recommendations. It helps team members, project leads, managers and small business owners who need 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2v7tAt8hdQJP4VENkusIIC9mk7LknKaVpJo1H0rikdK)
+
 ### ChatGPT Prompts for Enhancing Photos: 14 Prompt Pack
 
 A pack of 14 ready-to-paste prompts that help you improve photos you already have: diagnose what is wrong, get step-by-step edit settings for your editing app, write clear instructions for AI image tools, and fix common problems like dark, blurry, flat or cluttered shots. It helps phone photographer
