@@ -92,7 +92,7 @@ A pack of 12 ready-to-use prompts that turn a chatbot into a thoughtful intervie
 
 ### ChatGPT Prompts to Apply for Jobs: 12-Prompt Starter Pack
 
-A set of 12 ready-to-paste prompts that help you move through a job application: reading the job post, tailoring your resume, writing a cover letter, and preparing for interviews. It is for job seekers at any level who want a chatbot to help them write clearly and honestly, without making things up.
+A pack of 18 copy-and-paste prompts that guide you through a whole job application: decoding the job post, checking your fit, tailoring your resume, writing cover letters, answering application questions, preparing for interviews, handling salary talk and following up. It is for job seekers at any l
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_NSkbRvIowo3PS0MJ9wf8SV0dTPLnljf4AAOj43ULzOt)
 
