@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Research Paper Writing: 15 Prompts
+
+A pack of 15 ready-to-paste prompts that take you through a research paper: choosing a topic, forming a question, outlining, reading sources, drafting, revising and proofreading. It helps students and early researchers who want a chatbot to act as a coach and editor while the ideas, sources and writ
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_K4TfBAbNpTBdTVirEJag4GdbOLBITjB1kPjH21OOcbJ)
+
 ### ChatGPT Prompts for Reporting: 14 Work Report Prompts
 
 A pack of 14 ready-to-paste prompts that help you write clear work reports with a chatbot: weekly status updates, monthly progress reports, executive summaries, incident reports, results write-ups and recommendations. It helps team members, project leads, managers and small business owners who need 
