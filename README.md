@@ -2,7 +2,7 @@
 
 ### Printable Decimal Chart for Inches: Fraction Pack
 
-Seven printable pages for turning inch fractions into decimals and millimeters: a 16ths chart, a 32nds chart, a whole inches chart, a decimal to fraction finder, a measurement log, a cut list and a checklist for accurate measuring. It helps woodworkers, sewers, crafters, students and home fixers who
+Eight printable pages for turning inch fractions into decimals and millimeters: a 16ths chart, a 32nds chart, a whole inches chart up to 24 inches, a decimal to fraction finder that shows the gap, a mixed number worksheet, a measurement log, a cut list and a measuring checklist. It helps woodworkers
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jxTMhM9kDm4g5fLJK9udZfWp69ECe2Vtoriv00LOh9j)
 
