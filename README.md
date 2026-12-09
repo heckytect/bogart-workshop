@@ -110,7 +110,7 @@ A pack of 12 copy-and-paste prompts that turn a chatbot into a study partner. It
 
 ### ChatGPT Prompts for Pictures of Yourself: 14 Photo Prompts
 
-A pack of 14 ready-to-paste prompts for creating and improving pictures of yourself with a chatbot. It covers aesthetic portraits, avatars, profile photos, and pose and outfit planning. It helps anyone who wants a new profile picture, a stylized self-portrait, or better photos of themselves without 
+A pack of 20 ready-to-paste prompts for creating, restyling and improving pictures of yourself with a chatbot. It covers finding your look, aesthetic portraits, avatars, headshots, pose and outfit planning, photo feedback, and fixing results that miss the mark. It helps anyone who wants a new profil
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_42ZSmMx2m0sS1XHWidZ8e6OgBlNxLGBMEHBkq3C5sWh)
 
