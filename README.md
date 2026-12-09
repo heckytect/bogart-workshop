@@ -48,6 +48,12 @@ A pack of 14 ready-to-paste prompts that help you plan and write advertising wit
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fv5Xk2R9bppXDORC6ti3y0zkYL0CWVw5y5PBU3AvFva)
 
+### Printable Birthday Chart Ideas for Classroom: 7-Page Pack
+
+Seven printable pages for running birthdays in a classroom: a class birthday list, a month-by-month chart, a plan for summer birthdays, a treat and allergy log, a menu of celebration ideas, a card tracker and a birthday day checklist. It helps teachers, teaching assistants and room parents keep ever
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_vJ9xiJrVve7stCr77U10QvMg1h6ec8NScxDU92kmoNm)
+
 ### Printable Conversion Chart for mm to Inches: 6-Page Pack
 
 Six printable pages for changing millimeters to inches and back: a 1 to 24 mm chart with decimals and nearest fractions, a chart for larger sizes, an inches-to-mm fraction chart, common everyday sizes, a personal measurement log and a checklist for getting it right. It helps sewers, woodworkers, cra
