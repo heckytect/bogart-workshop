@@ -98,7 +98,7 @@ A set of 12 ready-to-paste prompts that show how to use a chatbot as a practical
 
 ### AI Tools for Academic Research: 12 Chatbot Prompts
 
-A pack of 12 ready-to-use prompts that turn a chatbot such as ChatGPT, Claude or Gemini into a research helper. It covers narrowing a topic, planning a literature search, reading papers, comparing studies, checking methods, and drafting and revising your own writing. It helps students, graduate rese
+A pack of 18 ready-to-use prompts that turn a chatbot such as ChatGPT, Claude or Gemini into a research helper. It follows a project from narrowing a topic and planning a search, through reading, comparing and checking studies, to proposals, drafting, abstracts and revision. It helps students, gradu
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ju1WGrE4PeI12iqc3TMmFf4fOaTnvZi567Qkc15dvxY)
 
