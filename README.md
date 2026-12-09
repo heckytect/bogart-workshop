@@ -122,7 +122,7 @@ A pack of 20 ready-to-paste prompts that guide you through a research paper from
 
 ### ChatGPT Prompts for Reporting: 14 Work Report Prompts
 
-A pack of 18 ready-to-paste prompts that help you write clear work reports with a chatbot: weekly and monthly updates, executive summaries, incident reports, results write-ups, risks, recommendations, and report editing and review. It helps team members, project leads, managers and small business ow
+A pack of 20 ready-to-paste prompts that help you write clear work reports with a chatbot: weekly and monthly updates, executive summaries, budget variance notes, incident reports, project closeouts, risks, recommendations, and editing and review. It helps team members, project leads, managers and s
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2v7tAt8hdQJP4VENkusIIC9mk7LknKaVpJo1H0rikdK)
 
