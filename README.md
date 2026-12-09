@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Airline Tickets: 12 Flight Planning Prompts
+
+A pack of 12 ready-to-paste prompts that help you plan, compare and manage airline tickets with a chatbot. It covers flexible-date planning, comparing fares and baggage rules, layover checks, change and refund questions, delay and compensation letters, and a pre-flight checklist. It helps casual tra
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dIxiGzk02PFgWqy4itXt6T5Vp1NOLWGTJdIsv4T5JRK)
+
 ### Prompt Templates for an AI Agent: 14 Ready-to-Use Prompts
 
 A pack of 14 fill-in-the-blank prompt templates for designing, writing, testing and fixing the instructions of an AI agent, such as a support helper, research assistant or inbox triager. It helps beginners and busy builders turn a vague idea into a clear agent prompt with a role, tools, limits and o
