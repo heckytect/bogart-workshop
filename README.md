@@ -116,7 +116,7 @@ A pack of 14 ready-to-paste prompts for creating and improving pictures of yours
 
 ### ChatGPT Prompts for Research Paper Writing: 15 Prompts
 
-A pack of 15 ready-to-paste prompts that take you through a research paper: choosing a topic, forming a question, outlining, reading sources, drafting, revising and proofreading. It helps students and early researchers who want a chatbot to act as a coach and editor while the ideas, sources and writ
+A pack of 20 ready-to-paste prompts that guide you through a research paper from choosing a topic to the final reference check. It covers planning, reading sources, drafting, revising and finishing, and includes a stage-by-stage guide with a worked example. It helps students and early researchers us
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_K4TfBAbNpTBdTVirEJag4GdbOLBITjB1kPjH21OOcbJ)
 
