@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Assignments: 12 Prompt Pack
+
+A pack of 12 ready-to-paste prompts that show how to use ChatGPT or any chatbot as a helper for school and college assignments. It covers understanding the brief, planning your time, outlining, getting feedback, and checking your work, while keeping the thinking and writing yours. It helps students 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_EXh1bd5qlSQv8QS8q0tUiLl5TYpCBW4NUXrT43N2m4C)
+
 ### AI Prompts for App Development: 14 Ready-to-Use Prompts
 
 A pack of 14 fill-in-the-blank prompts that help you move an app from rough idea to shipped product with a chatbot. It covers idea checks, user stories, screen flows, data models, code review, debugging, testing, and launch prep. It helps solo makers, students, and small teams who want clearer plans
