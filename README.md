@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Conversion Chart for mm to Inches: 6-Page Pack
+
+Six printable pages for changing millimeters to inches and back: a 1 to 24 mm chart with decimals and nearest fractions, a chart for larger sizes, an inches-to-mm fraction chart, common everyday sizes, a personal measurement log and a checklist for getting it right. It helps sewers, woodworkers, cra
+
+2.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hWt7WNLLRtkf4nnEBTXA1PpK1mxovBOobw0YM3CMSNU)
+
 ### Prompt Examples for AI Image Generator: 12 Templates
 
 A pack of 12 fill-in-the-blank prompts for AI image generators and chatbots that can make pictures. It covers product shots, portraits, landscapes, logos, illustrations, interiors, food and more, plus helpers that improve a rough idea or fix a disappointing result. It helps beginners, small business
