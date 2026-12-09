@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Decimal Chart for Inches: Fraction Pack
+
+Seven printable pages for turning inch fractions into decimals and millimeters: a 16ths chart, a 32nds chart, a whole inches chart, a decimal to fraction finder, a measurement log, a cut list and a checklist for accurate measuring. It helps woodworkers, sewers, crafters, students and home fixers who
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jxTMhM9kDm4g5fLJK9udZfWp69ECe2Vtoriv00LOh9j)
+
 ### Prompt Templates for AI: 14 Fill-in-the-Blank Templates
 
 A pack of 14 reusable fill-in-the-blank prompt templates for any chatbot, covering everyday work such as emails, summaries, plans, comparisons, feedback and brainstorming. It also includes templates that build and fix your own prompts. It helps beginners and busy people get clear, usable answers wit
