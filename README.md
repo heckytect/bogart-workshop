@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Architects: 14 ChatGPT Prompts for Practice
+
+A pack of 14 ready-to-paste prompts that turn a chatbot into a practical assistant for architects and architecture students. It covers client briefs, meeting notes, concept statements, site analysis, specifications, RFIs, proposals and portfolio writing. It helps small practices, solo architects and
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ktHCdcLjwGU8VL7ijjUULdP5ySlbV6OUqox9x0BHPxA)
+
 ### AI Video Prompt Examples: 14 Fill-In Prompt Templates
 
 A pack of 14 ready-to-paste prompts that make a chatbot write clear, detailed prompts for AI video generators. Each one produces prompt examples for shots, camera moves, lighting, product clips, short social videos and fixes for results that missed. It helps creators, marketers, small business owner
