@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Samples for AI: 14 Example Prompts to Copy and Adapt
+
+A set of 14 sample prompts for ChatGPT, Claude or Gemini, each written the way a good prompt should look: a clear role, the task, the context, and the format you want back. It is for beginners and busy people who want to see what a good prompt looks like and adapt it to everyday jobs such as emails,
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_O9jelgYCAWI3kOX26HrFO5QnXewoNRbUoxjta3lGe0L)
+
 ### Printable Medication Chart Pack: Schedule, Log, Refills
 
 Eight printable pages for keeping medicines organized: a medicine list, a weekly schedule, a daily check-off, a two-week dose chart, a refill tracker, an appointment notes page, a side effects log and a weekly routine checklist. It helps anyone who takes medicine every day, and family members who he
