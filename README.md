@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Tai Chi Walking Chart Pack: Log and Plan
+
+Seven printable pages for building a slow tai chi walking habit: a daily practice log, a step form checklist, a before-you-walk checklist, an 8-week build-up plan, a weekly minutes chart, a place log and a notes page. It helps beginners and returning walkers see their progress on paper, one calm ses
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_JUrMUK7HddBckwwhVjwqfcxs44DcqoDWDZltm3taZ4q)
+
 ### Prompt Samples for AI: 14 Example Prompts to Copy and Adapt
 
 A set of 14 sample prompts for ChatGPT, Claude or Gemini, each written the way a good prompt should look: a clear role, the task, the context, and the format you want back. It is for beginners and busy people who want to see what a good prompt looks like and adapt it to everyday jobs such as emails,
