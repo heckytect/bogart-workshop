@@ -116,7 +116,7 @@ Seven printable pages for finding and keeping track of ring sizes: a size chart 
 
 ### Printable Decimal Chart for Inches: Fraction Pack
 
-Eight printable pages for turning inch fractions into decimals and millimeters: a 16ths chart, a 32nds chart, a whole inches chart up to 24 inches, a decimal to fraction finder that shows the gap, a mixed number worksheet, a measurement log, a cut list and a measuring checklist. It helps woodworkers
+Eight printable pages for turning inch fractions into decimals and millimeters: a 16ths chart, a 32nds chart, a whole inches chart up to 24 inches with feet, a decimal to fraction finder that shows the gap for both 16ths and 32nds, a mixed number worksheet, a measurement log, a cut list and a measur
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jxTMhM9kDm4g5fLJK9udZfWp69ECe2Vtoriv00LOh9j)
 
