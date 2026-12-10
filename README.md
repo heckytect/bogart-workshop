@@ -1,5 +1,11 @@
 ## Products
 
+### How to Convert SPayLater to GCash: Safe Options Guide
+
+A plain-language guide to what you can and cannot do when you want cash in GCash from your SPayLater limit. It explains why there is no official one-tap conversion, how to spot cash-out scams, how to work out the true cost of any offer, and lists safer ways to get GCash money. It helps Shopee users 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2zLVWeMSsfiuF6ispxnnGLveWGRAJmgsfFI7Y1DE8Zl)
+
 ### ChatGPT Prompts for a Professional Headshot: 12 Prompts
 
 A pack of 12 ready-to-paste prompts for getting a professional headshot that looks like you. It covers planning a shoot, choosing outfits and backgrounds, writing instructions for a photographer, giving AI image tools realistic edit requests, and picking the best photo from a set. It helps job seeke
@@ -146,7 +152,7 @@ A pack of 14 ready-to-paste prompts that turn a chatbot into a practical assista
 
 ### AI Video Prompt Examples: 14 Fill-In Prompt Templates
 
-A pack of 14 ready-to-paste prompts that make a chatbot write clear, detailed prompts for AI video generators. Each one produces prompt examples for shots, camera moves, lighting, product clips, short social videos and fixes for results that missed. It helps creators, marketers, small business owner
+A pack of 20 ready-to-paste prompts that make a chatbot write clear, detailed prompt examples for AI video generators. It covers single shots, camera moves, lighting, product and food clips, social shorts, storyboards, consistent characters, image-to-video motion, prompt scoring and fixes for clips 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_bdsnzBR0JXw6VdgmBFwjwNO0R7pX5mbHU5qSS4cliix)
 
