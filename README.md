@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Aesthetic Photos: 12 Image Prompts
+
+A pack of 12 fill-in-the-blank prompts that help you create aesthetic, mood-driven images with an AI image generator or a chatbot that makes images. It covers popular looks such as soft morning light, cozy interiors, film grain, moody city nights and minimal flat lays. It helps social media creators
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_uNtm7WaLvggU4zyFTDW8rBOoBbHjJ4vnlgaCR4BxBZO)
+
 ### ChatGPT Prompts for Academic Writing: 14 Editing Prompts
 
 A pack of 14 fill-in-the-blank prompts that help you sharpen your own academic writing with ChatGPT, Claude or Gemini. They cover thesis statements, paragraph structure, abstracts, literature review organisation, tone, counterarguments, reviewer responses and final proofreading. It helps undergradua
