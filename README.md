@@ -6,6 +6,12 @@ A plain-language guide to what you can and cannot do when you want cash in GCash
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2zLVWeMSsfiuF6ispxnnGLveWGRAJmgsfFI7Y1DE8Zl)
 
+### AI Tools for Answering Questions: 12 Reply Prompts
+
+A pack of 12 ready-to-paste prompts that turn a chatbot into a question-answering assistant for the questions other people ask you: customers, coworkers, students, clients and your own FAQ inbox. It helps small business owners, support staff, teachers, freelancers and team leads write clear, accurat
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_lqSewyjut8SCwjq9FUOVYxp46LkMPGTnlGBhQ0VChSI)
+
 ### ChatGPT Prompts for a Professional Headshot: 12 Prompts
 
 A pack of 12 ready-to-paste prompts for getting a professional headshot that looks like you. It covers planning a shoot, choosing outfits and backgrounds, writing instructions for a photographer, giving AI image tools realistic edit requests, and picking the best photo from a set. It helps job seeke
