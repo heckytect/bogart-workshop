@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Animation: 14 Chatbot Prompts for Animators
+
+A pack of 14 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into an animation planning partner. It covers story ideas, character design, storyboards, shot lists, prompts for AI image and video tools, timing, sound and feedback. It helps hobbyists, students, small creators and marketers w
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qptj6U3CWNErHBHIcYLMjYnQu1N6onlf2iwq90UfXqe)
+
 ### How to Convert SIM to eSIM: Step-by-Step Checklist Guide
 
 A printable checklist guide for moving your phone number from a physical SIM card to an eSIM. It covers the phone check, backups, the general conversion steps, a log for your carrier details, troubleshooting answers and a message template for carrier support. It helps anyone switching to an eSIM who
