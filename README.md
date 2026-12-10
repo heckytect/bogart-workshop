@@ -1,5 +1,11 @@
 ## Products
 
+### How to Convert SIM to eSIM: Step-by-Step Checklist Guide
+
+A printable checklist guide for moving your phone number from a physical SIM card to an eSIM. It covers the phone check, backups, the general conversion steps, a log for your carrier details, troubleshooting answers and a message template for carrier support. It helps anyone switching to an eSIM who
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_o5omUTgIOGr52tXWiBWRrsy7p6q4qVUy74KsS47iTM8)
+
 ### ChatGPT Prompts for Applying to Jobs: 14 Prompt Pack
 
 A pack of 14 ready-to-paste prompts that walk you through the whole job application, from reading a job post and finding your strongest stories to writing a cover letter, practising interviews, following up and negotiating an offer. It works with ChatGPT, Claude or Gemini. It helps job seekers, care
