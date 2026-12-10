@@ -1,5 +1,11 @@
 ## Products
 
+### SPayLater to ShopeePay Guide: Steps, Costs, Checklist
+
+A plain guide to what you can and cannot do when you want money from SPayLater in your ShopeePay balance. It covers the official cash option if your account has one, a cost calculator, a repayment tracker and scam warnings. It helps Shopee users who need cash for a short time and want to know the fu
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0G2G00Fw5WNoceHWn8xNY5XIQN9d3ejyyrtPV3lsvR7)
+
 ### SPayLater to Cash: 7-Day Cash Crunch Action Plan
 
 A 7-day workbook for Shopee users in the Philippines who searched for how to turn SPayLater into cash and really need money soon. Instead of comparing converters, it helps you find the cash from your own budget, belongings, and people, with message scripts and a payback tracker. It suits anyone shor
@@ -230,7 +236,7 @@ A pack of 20 ready-to-paste prompts for creating, restyling and improving pictur
 
 ### ChatGPT Prompts for Research Paper Writing: 15 Prompts
 
-A pack of 20 ready-to-paste prompts that guide you through a research paper from choosing a topic to the final reference check. It covers planning, reading sources, drafting, revising and finishing, and includes a stage-by-stage guide with a worked example. It helps students and early researchers us
+A pack of 20 ready-to-paste prompts that take you through a research paper in order: understanding the brief, planning your time, narrowing a topic, finding and comparing sources, outlining, drafting feedback, editing and checking references. The guide includes a quick-find map, a routine for checki
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_K4TfBAbNpTBdTVirEJag4GdbOLBITjB1kPjH21OOcbJ)
 
