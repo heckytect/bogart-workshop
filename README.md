@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Architectural Rendering: 12 Prompt Pack
+
+A pack of 12 fill-in-the-blank prompts that help you write clear, detailed prompts for AI image tools to render buildings, interiors, landscapes and site views. It also helps you review and revise results. It is for architecture students, designers, home renovators, real estate marketers and anyone 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_aaRcZQKQBIVDQRD9gAwsLkP1VZFfoYzvATyqh3yWNPA)
+
 ### Printable Ring Size Chart Pack: Measure and Track Sizes
 
 Seven printable pages for finding and keeping track of ring sizes: a size chart in millimetres and inches, step-by-step measuring instructions, a finger measuring log, a family and gift size list, a band width guide, a shop comparison page and a before-you-order checklist. It helps anyone buying a r
