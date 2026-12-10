@@ -1,5 +1,11 @@
 ## Products
 
+### Smart Load to GCash Guide: Safety Checklist and Fee Log
+
+A printable guide for anyone wondering how to turn leftover Smart load into GCash balance. It explains what is realistic, how to work out what an offer really costs you, and how to spot scams and avoid breaking a service's rules. It helps everyday phone users who want to compare options calmly befor
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_e22XGxS99osHq9RLjiMVms31YcbFKTGDd1jEV0JKJRr)
+
 ### Printable Tai Chi Walking Chart Pack: Log and Plan
 
 Seven printable pages for building a slow tai chi walking habit: a daily practice log, a step form checklist, a before-you-walk checklist, an 8-week build-up plan, a weekly minutes chart, a place log and a notes page. It helps beginners and returning walkers see their progress on paper, one calm ses
