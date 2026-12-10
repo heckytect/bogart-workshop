@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Medication Chart Pack: Schedule, Log, Refills
+
+Eight printable pages for keeping medicines organized: a medicine list, a weekly schedule, a daily check-off, a two-week dose chart, a refill tracker, an appointment notes page, a side effects log and a weekly routine checklist. It helps anyone who takes medicine every day, and family members who he
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mpean3QZkULCXgq1Vst8itYbwCqhKCugWeHJM0d9Cle)
+
 ### Children's Day Chart Pack: Wishes, Timetable, Memories
 
 Six printable pages for a family or small-group Children's Day built around the child: a wish chart, a timetable, a game score chart, a memory log, a gifts and thank-you tracker, and a morning checklist. It helps parents, grandparents and carers make the day special and keep a record of it.
