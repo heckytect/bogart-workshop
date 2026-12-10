@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Academic Writing: 14 Editing Prompts
+
+A pack of 14 fill-in-the-blank prompts that help you sharpen your own academic writing with ChatGPT, Claude or Gemini. They cover thesis statements, paragraph structure, abstracts, literature review organisation, tone, counterarguments, reviewer responses and final proofreading. It helps undergradua
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5AQ6B6xur8Tk5DaufjBi0cgZDGE6q7saDflUw3oVQNn)
+
 ### AI Prompts for Architectural Rendering: 12 Prompt Pack
 
 A pack of 12 fill-in-the-blank prompts that help you write clear, detailed prompts for AI image tools to render buildings, interiors, landscapes and site views. It also helps you review and revise results. It is for architecture students, designers, home renovators, real estate marketers and anyone 
