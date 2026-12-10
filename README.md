@@ -1,5 +1,11 @@
 ## Products
 
+### Skyro Credit to Cash: Safe Options and Cost Checklist
+
+A printable guide for people who want cash from a Skyro pay-later limit. It explains what to check in the app for official options, how to spot cash-out scams, and how to work out the true cost before you borrow. It helps anyone who needs money fast and wants to avoid fees, debt traps and fraud.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QY0Ai2rPYYVtVLG2rSxt7gSp3St2kUT3bmfO12yahgB)
+
 ### Smart Load to GCash Guide: Safety Checklist and Fee Log
 
 A printable guide for anyone wondering how to turn leftover Smart load into GCash balance. It explains what is realistic, how to work out what an offer really costs you, and how to spot scams and avoid breaking a service's rules. It helps everyday phone users who want to compare options calmly befor
