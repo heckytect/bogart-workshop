@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Chart for Chair Yoga: Poses, Routine and Log
+
+Six printable pages for a gentle seated yoga habit: a pose chart, a setup checklist, a 10-minute routine, a practice log, a body check-in tracker and an 8-week habit tracker. It helps beginners, older adults and desk workers who want a simple paper plan for moving a little each day.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_asTrxwJ1tHvK6xKXvIivF961FHftyUBMbrprI3MV7ND)
+
 ### How to Convert SPayLater to GCash: Safe Options Guide
 
 A plain-language guide to what you can and cannot do when you want cash in GCash from your SPayLater limit. It explains why there is no official one-tap conversion, how to spot cash-out scams, how to work out the true cost of any offer, and lists safer ways to get GCash money. It helps Shopee users 
