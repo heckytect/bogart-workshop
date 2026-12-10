@@ -164,7 +164,7 @@ A pack of 14 ready-to-paste prompts that help you plan and write advertising wit
 
 ### Printable Birthday Chart Ideas for Classroom: 7-Page Pack
 
-Eight printable pages for running birthdays in a classroom: a start-of-year family questions list, a class birthday list, a month-by-month chart, a plan for summer birthdays, a treat and allergy log, a menu of 18 celebration ideas, a card tracker and a birthday day checklist. It helps teachers, teac
+Eight printable pages for running birthdays in a classroom: a family questions checklist, a class birthday list, a month-by-month wall chart, a plan for summer and holiday birthdays, a treat and allergy log, a menu of 18 food-free celebration ideas, a card and gift tracker, and a birthday day checkl
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_vJ9xiJrVve7stCr77U10QvMg1h6ec8NScxDU92kmoNm)
 
