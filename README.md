@@ -78,12 +78,6 @@ A printable checklist guide for moving your phone number from a physical SIM car
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_o5omUTgIOGr52tXWiBWRrsy7p6q4qVUy74KsS47iTM8)
 
-### ChatGPT Prompts for Applying to Jobs: 14 Prompt Pack
-
-A pack of 14 ready-to-paste prompts that walk you through the whole job application, from reading a job post and finding your strongest stories to writing a cover letter, practising interviews, following up and negotiating an offer. It works with ChatGPT, Claude or Gemini. It helps job seekers, care
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_pfOsTEAzrAtvdverhY6xKuHCGoRUrAiDXORjI2xr0xf)
-
 ### AI Tools for Architecture: Studio Adoption Prompts
 
 A pack of 12 prompts that help an architecture studio choose, test, set rules for and roll out AI tools, instead of just writing with them. It covers needs audits, tool comparisons, vendor questions, pilot plans, a use policy, client disclosure, confidentiality checks, training and review. It helps 
