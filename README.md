@@ -152,7 +152,7 @@ A pack of 14 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into a p
 
 ### How to Use ChatGPT for Automation: 12 Prompts
 
-A pack of 12 ready-to-use prompts that help you use a chatbot to find tasks worth automating, map them into steps, and build simple automations with spreadsheets, email rules, templates and small scripts. It is made for office workers, freelancers and small business owners who are not programmers bu
+A pack of 18 ready-to-use prompts that help you use a chatbot to find tasks worth automating, map them into steps, and build simple automations with spreadsheets, email rules, templates, no-code workflows and small scripts. It also covers testing, error handling, privacy checks, measuring time saved
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0Rld6bmLK8BHmxx71axXxrhZKqsYqzVuLzT1B0uusuP)
 
