@@ -236,7 +236,7 @@ A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and
 
 ### ChatGPT Prompts to Ask About Yourself: Self-Discovery Pack
 
-A pack of 18 ready-to-use prompts that turn a chatbot into a thoughtful interviewer, so you can explore your values, strengths, habits, relationships and goals. It helps anyone who is curious about themselves, facing a life or career change, or wants a structured way to reflect. It is a reflection t
+A pack of 20 ready-to-paste prompts that turn a chatbot into a thoughtful interviewer, so you can explore your values, strengths, energy, habits, relationships, boundaries and goals. It includes a setup prompt, a quick-start picker and a way to save your insights over time. It helps anyone who is cu
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_LUxPzLHH6fb1RLVB9uQSFFDvUIdK8Sdzrj4Vi2HYJ6t)
 
