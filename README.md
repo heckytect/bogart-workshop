@@ -152,7 +152,7 @@ A pack of 14 ready-to-paste prompts that make a chatbot write clear, detailed pr
 
 ### How to Use ChatGPT for Architecture Design: 12 Prompts
 
-A pack of 12 ready-to-paste prompts that help you use a chatbot at each stage of architecture design: briefing, site analysis, concept ideas, space planning, materials, design statements and critique prep. It helps architecture students, junior architects, and homeowners or small developers who want
+A pack of 18 ready-to-paste prompts that help you use a chatbot at every stage of architecture design: briefing, site analysis, concepts, space planning, passive design, materials, cost checks, drawings review, design statements, critique prep and client communication. It helps architecture students
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QzyiT335p0kiI5w4NbiY2rM0UQMNTduiV7Ta53teNEo)
 
