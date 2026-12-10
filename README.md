@@ -152,7 +152,7 @@ A pack of 12 copy-and-paste prompts for chatbots that can edit or advise on phot
 
 ### AI Tools for Accounting and Finance: 14 Chatbot Prompts
 
-A pack of 14 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into a practical helper for accounting and finance tasks. It covers month-end close, variance commentary, spreadsheet formulas, invoice reminders, cash flow planning and choosing AI tools. It helps small business owners, bookkee
+A pack of 20 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into a practical helper for accounting and finance work. It covers month-end close, journal entries, variance commentary, receivables, cash flow, ratios, internal controls and checking the chatbot's own answers. It helps small b
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dpktjN5DCcCWv3vD0OHMUwvndCLmxoDkjEZCg0yHEEj)
 
