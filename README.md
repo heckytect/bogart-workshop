@@ -236,7 +236,7 @@ A pack of 18 copy-and-paste prompts that guide you through a whole job applicati
 
 ### ChatGPT Prompts to Align Resume With Job Description
 
-A pack of 20 ready-to-paste prompts that walk you through matching your resume to a job posting: decode the job, find gaps, recover forgotten achievements, rewrite bullets, summary and skills, then check for honesty, ATS readability and interview readiness. It includes extra prompts for career chang
+A pack of 20 ready-to-paste prompts that help you match your resume to a specific job posting. They decode the job, map your evidence to each requirement, recover forgotten achievements, rewrite bullets, summary and skills, and check for honesty, ATS readability and interview readiness. It includes 
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_819Hi8SsakY4a03XwFxKkf1nh1IrTwgTx4L3F4XUGpz)
 
