@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Architecture: Studio Adoption Prompts
+
+A pack of 12 prompts that help an architecture studio choose, test, set rules for and roll out AI tools, instead of just writing with them. It covers needs audits, tool comparisons, vendor questions, pilot plans, a use policy, client disclosure, confidentiality checks, training and review. It helps 
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_u7YDBmg9hjVKJsRcZZ3Fm1A9IGS3mhtQpLPe70T4gSW)
+
 ### AI Prompts for Aesthetic Photos: 12 Image Prompts
 
 A pack of 12 fill-in-the-blank prompts that help you create aesthetic, mood-driven images with an AI image generator or a chatbot that makes images. It covers popular looks such as soft morning light, cozy interiors, film grain, moody city nights and minimal flat lays. It helps social media creators
