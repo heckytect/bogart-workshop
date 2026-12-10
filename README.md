@@ -6,6 +6,12 @@ A pack of 14 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into an 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qptj6U3CWNErHBHIcYLMjYnQu1N6onlf2iwq90UfXqe)
 
+### How to Convert Screenshot to PDF: Step-by-Step Cheat Sheet
+
+A printable cheat sheet that shows how to turn one or many screenshots into a single PDF on iPhone, Android, Windows and Mac, with no extra app needed. It also covers page order, file size, privacy checks and fixes for common problems. It helps students, office workers and anyone who has to submit o
+
+2.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_WsIe1ZErcnVy8J49nNfiZCypSfi2xYR6xRYwG1gQOiT)
+
 ### How to Convert SIM to eSIM: Step-by-Step Checklist Guide
 
 A printable checklist guide for moving your phone number from a physical SIM card to an eSIM. It covers the phone check, backups, the general conversion steps, a log for your carrier details, troubleshooting answers and a message template for carrier support. It helps anyone switching to an eSIM who
