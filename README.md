@@ -1,5 +1,11 @@
 ## Products
 
+### Children's Day Chart Pack: Wishes, Timetable, Memories
+
+Six printable pages for a family or small-group Children's Day built around the child: a wish chart, a timetable, a game score chart, a memory log, a gifts and thank-you tracker, and a morning checklist. It helps parents, grandparents and carers make the day special and keep a record of it.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RpkDVKuu8HuDvGYPUqgbAdephXdC0AsmffEYo3dOK05)
+
 ### Printable Chart for Chair Yoga: Poses, Routine and Log
 
 Six printable pages for a gentle seated yoga habit: a pose chart, a setup checklist, a 10-minute routine, a practice log, a body check-in tracker and an 8-week habit tracker. It helps beginners, older adults and desk workers who want a simple paper plan for moving a little each day.
