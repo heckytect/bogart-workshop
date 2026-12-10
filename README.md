@@ -1,5 +1,11 @@
 ## Products
 
+### SPayLater to Cash: 7-Day Cash Crunch Action Plan
+
+A 7-day workbook for Shopee users in the Philippines who searched for how to turn SPayLater into cash and really need money soon. Instead of comparing converters, it helps you find the cash from your own budget, belongings, and people, with message scripts and a payback tracker. It suits anyone shor
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_tJvTf4aU4PK03T4vOxwvIOv05aYAcXtP2OYBo2pBK42)
+
 ### Skyro Credit to Cash: Safe Options and Cost Checklist
 
 A printable guide for people who want cash from a Skyro pay-later limit. It explains what to check in the app for official options, how to spot cash-out scams, and how to work out the true cost before you borrow. It helps anyone who needs money fast and wants to avoid fees, debt traps and fraud.
