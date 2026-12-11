@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Meat Cooking Temperatures Chart Pack
+
+Seven printable pages for cooking meat safely and well: a safe minimum temperature chart in Fahrenheit and Celsius, a steak and roast doneness guide, a low and slow tender temperature chart, a cooking log, a storage time guide, a thermometer checklist and a kitchen safety checklist. It helps home co
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fZ1ztz3coZegNYyujASvTi7bLOy8sP43MBuqu2tuijn)
+
 ### Printable Chart for Kids: Chores, Routines and Rewards
 
 Eight printable pages for families with children aged about 4 to 12: a weekly chore chart, a daily routine chart, a star goal chart, a reward menu, a pocket money tracker, a reading log, a homework planner and an out-the-door checklist. It helps parents, carers and teachers turn daily jobs into clea
