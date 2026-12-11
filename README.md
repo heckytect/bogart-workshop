@@ -1,5 +1,11 @@
 ## Products
 
+### PDF Layout Rescue Kit: Tables, Contents, Lists
+
+Four small awk tools that repair the structured parts of text pulled out of a PDF: tables become CSV, dotted contents lines become clean entries, odd list markers become proper numbered lists, and a checker reports leftover problems line by line. They help anyone moving a PDF report or manual into a
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YNAgobr0T6jZndabqLA1DWkBpSJwgOJunWSkn3oAGBj)
+
 ### JPG to PDF Prep Kit: Check, Size, Split, Command
 
 Five small awk tools that prepare a batch of JPG photos or scans for conversion to a single PDF. They filter out bad or duplicate files, find missing page numbers, work out page sizes, estimate the PDF size against an email limit, and write the conversion command lines. They help anyone who turns a 
