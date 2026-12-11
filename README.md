@@ -1,5 +1,11 @@
 ## Products
 
+### JPG to PDF Prep Kit: Check, Size, Split, Command
+
+Five small awk tools that prepare a batch of JPG photos or scans for conversion to a single PDF. They filter out bad or duplicate files, find missing page numbers, work out page sizes, estimate the PDF size against an email limit, and write the conversion command lines. They help anyone who turns a 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_NifLe2XLYAdYJdctM8vJpCNMqX74l9CWIoxK84XzS7h)
+
 ### Family Weekly Schedule Template Printable Pack
 
 Six printable pages for running a busy family week on paper: a week-at-a-glance grid with a column for each person, an activities and pick-ups list, a pick-up and drop-off rota, a school items page, an appointments log and a morning and bedtime routine checklist. It helps parents and carers who shar
