@@ -1,5 +1,11 @@
 ## Products
 
+### SheetScrub: Audit an Excel Workbook for Broken Formulas
+
+SheetScrub is four small awk tools that audit the inside of an Excel workbook from a plain cell dump with one cell per line. They find error cells, formulas with hardcoded numbers, a per-sheet inventory, and sheets that are missing or never used. It helps anyone who inherits a messy workbook and mus
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6GJIJGYYj4EJIFH3uKlJ16olmm6HQLXMihVrB1FJl3M)
+
 ### PDF Layout Rescue Kit: Tables, Contents, Lists
 
 Four small awk tools that repair the structured parts of text pulled out of a PDF: tables become CSV, dotted contents lines become clean entries, odd list markers become proper numbered lists, and a checker reports leftover problems line by line. They help anyone moving a PDF report or manual into a
