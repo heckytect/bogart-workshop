@@ -164,7 +164,7 @@ A pack of 12 fill-in-the-blank prompts that help you write clear, detailed promp
 
 ### Printable Ring Size Chart Pack: Measure and Track Sizes
 
-Seven printable pages for finding and keeping track of ring sizes: a size chart in millimetres and inches, step-by-step measuring instructions, a finger measuring log, a family and gift size list, a band width guide, a shop comparison page and a before-you-order checklist. It helps anyone buying a r
+Eight printable pages for finding and keeping track of ring sizes: a US size chart in millimetres and inches, a US/UK/European conversion page, measuring steps, a finger measuring log set up for different times and conditions, a family and gift size list, a band width guide, a shop comparison page a
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QYenq2wI4lJhrZLO8w5mditFHoWXSTRhEKCoE1ZFB0A)
 
