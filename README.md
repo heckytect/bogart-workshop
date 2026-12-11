@@ -266,7 +266,7 @@ A pack of 18 ready-to-paste prompts that help you use a chatbot at every stage o
 
 ### ChatGPT Prompts for Teachers: 16 Printable Prompt Pack
 
-A pack of 20 ready-to-paste prompts for planning lessons and units, writing quizzes and rubrics, differentiating work, supporting English learners, giving feedback, and drafting family emails and report comments. It also has a prompt that checks AI-made answer keys and one that fixes weak prompts. I
+A pack of 20 ready-to-paste prompts for teachers: a one-time classroom profile, lesson and unit plans, warm-ups, quizzes with answer-key checking, rubrics, differentiation, English learner support, feedback, family emails and report comments. Each prompt asks the chatbot for a specific format and to
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xMogiqCQKQxmBoqt8cMRjb7AxcbN7WgT6P5We09tVNF)
 
