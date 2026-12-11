@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Chart for Kids: Chores, Routines and Rewards
+
+Eight printable pages for families with children aged about 4 to 12: a weekly chore chart, a daily routine chart, a star goal chart, a reward menu, a pocket money tracker, a reading log, a homework planner and an out-the-door checklist. It helps parents, carers and teachers turn daily jobs into clea
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_LbL5Qg6tWJLZEnZvV6xL1GGyqc7jZAJyWmnOu2M65m5)
+
 ### Printable Blood Pressure Log: Chart for Daily Readings
 
 Eight printable pages for writing down home blood pressure readings: a daily log, a morning and evening weekly chart, a weekly average sheet, a lifestyle notes page, a medicine log, a before-you-measure checklist, an appointment prep checklist and a visit notes page. It helps anyone who checks their
