@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Reading Glasses Chart Pack: Log and Compare
+
+Seven printable pages for keeping track of reading glasses: a strength log, a where-are-my-glasses list, a store try-on comparison, a reading distance test card, an eye strain diary, a spending tracker and a before-you-buy checklist. It helps anyone who owns several pairs, keeps losing them, or want
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_88r07FZskdBhXtio9ptCdaZsjstB137IQwv0Y184or5)
+
 ### Printable Meat Cooking Temperatures Chart Pack
 
 Seven printable pages for cooking meat safely and well: a safe minimum temperature chart in Fahrenheit and Celsius, a steak and roast doneness guide, a low and slow tender temperature chart, a cooking log, a storage time guide, a thermometer checklist and a kitchen safety checklist. It helps home co
