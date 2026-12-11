@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Blood Pressure Log: Chart for Daily Readings
+
+Eight printable pages for writing down home blood pressure readings: a daily log, a morning and evening weekly chart, a weekly average sheet, a lifestyle notes page, a medicine log, a before-you-measure checklist, an appointment prep checklist and a visit notes page. It helps anyone who checks their
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_T6lDPHTEtNKsbIt3FlR8rT0qnrLDFQCd2q8ab17HCQC)
+
 ### SPayLater to ShopeePay Guide: Steps, Costs, Checklist
 
 A plain guide to what you can and cannot do when you want money from SPayLater in your ShopeePay balance. It covers the official cash option if your account has one, a cost calculator, a repayment tracker and scam warnings. It helps Shopee users who need cash for a short time and want to know the fu
@@ -188,7 +194,7 @@ Eight printable pages for changing millimeters to inches and back: a 1 to 24 mm 
 
 ### Prompt Examples for AI Image Generator: 12 Templates
 
-A pack of 12 fill-in-the-blank prompts for AI image generators and chatbots that can make pictures. It covers product shots, portraits, landscapes, logos, illustrations, interiors, food and more, plus helpers that improve a rough idea or fix a disappointing result. It helps beginners, small business
+A pack of 18 fill-in-the-blank prompts for AI image generators and chatbots that can make pictures. It covers product shots, portraits, landscapes, logos, illustrations, interiors, food, social graphics, and more, plus helpers that turn a rough idea into a prompt, fix a disappointing result, build a
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Her0JzmT3JZNbpl2YPPLDfi0JApUQQmDKzffq3xc7kt)
 
