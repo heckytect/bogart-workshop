@@ -1,5 +1,11 @@
 ## Products
 
+### Family Weekly Schedule Template Printable Pack
+
+Six printable pages for running a busy family week on paper: a week-at-a-glance grid with a column for each person, an activities and pick-ups list, a pick-up and drop-off rota, a school items page, an appointments log and a morning and bedtime routine checklist. It helps parents and carers who shar
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fHIUqYXjxcc0Dlcw193kTQu2lUUE9jYz41l9J2eSRIK)
+
 ### Printable Reading Glasses Chart Pack: Log and Compare
 
 Seven printable pages for keeping track of reading glasses: a strength log, a where-are-my-glasses list, a store try-on comparison, a reading distance test card, an eye strain diary, a spending tracker and a before-you-buy checklist. It helps anyone who owns several pairs, keeps losing them, or want
