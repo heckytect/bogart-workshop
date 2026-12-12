@@ -1,5 +1,29 @@
 ## Products
 
+### Recruitment Tracker Template: Printable Hiring Pack
+
+Seven printable pages for running a hiring round on paper: an open roles overview, a candidate tracker, an interview schedule, a scorecard to compare candidates, a reference check log, a recruiting source and cost tracker, and an offer and first week checklist. It helps small business owners, office
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_C6NOHGeRNZLuQ9rydCm5nuiZO5q7w6MzjbAJ02NCbEi)
+
+### Habit Tracker Template for E-Ink Tablets: Printable Pack
+
+Seven simple pages for building habits: a habit picker, a weekly grid, a four week overview, a daily checklist, a sleep and mood log, a slip and restart log, and a weekly review. Print them on paper or load the PDF onto an e-ink notebook and write on it with a stylus. It helps anyone who wants a cle
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YrSJYvvftP7eLxHrSnZU6yQR1YsPqsgbk3zD21Orp52)
+
+### Real ID Checklist Printable: Documents, Name Match, Visit Log
+
+Seven printable pages to get ready for a Real ID visit: a documents checklist, a name and date match check, a proof of address page, a name change paper trail, a family tracker, a visit and fee log, and a bring-with-you checklist. It helps anyone renewing or applying for a driver license or state ID
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Y91vpG8qYxFbAXxOYnHo8OxMstx5r94WS1rQW35Ca0l)
+
+### Road Trip Packing List: Clothes, Snacks and Car Kit
+
+Seven printable pages for the parts of a road trip that usually get forgotten: a day-by-day clothes plan, a snack and drink planner, a shopping list for last-minute buys, a car check, an emergency kit list, a back seat fun list and a trip spending log. It helps families, couples and friends pack the
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dRMF5d04MIFOkqUgj6lW67CHMmjX4hCxFO66V4Wlkz0)
+
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
 SheetScrub is four small awk tools that audit the inside of an Excel workbook from a plain cell dump with one cell per line. They find error cells, formulas with hardcoded numbers, a per-sheet inventory, and sheets that are missing or never used. It helps anyone who inherits a messy workbook and mus
