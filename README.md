@@ -1,5 +1,11 @@
 ## Products
 
+### RadLog: Clean Radian Sensor Logs in awk
+
+RadLog is four small awk tools for logs that record angles in radians, such as robot, drone, IMU or servo data. It converts a column of a CSV log to degrees, removes the false jumps where angles wrap around pi, computes the true shortest step between samples, and summarises a column in radians and d
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jR8PdkHhI2WTboDASxNsCvqJljLN6coEHoaMK0B28Ct)
+
 ### Angle Convert Kit: Radians, Degrees, DMS in Text Files
 
 Five small awk tools that convert whole columns of angles in text files: radians to degrees, degrees to radians, decimal degrees to degrees-minutes-seconds, wrapping angles into a standard range, and summarising a set of angles with a proper circular mean. It helps students, hobby programmers, surve
