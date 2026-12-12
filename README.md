@@ -278,7 +278,7 @@ Eight printable pages for running birthdays in a classroom: a family questions c
 
 ### Printable Conversion Chart for mm to Inches: 6-Page Pack
 
-Eight printable pages for changing millimeters to inches and back: a 1 to 24 mm chart with decimals and ruler fractions, a half millimeter chart for fine work, a larger sizes chart, an inches to mm chart that runs up to 2 feet, everyday object sizes, workshop and craft sizes, a personal measurement 
+Eight printable pages for changing millimeters to inches and back: a 1 to 24 mm chart with decimals and ruler fractions, a half millimeter chart, a larger sizes chart, an inches to mm chart that runs up to 2 feet, everyday object sizes, workshop and craft sizes, a drill bit and hole size match page,
 
 2.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hWt7WNLLRtkf4nnEBTXA1PpK1mxovBOobw0YM3CMSNU)
 
