@@ -1,5 +1,11 @@
 ## Products
 
+### Mix Ratio Percent Kit: Recipes, Fuel and Dilution
+
+Four awk tools for anyone who mixes things by ratio: paint, fuel, concrete, cleaning solutions or garden feed. They turn part ratios such as 2:1:1 into percentages, turn a ratio into real amounts for a batch size, work out the ratio needed for a target strength, and check that a recipe's percentages
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VJMrOctXbG7BG8kH4boSDfA7i1dZ86pGkh8dK0BGpQ1)
+
 ### RadLog: Clean Radian Sensor Logs in awk
 
 RadLog is four small awk tools for logs that record angles in radians, such as robot, drone, IMU or servo data. It converts a column of a CSV log to degrees, removes the false jumps where angles wrap around pi, computes the true shortest step between samples, and summarises a column in radians and d
