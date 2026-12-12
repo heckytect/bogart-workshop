@@ -446,7 +446,7 @@ Eight printable pages for planning a house move from first notice to first night
 
 ### Income and Expense Tracker: Printable Pages and Sheets
 
-A pack of eight printable pages for tracking the money you earn and spend: an income log, a daily expense log, a monthly budget comparison, a spending-by-category page for the whole year, a bill tracker with common bills filled in, a yearly costs planner, a savings goals tracker and a year-at-a-glan
+A pack of eight printable pages for tracking the money you earn and spend: an income log, a daily expense log with a receipt column, a monthly budget comparison, a spending-by-category page for the year, a bill tracker, a yearly costs planner, a month-end checklist and a year-at-a-glance page. Every
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RYLpbszZxK2Fr6XVqVyunoyqE97pUVAi79IuY26WY9Z)
 
