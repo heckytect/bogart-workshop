@@ -1,5 +1,11 @@
 ## Products
 
+### Angle Convert Kit: Radians, Degrees, DMS in Text Files
+
+Five small awk tools that convert whole columns of angles in text files: radians to degrees, degrees to radians, decimal degrees to degrees-minutes-seconds, wrapping angles into a standard range, and summarising a set of angles with a proper circular mean. It helps students, hobby programmers, surve
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mPdhE5RSz7yLAYDmVGKetId7bK97MjflWrblh1IFjtx)
+
 ### Reading Tracker Template for Students: Printable Pack
 
 Seven printable pages for students to track reading: a daily reading log, a books-read tracker, a 16-week goal chart, a chapter notes page, a vocabulary log, a want-to-read list and a finish-a-book checklist. It helps school and college students, and parents or teachers who support them, build a ste
