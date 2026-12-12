@@ -404,7 +404,7 @@ A pack of 18 copy-and-paste prompts that turn a chatbot such as ChatGPT, Claude 
 
 ### How to Use ChatGPT for Active Recall: 12 Study Prompts
 
-A pack of 18 ready-to-paste prompts that turn a chatbot into a quiz master, flashcard maker, tutor and study planner for active recall. It is for students, exam candidates and self-learners who want to test themselves instead of rereading notes. The guide gives a step-by-step study loop, troubleshoo
+A pack of 20 ready-to-paste prompts that turn a chatbot into a quiz master, flashcard maker, tutor and study planner for active recall. It is for students, exam candidates and self-learners who want to test themselves instead of rereading notes. The guide includes a quick-pick chart, a weekly study 
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ql1Tb8zP2iRymrSWb9MRoPsHu9bSL7Tpd3occ08gv9I)
 
