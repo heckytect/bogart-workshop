@@ -1,5 +1,11 @@
 ## Products
 
+### Reading Tracker Template for Students: Printable Pack
+
+Seven printable pages for students to track reading: a daily reading log, a books-read tracker, a 16-week goal chart, a chapter notes page, a vocabulary log, a want-to-read list and a finish-a-book checklist. It helps school and college students, and parents or teachers who support them, build a ste
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_CtKxb5o580Es6zsyVmnTlofzxYLJSBcUs0BEE3C2Zfn)
+
 ### RV Camping Packing List Printable Pack with Checklists
 
 Eight printable pages for planning an RV camping trip: a pre-trip checklist, three packing lists, setup and departure checklists, a meal planner and a campsite cost log. It helps first-time and returning RV campers pack once, forget less and keep trips organised.
