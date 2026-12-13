@@ -392,7 +392,7 @@ A pack of 18 ready-to-use prompts that help you use a chatbot to find tasks wort
 
 ### How to Use ChatGPT for ADHD: 12 Prompts for Daily Focus
 
-A set of 19 ready-to-paste prompts that show how to use a chatbot as a practical helper for ADHD-style challenges: starting tasks, planning the day, replying to messages, handling paperwork, resetting the home, building routines and restarting after a bad week. It helps adults, students and parents 
+A set of 20 ready-to-paste prompts that show how to use ChatGPT, Claude or Gemini as a practical helper for ADHD-style challenges: starting tasks, planning the day, handling messages and paperwork, studying, resetting the home, building routines and restarting after a bad week. It helps adults, stud
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_k398aN2x9WbJ0MqzdCkHJ8OTadd8iKmGFaOZn1Yuns7)
 
