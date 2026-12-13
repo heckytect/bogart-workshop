@@ -1,5 +1,11 @@
 ## Products
 
+### RAW to JPEG Batch Runner Kit: Commands, Batches, Retries
+
+Four small awk tools that turn a plain list of RAW file names into ready-to-run conversion commands, split big jobs into batches, summarize the converter log, and list the files that failed so you can retry them. They help photographers who convert large folders of RAW files with ImageMagick or dcra
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ulxrWLfPnsLSTKtg0n0MmJ2QhFCFQQwwYWgml0wMKjY)
+
 ### Mix Ratio Percent Kit: Recipes, Fuel and Dilution
 
 Four awk tools for anyone who mixes things by ratio: paint, fuel, concrete, cleaning solutions or garden feed. They turn part ratios such as 2:1:1 into percentages, turn a ratio into real amounts for a batch size, work out the ratio needed for a target strength, and check that a recipe's percentages
