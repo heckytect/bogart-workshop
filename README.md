@@ -404,7 +404,7 @@ A pack of 18 ready-to-use prompts that turn a chatbot such as ChatGPT, Claude or
 
 ### AI Tools for Administrative Tasks: 12 Ready-to-Use Prompts
 
-A pack of 18 copy-and-paste prompts that turn a chatbot such as ChatGPT, Claude or Gemini into an administrative assistant. It covers emails, inbox triage, meetings, scheduling, travel, events, onboarding, reports, procedures and spreadsheets. It helps office administrators, executive assistants, co
+A pack of 20 copy-and-paste prompts that turn a chatbot such as ChatGPT, Claude or Gemini into an administrative assistant. It covers emails, chasers, meetings, scheduling, travel, events, onboarding, reports, spreadsheets, data clean-up, vendor quotes and a weekly review. It helps office administra
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_vB98vJPVpD93ahAsyIKAGBATXczzhqareUWEq2wVRoL)
 
