@@ -1,5 +1,11 @@
 ## Products
 
+### RAR to ZIP Batch Runner Kit
+
+Four small awk tools that run a whole folder of RAR files through conversion to ZIP: they build a numbered job queue with safe output names, write the unrar and zip shell commands, turn the run log into a retry list, and report how much space the ZIPs take compared with the RARs. They help anyone wi
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_g2FpINYcFk3YesZ58qfIKKJeylUVFmYN4HtHT0echAn)
+
 ### RAW to JPEG Batch Runner Kit: Commands, Batches, Retries
 
 Four small awk tools that turn a plain list of RAW file names into ready-to-run conversion commands, split big jobs into batches, summarize the converter log, and list the files that failed so you can retry them. They help photographers who convert large folders of RAW files with ImageMagick or dcra
