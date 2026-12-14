@@ -332,7 +332,7 @@ A pack of 12 fill-in-the-blank prompts that help you choose affiliate products, 
 
 ### AI Prompts for Advertising: 14 Ad Copy and Campaign Prompts
 
-A pack of 14 ready-to-paste prompts that help you plan and write advertising with a chatbot. It covers audience research, selling points, ad angles, search and social ad copy, video scripts, landing pages, testing and honest-claims checks. It suits small business owners, freelancers and marketers wh
+A pack of 20 ready-to-paste prompts that help you plan, write, check and improve advertising with a chatbot. It covers a reusable business brief, audience and competitor research, offers, search, social, video, retargeting, local and email ads, landing pages, testing and results review. It suits sma
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fv5Xk2R9bppXDORC6ti3y0zkYL0CWVw5y5PBU3AvFva)
 
