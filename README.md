@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Tip Chart for Restaurants: Chart, Split and Log
+
+Seven printable pages for tipping at restaurants: a ready-made tip chart, a check-splitting chart, easy mental math shortcuts, a shared-check page, a page for your own tipping rules, a tip log and a before-you-pay checklist. It helps anyone who wants to tip fairly and quickly without doing math at t
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_x4zWRY43X5XWtkFIVQdN6knS5cRV48u2mHHCW0NVJZ8)
+
 ### RAR to ZIP Batch Runner Kit
 
 Four small awk tools that run a whole folder of RAR files through conversion to ZIP: they build a numbered job queue with safe output names, write the unrar and zip shell commands, turn the run log into a retry list, and report how much space the ZIPs take compared with the RARs. They help anyone wi
