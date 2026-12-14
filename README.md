@@ -1,5 +1,11 @@
 ## Products
 
+### Custom GPT for SEO: Ready-to-Set-Up SEO Assistant
+
+A specialist SEO assistant you set up in ChatGPT, Claude or Gemini. It helps site owners, bloggers and small marketing teams plan keywords, write search-friendly titles and outlines, improve on-page content, and follow a simple monthly SEO routine. It asks for your site details first and is honest t
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_awGBLipqpJvyaAItDNLhGqqfiO9fioH5P226H1FucdX)
+
 ### Custom GPT for Sales: Call Prep and Follow-Up Coach
 
 A ready-to-set-up sales assistant that helps you research a prospect's situation, plan discovery calls, handle objections honestly, and write short follow-up emails. It helps salespeople, founders and small business owners who sell to other businesses or to individuals and want consistent, professio
