@@ -1,5 +1,11 @@
 ## Products
 
+### Custom GPT for Sales: Call Prep and Follow-Up Coach
+
+A ready-to-set-up sales assistant that helps you research a prospect's situation, plan discovery calls, handle objections honestly, and write short follow-up emails. It helps salespeople, founders and small business owners who sell to other businesses or to individuals and want consistent, professio
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_omFSxMQ7a1vdOgCfnaSbxNtIFVeBM92xrtz3n2D6yRx)
+
 ### Printable Chore Chart for Roommates: 7-Page Pack
 
 Seven printable pages for sharing housework fairly: a chore list, a four-week rotation, a weekly check-off grid, a missed chore and swap log, a shared supplies log, a monthly deep clean checklist and a house meeting checklist. It helps roommates and flatmates keep the home clean and avoid arguments 
