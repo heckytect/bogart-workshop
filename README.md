@@ -1,5 +1,11 @@
 ## Products
 
+### Recorder Finger Chart for Beginners: Printable Pack
+
+Seven printable pages for a beginner learning the soprano (descant) recorder: a finger chart for ten notes, a note-reading page, a first-day checklist, a practice log, a song tracker, a fix-it page for squeaks and a milestone checklist. It helps adults, children and parents or teachers who want one 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_93OpLmiPVlfzAvUWaUq2FcYwT5emzn3fB1EuU3qcWpf)
+
 ### Eye Care Records Organizer: Glasses, Visits, Lenses
 
 Six printable pages for keeping your eye care paperwork in one place: a glasses and lenses record, an eye appointment log, a question checklist for eye visits, a contact lens wear log, a family visit due date page and a glasses care checklist. It is a record keeper and not an eye test, and it does n
