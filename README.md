@@ -1,5 +1,11 @@
 ## Products
 
+### AI Assistant for Seniors: Patient Tech Helper and Scam Spotter
+
+A patient, plain-spoken assistant that helps older adults with everyday technology: phones, video calls, email, photos, online forms and spotting scams. It explains one small step at a time, never rushes, and never asks for passwords or card numbers. It also helps family members who want to set it u
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_rE7KfwJziJG6ibfdo7owBGgkHg78tihiT67mU37QAXk)
+
 ### Custom GPT for SEO: Ready-to-Set-Up SEO Assistant
 
 A specialist SEO assistant you set up in ChatGPT, Claude or Gemini. It helps site owners, bloggers and small marketing teams plan keywords, write search-friendly titles and outlines, improve on-page content, and follow a simple monthly SEO routine. It asks for your site details first and is honest t
