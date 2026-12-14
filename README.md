@@ -1,5 +1,11 @@
 ## Products
 
+### Eye Care Records Organizer: Glasses, Visits, Lenses
+
+Six printable pages for keeping your eye care paperwork in one place: a glasses and lenses record, an eye appointment log, a question checklist for eye visits, a contact lens wear log, a family visit due date page and a glasses care checklist. It is a record keeper and not an eye test, and it does n
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Xz1CJHpHxTlMZNNU6BWBwTzL5uL3uezlPiVpZ1auzVh)
+
 ### Printable Tip Chart for Restaurants: Chart, Split and Log
 
 Seven printable pages for tipping at restaurants: a ready-made tip chart, a check-splitting chart, easy mental math shortcuts, a shared-check page, a page for your own tipping rules, a tip log and a before-you-pay checklist. It helps anyone who wants to tip fairly and quickly without doing math at t
