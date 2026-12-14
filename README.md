@@ -314,13 +314,13 @@ A pack of 14 fill-in-the-blank prompts that help you move an app from rough idea
 
 ### AI Prompts for Anime Styles: 14 Prompt Builder Pack
 
-A pack of 14 ready-to-paste chatbot prompts that help you describe, compare and refine anime styles, then turn your ideas into detailed prompts for any AI image generator. It helps hobbyists, fan artists, writers, game makers and social media creators get the look they imagine, from retro cel animat
+A pack of 20 ready-to-paste chatbot prompts that help you pick an anime style, describe it in clear words, and turn your idea into detailed prompts for any AI image generator. It covers character design, backgrounds, lighting, retro cel, pastel romance, action, cozy slice of life, chibi, manga pages
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hitm3XMKkIHsdyqWn0aSDFpbeu8XcPJwDMVQY0U7bZQ)
 
 ### ChatGPT Prompts for Airline Tickets: 12 Flight Planning Prompts
 
-A pack of 12 ready-to-paste prompts that help you plan, compare and manage airline tickets with a chatbot. It covers flexible-date planning, comparing fares and baggage rules, layover checks, change and refund questions, delay and compensation letters, and a pre-flight checklist. It helps casual tra
+A pack of 18 ready-to-paste prompts that help you plan, compare, book and manage airline tickets with a chatbot. It covers flexible dates, nearby airports, fare and baggage comparison, layover risk, points value, booking confirmation checks, changes and refunds, disruption plans and claim letters. I
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dIxiGzk02PFgWqy4itXt6T5Vp1NOLWGTJdIsv4T5JRK)
 
