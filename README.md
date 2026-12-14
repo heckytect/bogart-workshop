@@ -326,7 +326,7 @@ A pack of 12 ready-to-paste prompts that help you plan, compare and manage airli
 
 ### Prompt Templates for an AI Agent: 14 Ready-to-Use Prompts
 
-A pack of 14 fill-in-the-blank prompt templates for designing, writing, testing and fixing the instructions of an AI agent, such as a support helper, research assistant or inbox triager. It helps beginners and busy builders turn a vague idea into a clear agent prompt with a role, tools, limits and o
+A pack of 20 fill-in-the-blank prompt templates for designing, writing, testing and fixing the instructions of an AI agent, such as a support helper, research assistant, inbox triager or writing assistant. It helps beginners and busy builders turn a vague idea into a clear agent prompt with a role, 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_PdHqCgGPNPhn338Q2BgrHxHdTYki4VseMaEV11l60GJ)
 
