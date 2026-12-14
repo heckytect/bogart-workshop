@@ -332,7 +332,7 @@ A pack of 14 fill-in-the-blank prompt templates for designing, writing, testing 
 
 ### AI Prompts for Affiliate Marketing: 12 Honest Content Prompts
 
-A pack of 12 fill-in-the-blank prompts that help you choose affiliate products, plan content, write honest reviews and comparisons, draft emails and social posts, and check your work for clear disclosure. It is for beginner and part-time affiliate marketers, bloggers and creators who want faster dra
+A pack of 20 fill-in-the-blank prompts that cover the whole affiliate workflow: choosing a niche and programs, planning content around search intent, writing honest reviews, comparisons, tutorials and emails, and checking drafts for clear disclosure. It is for beginner and part-time affiliate market
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_WAz9girPVO3yaphY5JBnJ5VAzT7AfBTYPinoX0QQOMx)
 
