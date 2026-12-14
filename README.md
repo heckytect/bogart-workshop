@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Chore Chart for Roommates: 7-Page Pack
+
+Seven printable pages for sharing housework fairly: a chore list, a four-week rotation, a weekly check-off grid, a missed chore and swap log, a shared supplies log, a monthly deep clean checklist and a house meeting checklist. It helps roommates and flatmates keep the home clean and avoid arguments 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2uwPyy0qrgcgpe8tvcKXF2WTZ1Nj4sMf2gxOX0zxHK9)
+
 ### Recorder Finger Chart for Beginners: Printable Pack
 
 Seven printable pages for a beginner learning the soprano (descant) recorder: a finger chart for ten notes, a note-reading page, a first-day checklist, a practice log, a song tracker, a fix-it page for squeaks and a milestone checklist. It helps adults, children and parents or teachers who want one 
