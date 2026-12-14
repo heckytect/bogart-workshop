@@ -308,7 +308,7 @@ A pack of 12 ready-to-paste prompts that show how to use ChatGPT or any chatbot 
 
 ### AI Prompts for App Development: 14 Ready-to-Use Prompts
 
-A pack of 14 fill-in-the-blank prompts that help you move an app from rough idea to shipped product with a chatbot. It covers idea checks, user stories, screen flows, data models, code review, debugging, testing, and launch prep. It helps solo makers, students, and small teams who want clearer plans
+A pack of 20 fill-in-the-blank prompts that take an app from rough idea to launch and beyond with a chatbot. It covers idea checks, user research, user stories, screen flows, data models, APIs, code, debugging, refactoring, testing, accessibility, security, performance, launch, and post-launch feedb
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_LX9RCR9PfGolq465dgXlaElpB11617IFy9Ib83u0YZ4)
 
