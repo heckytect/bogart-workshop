@@ -1,5 +1,11 @@
 ## Products
 
+### Claude Skills for Social Media Marketing: 5-Skill Pack
+
+Five Agent Skills that help Claude build a brand voice guide, plan a content calendar, write platform-ready posts, turn one long piece into many posts, and review post performance. They help small business owners, freelancers and marketers who run social accounts without a big team.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5vwUFwSefdBfF8H1NjZEHEuBba6NTVdpzv99S4EWem2)
+
 ### Small Business AI Workflows: Inbox, Invoices, Weekly Brief
 
 Four ready-to-run workflow skills for a small business: sort and answer the customer inbox, chase overdue invoices politely, turn a week of messy notes into a Monday briefing, and fix an AI workflow whose output keeps coming out wrong. They help owners and small teams who want working routines, not 
