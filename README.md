@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Sales Prospecting: Reusable Prompt Builder
+
+An assistant that builds, tests and improves reusable AI prompts for sales prospecting. You give it your offer and your buyer, and it creates fill-in-the-blank prompts for account research notes, personalization lines, first emails, call prep and reply triage. It helps SDRs, founders and sales manag
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_inYFTQg1cS1FSpbXrFerSglCyRGP9atukNodF0dbZi7)
+
 ### Claude Skills for Software Development: 4-Skill Pack
 
 Four Agent Skills that teach Claude to review code, debug step by step, write useful tests and write clear pull request descriptions. They help solo developers, small teams and students get consistent, careful results from an AI agent on everyday coding work.
