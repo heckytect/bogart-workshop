@@ -356,7 +356,7 @@ Eight printable pages for turning inch fractions into decimals and millimeters: 
 
 ### Prompt Templates for AI: 14 Fill-in-the-Blank Templates
 
-A pack of 14 reusable fill-in-the-blank prompt templates for any chatbot, covering everyday work such as emails, summaries, plans, comparisons, feedback and brainstorming. It also includes templates that build and fix your own prompts. It helps beginners and busy people get clear, usable answers wit
+A pack of 18 reusable fill-in-the-blank prompt templates for ChatGPT, Claude, Gemini or any chatbot. It covers emails, summaries, plans, decisions, feedback, learning, research questions and meeting prep, plus templates that build, test and fix your own prompts. It helps beginners and busy people ge
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0ltSy3y3DsmPalEGM1DVTkrLEdf8S2j2bVcWe24aPd1)
 
