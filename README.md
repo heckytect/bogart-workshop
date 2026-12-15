@@ -362,7 +362,7 @@ A pack of 14 reusable fill-in-the-blank prompt templates for any chatbot, coveri
 
 ### How to Use ChatGPT for Assignments: 12 Prompt Pack
 
-A pack of 12 ready-to-paste prompts that show how to use ChatGPT or any chatbot as a helper for school and college assignments. It covers understanding the brief, planning your time, outlining, getting feedback, and checking your work, while keeping the thinking and writing yours. It helps students 
+A pack of 20 ready-to-paste prompts for using ChatGPT, Claude or Gemini as a study helper on school and college assignments. It covers decoding the brief, planning your time, understanding the material, outlining, testing your argument, getting feedback, and a final check, while keeping the thinking
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_EXh1bd5qlSQv8QS8q0tUiLl5TYpCBW4NUXrT43N2m4C)
 
