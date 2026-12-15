@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Stock Trading: Journal, Risk and Discipline
+
+A pack of 12 ready-to-paste prompts that help you build a written trading routine: set rules, size risk, journal each trade, review your week and handle emotional moments. It is for beginner and part-time traders who want more discipline and consistency. It does not research companies, give financia
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dcMtP35tRWGMHwPwZP1b1epXGP5HsNxLxuWsP2rVOl2)
+
 ### Stock Analysis Workbench: Filings, Valuation, Journal
 
 Four Agent Skills for self-directed investors who want to dig into a company from documents they paste in. They read annual report sections for risks and accounting warning signs, build low, base and high valuation scenarios and a what-is-priced-in check, compare several companies side by side, and 
