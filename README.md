@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Social Media Posts: 14 Prompt Pack
+
+A pack of 14 ready-to-paste prompts that help you plan, write and improve social media posts with ChatGPT, Claude or Gemini. It is for small business owners, creators, freelancers and community managers who want consistent, on-brand posts without staring at a blank screen.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xqIYwnSbrF1aaFWpHwR0XI6QkN2DBNG9Z3xUi2UonCo)
+
 ### Claude Skills for Social Media Marketing: 5-Skill Pack
 
 Five Agent Skills that help Claude build a brand voice guide, plan a content calendar, write platform-ready posts, turn one long piece into many posts, and review post performance. They help small business owners, freelancers and marketers who run social accounts without a big team.
