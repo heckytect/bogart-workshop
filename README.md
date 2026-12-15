@@ -1,5 +1,11 @@
 ## Products
 
+### Small Business AI Workflows: Inbox, Invoices, Weekly Brief
+
+Four ready-to-run workflow skills for a small business: sort and answer the customer inbox, chase overdue invoices politely, turn a week of messy notes into a Monday briefing, and fix an AI workflow whose output keeps coming out wrong. They help owners and small teams who want working routines, not 
+
+9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jdaLcZ0ySl5XkZBgp9IYFP1rmNUqg96QpwKLr34QU0f)
+
 ### AI Prompts for Sales Prospecting: Reusable Prompt Builder
 
 An assistant that builds, tests and improves reusable AI prompts for sales prospecting. You give it your offer and your buyer, and it creates fill-in-the-blank prompts for account research notes, personalization lines, first emails, call prep and reply triage. It helps SDRs, founders and sales manag
