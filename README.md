@@ -1,5 +1,11 @@
 ## Products
 
+### Claude Skills for Software Development: 4-Skill Pack
+
+Four Agent Skills that teach Claude to review code, debug step by step, write useful tests and write clear pull request descriptions. They help solo developers, small teams and students get consistent, careful results from an AI agent on everyday coding work.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_J0y71LxnG93AlteTFzkY9C0HudZmYSWxVw7MF3AP3hP)
+
 ### AI Prompts for Sports Betting: Odds Math & Limits Coach
 
 A custom assistant that explains betting odds, converts between American, decimal and fractional formats, works out implied probability, bookmaker margin and parlay math, and helps you keep a clear record and a firm spending limit. It never recommends what to bet on and never promises results. It he
