@@ -1,5 +1,11 @@
 ## Products
 
+### AI Workflow for Software Engineers: Team and Comms Prompts
+
+A pack of 14 prompts for the work software engineers do around the code: daily planning, standups, design docs, review conversations, stakeholder updates, on-call handoffs, release notes and career notes. It helps working engineers and tech leads save time on writing and coordination so they can spe
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SYLdXv1i2OGr1PF83L8UxsC3Fz4xg2Hy3G4Ym02YMRB)
+
 ### AI Assistant for Seniors: Patient Tech Helper and Scam Spotter
 
 A patient, plain-spoken assistant that helps older adults with everyday technology: phones, video calls, email, photos, online forms and spotting scams. It explains one small step at a time, never rushes, and never asks for passwords or card numbers. It also helps family members who want to set it u
@@ -506,6 +512,6 @@ A pack of eight printable pages for tracking the money you earn and spend: an in
 
 ### Household Budget Printable Pack with Spreadsheet Files
 
-Eight printable pages for running a household budget: monthly income, a fixed bills tracker, yearly and irregular costs, a plan against actual with a last-month column, a daily spending log, a weekly category tally, savings and debt goals with months to go, and a monthly routine with a summary of th
+Eight printable pages for running a household budget: a monthly routine with key figures, income, fixed bills, yearly and irregular costs, a plan against actual that marks fixed and flexible spending, a daily spending log, a weekly tally that sits next to your planned amounts, and savings and debt g
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_cZkJQTFfavP5TUiPn6wZHohKYmNsGPD92rRed0OfHvQ)
