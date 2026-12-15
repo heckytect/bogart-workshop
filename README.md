@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Sports Betting: Odds Math & Limits Coach
+
+A custom assistant that explains betting odds, converts between American, decimal and fractional formats, works out implied probability, bookmaker margin and parlay math, and helps you keep a clear record and a firm spending limit. It never recommends what to bet on and never promises results. It he
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_T95Kf1GcEBJUs9vnoK6fXO9yKGBwcmp1p1yzw3FvEim)
+
 ### AI Workflow for Software Engineers: Team and Comms Prompts
 
 A pack of 14 prompts for the work software engineers do around the code: daily planning, standups, design docs, review conversations, stakeholder updates, on-call handoffs, release notes and career notes. It helps working engineers and tech leads save time on writing and coordination so they can spe
