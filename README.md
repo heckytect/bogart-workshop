@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Starting a Business From Scratch
+
+A pack of 14 ready-to-paste prompts that walk you from a rough idea to a first launch plan using ChatGPT, Claude or Gemini. It covers idea checking, customers, business model, pricing, costs, first sales, and a 90-day plan. It helps first-time founders, side-hustlers and career changers who have no 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KpxkMH8nPYD65bpXYM0fumtJRnFK3Eohl2nNe1RazLI)
+
 ### ChatGPT Prompts for Social Media Posts: 14 Prompt Pack
 
 A pack of 14 ready-to-paste prompts that help you plan, write and improve social media posts with ChatGPT, Claude or Gemini. It is for small business owners, creators, freelancers and community managers who want consistent, on-brand posts without staring at a blank screen.
