@@ -1,5 +1,11 @@
 ## Products
 
+### Stock Analysis Workbench: Filings, Valuation, Journal
+
+Four Agent Skills for self-directed investors who want to dig into a company from documents they paste in. They read annual report sections for risks and accounting warning signs, build low, base and high valuation scenarios and a what-is-priced-in check, compare several companies side by side, and 
+
+9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_9zjHmt7NReLJ4eVEheVH4kaxz3lCEaRoVsMmv0rLpr9)
+
 ### ChatGPT Prompts for Starting a Business From Scratch
 
 A pack of 14 ready-to-paste prompts that walk you from a rough idea to a first launch plan using ChatGPT, Claude or Gemini. It covers idea checking, customers, business model, pricing, costs, first sales, and a 90-day plan. It helps first-time founders, side-hustlers and career changers who have no 
