@@ -566,6 +566,6 @@ A pack of eight printable pages for tracking the money you earn and spend: an in
 
 ### Household Budget Printable Pack with Spreadsheet Files
 
-Eight printable pages for running a household budget: a monthly routine with key figures, income, fixed bills, yearly and irregular costs, a plan against actual that marks fixed and flexible spending, a daily spending log, a weekly tally that sits next to your planned amounts, and savings and debt g
+Eight printable pages for running a household budget: a monthly routine with key figures, income, fixed bills, yearly and irregular costs with a catch-up calculation, a plan against actual that marks fixed and flexible spending, a daily spending log, a weekly tally and savings and debt goals with mo
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_cZkJQTFfavP5TUiPn6wZHohKYmNsGPD92rRed0OfHvQ)
