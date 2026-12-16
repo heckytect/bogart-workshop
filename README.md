@@ -524,7 +524,7 @@ A pack of 20 ready-to-paste prompts that turn a chatbot into a patient photo-edi
 
 ### ChatGPT Prompts to Edit a Photo: 12 Ready-to-Use Prompts
 
-A pack of 18 copy-and-paste prompts for chatbots that can edit or advise on photos. It covers diagnosis, lighting, color, product shots, portraits, backgrounds, object removal, cropping, restoring old photos, social media sizing, batch consistency and step-by-step instructions for any editing app. I
+A pack of 20 copy-and-paste prompts for ChatGPT, Gemini, Claude and similar chatbots that edit or advise on photos. It covers diagnosis, lighting, color, straightening, cropping, product, food and room photos, portraits, background changes, object removal, old-photo restoration, fixing a bad result 
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ibI9D8KwhQpEXShk8djRsm0l1vzEcx89xOArQ0WwXkg)
 
