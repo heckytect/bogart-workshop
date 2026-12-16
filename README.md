@@ -1,5 +1,11 @@
 ## Products
 
+### smolagents Prompt Templates: Debug, Migrate, Test
+
+Four Agent Skills for developers who already use Hugging Face smolagents and need to fix, upgrade and verify their custom prompt templates. They trace a bad agent run back to the template line that caused it, carry your customizations over to a new smolagents version, build a small before and after 
+
+9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_CTxDgP19Uchvo42B46DBXt54oGWw4a6JxUPhB2Rs8ce)
+
 ### Semantic Kernel Prompt Templates Helper: YAML, Handlebars
 
 A specialist assistant that helps you write, fix and organise prompt templates for Microsoft Semantic Kernel. It drafts the template text, the YAML config, input variables and execution settings in the template format you choose. It suits .NET and Python developers who are new to Semantic Kernel or 
