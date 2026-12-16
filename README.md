@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template SillyTavern: 12 Character Card Prompts
+
+A pack of 12 prompts that you paste into a chatbot such as ChatGPT, Claude or Gemini to draft the text you need for SillyTavern: character descriptions, first messages, example dialogue, system prompt templates, lorebook entries, personas and chat summaries. It helps hobbyist writers and roleplayers
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RX9lMhzXH55bti9Uv28YfraewpQblbV9mXtHo0i67zv)
+
 ### AI Selfie Avatar and Sticker Pack Prompt Maker
 
 This assistant turns one selfie into a matching set of avatars, stickers, emoji-style icons or themed portraits. It writes a reusable style lock prompt, so every image in the set keeps the same look. It helps creators, gamers, teachers, small business owners and anyone who wants a consistent cartoon
