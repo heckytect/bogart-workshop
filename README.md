@@ -338,7 +338,7 @@ A pack of 14 fill-in-the-blank prompts that help you sharpen your own academic w
 
 ### AI Prompts for Architectural Rendering: 12 Prompt Pack
 
-A pack of 12 fill-in-the-blank prompts that help you write clear, detailed prompts for AI image tools to render buildings, interiors, landscapes and site views. It also helps you review and revise results. It is for architecture students, designers, home renovators, real estate marketers and anyone 
+A pack of 18 fill-in-the-blank prompts that turn a chatbot into your rendering prompt writer. It covers exteriors, interiors, renovations, landscapes, aerial views, lighting, material close-ups, consistent image series, critique and captions. It is for architecture students, designers, home renovato
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_aaRcZQKQBIVDQRD9gAwsLkP1VZFfoYzvATyqh3yWNPA)
 
@@ -524,7 +524,7 @@ A pack of 20 ready-to-paste prompts that turn a chatbot into a quiz master, flas
 
 ### ChatGPT Prompts for Better Answers: 14 Prompt Pack
 
-A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from ChatGPT, Claude or Gemini. It follows a five-step routine of asking, shaping, checking, repairing and acting, with a problem chooser, a request scorecard, ready-made combinations, a standing-ins
+A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from ChatGPT, Claude or Gemini. It follows a five-step routine of asking, shaping, checking, repairing and acting, with a problem chooser, a request scorecard, a fill-in request formula, ready-made c
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_gwaa7YLblrHN1D5EvCLtTpg9knwpViBbfmlZV08sRrb)
 
