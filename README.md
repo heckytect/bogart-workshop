@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template for Sora 2: Short Story and Film Scenes
+
+A pack of 13 fill-in chatbot prompts that turn a story idea into ready-to-paste Sora 2 prompts for short films, scenes and multi-shot sequences. It covers scene building, shot lists, character consistency, dialogue and sound, camera moves, lighting and fixing results. It helps hobby filmmakers, writ
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_cgRYWfGFT2O77zmkXQ8cfpuWub8kH4RyWIgNc4HkquQ)
+
 ### smolagents Prompt Templates: Debug, Migrate, Test
 
 Four Agent Skills for developers who already use Hugging Face smolagents and need to fix, upgrade and verify their custom prompt templates. They trace a bad agent run back to the template line that caused it, carry your customizations over to a new smolagents version, build a small before and after 
