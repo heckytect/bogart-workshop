@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template for Suno: Reusable Song Spec Sheets
+
+A pack of 12 chatbot prompts that build reusable Suno templates instead of one-off songs: a personal style library, genre-specific fill-in sheets, a tag cheat sheet, a revision log and a batch planner. It helps regular Suno users, video creators and small teams who make many songs and want consisten
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yYctO0o4ABlNL2ZiA4PuSDexHu3S3zVGimMIl0wH8qb)
+
 ### Spring AI PromptTemplate Refactor and Debug Toolkit
 
 Three Agent Skills for Java developers who already use Spring AI. One moves hard-coded prompt strings into versioned template files, one diagnoses PromptTemplate errors such as brace clashes, missing variables and unfilled placeholders, and one writes offline tests that guard templates against regre
