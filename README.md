@@ -1,5 +1,11 @@
 ## Products
 
+### Spring AI PromptTemplate Refactor and Debug Toolkit
+
+Three Agent Skills for Java developers who already use Spring AI. One moves hard-coded prompt strings into versioned template files, one diagnoses PromptTemplate errors such as brace clashes, missing variables and unfilled placeholders, and one writes offline tests that guard templates against regre
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_JWJjgEuafEwsnk8iKT6mbrGqkSuu5LLziLBbf2dVck4)
+
 ### Prompt Template for Sora 2: Short Story and Film Scenes
 
 A pack of 13 fill-in chatbot prompts that turn a story idea into ready-to-paste Sora 2 prompts for short films, scenes and multi-shot sequences. It covers scene building, shot lists, character consistency, dialogue and sound, camera moves, lighting and fixing results. It helps hobby filmmakers, writ
