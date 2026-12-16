@@ -1,5 +1,11 @@
 ## Products
 
+### Semantic Kernel Prompt Templates Helper: YAML, Handlebars
+
+A specialist assistant that helps you write, fix and organise prompt templates for Microsoft Semantic Kernel. It drafts the template text, the YAML config, input variables and execution settings in the template format you choose. It suits .NET and Python developers who are new to Semantic Kernel or 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_r9dWiQJEu0inB8QgONTzGJyIjSVUY9nB10f0h0YlJlr)
+
 ### Prompt Template SillyTavern: 12 Character Card Prompts
 
 A pack of 12 prompts that you paste into a chatbot such as ChatGPT, Claude or Gemini to draft the text you need for SillyTavern: character descriptions, first messages, example dialogue, system prompt templates, lorebook entries, personas and chat summaries. It helps hobbyist writers and roleplayers
@@ -536,7 +542,7 @@ A pack of 20 ready-to-paste prompts that turn a chatbot into a quiz master, flas
 
 ### ChatGPT Prompts for Better Answers: 14 Prompt Pack
 
-A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from ChatGPT, Claude or Gemini. It follows a five-step routine of asking, shaping, checking, repairing and acting, with a problem chooser, a request scorecard, a fill-in request formula, ready-made c
+A pack of 20 ready-to-paste prompts that help you get clearer, more accurate and more useful answers from ChatGPT, Claude or Gemini. It follows a five-step routine of asking, shaping, checking, repairing and acting, with a problem chooser, a request scorecard, ready-made combinations, a seven-day pr
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_gwaa7YLblrHN1D5EvCLtTpg9knwpViBbfmlZV08sRrb)
 
