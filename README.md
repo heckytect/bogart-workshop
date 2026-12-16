@@ -374,7 +374,7 @@ A pack of 12 fill-in-the-blank prompts that help you create aesthetic, mood-driv
 
 ### ChatGPT Prompts for Academic Writing: 14 Editing Prompts
 
-A pack of 14 fill-in-the-blank prompts that help you sharpen your own academic writing with ChatGPT, Claude or Gemini. They cover thesis statements, paragraph structure, abstracts, literature review organisation, tone, counterarguments, reviewer responses and final proofreading. It helps undergradua
+A pack of 20 fill-in-the-blank prompts that help you plan, sharpen and check your own academic writing with ChatGPT, Claude or Gemini. They are organised by writing stage, from research question and argument map to methods, discussion, conclusion, rubric self-marking, reviewer replies and final proo
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5AQ6B6xur8Tk5DaufjBi0cgZDGE6q7saDflUw3oVQNn)
 
