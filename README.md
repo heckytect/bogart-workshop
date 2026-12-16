@@ -1,5 +1,11 @@
 ## Products
 
+### AI Selfie Avatar and Sticker Pack Prompt Maker
+
+This assistant turns one selfie into a matching set of avatars, stickers, emoji-style icons or themed portraits. It writes a reusable style lock prompt, so every image in the set keeps the same look. It helps creators, gamers, teachers, small business owners and anyone who wants a consistent cartoon
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GskrT6cRICYscfqHvdahpA1rmHFbC9LqgvX6I3RTL3f)
+
 ### AI Prompts for Stock Trading: Journal, Risk and Discipline
 
 A pack of 12 ready-to-paste prompts that help you build a written trading routine: set rules, size risk, journal each trade, review your week and handle emotional moments. It is for beginner and part-time traders who want more discipline and consistency. It does not research companies, give financia
