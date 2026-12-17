@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT for Shopping: Briefs, Specs, Groceries, Returns
+
+Four Agent Skills that help you use an AI assistant at the points where shopping usually goes wrong. They turn a vague wish into a clear shopping brief, decode confusing spec sheets, plan a weekly grocery list within budget, and draft return and warranty messages for you to send. They help everyday 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ixpLyJXqh1uaasRisbdZIv5sUU0x3PHnZV9Tl2Rjg9U)
+
 ### Prompt Template for Suno: Reusable Song Spec Sheets
 
 A pack of 12 chatbot prompts that build reusable Suno templates instead of one-off songs: a personal style library, genre-specific fill-in sheets, a tag cheat sheet, a revision log and a batch planner. It helps regular Suno users, video creators and small teams who make many songs and want consisten
@@ -488,7 +494,7 @@ A pack of 18 ready-to-paste prompts that help you use a chatbot at every stage o
 
 ### ChatGPT Prompts for Teachers: 16 Printable Prompt Pack
 
-A pack of 20 ready-to-paste prompts for teachers: a one-time classroom profile, lesson and unit plans, warm-ups, quizzes with answer-key checking, rubrics, differentiation, English learner support, feedback, family emails and report comments. Each prompt asks the chatbot for a specific format and to
+A pack of 20 ready-to-paste prompts for planning lessons and units, writing quizzes and rubrics, differentiating work, supporting English learners, giving feedback, and drafting family emails and report comments. It also has a prompt that checks AI-made answer keys and one that fixes weak prompts. I
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xMogiqCQKQxmBoqt8cMRjb7AxcbN7WgT6P5We09tVNF)
 
