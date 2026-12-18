@@ -368,7 +368,7 @@ A printable planner for moving your phone number from a physical SIM card to an 
 
 ### AI Tools for Architecture: Studio Adoption Prompts
 
-A pack of 12 prompts that help an architecture studio choose, test, set rules for and roll out AI tools, instead of just writing with them. It covers needs audits, tool comparisons, vendor questions, pilot plans, a use policy, client disclosure, confidentiality checks, training and review. It helps 
+A pack of 19 prompts that help an architecture studio choose, test, set rules for and roll out AI tools, from the first needs audit to a quarterly review and an exit plan. It also includes a worked example, a decision file structure and a clear order to follow. It helps studio directors, practice ma
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_u7YDBmg9hjVKJsRcZZ3Fm1A9IGS3mhtQpLPe70T4gSW)
 
