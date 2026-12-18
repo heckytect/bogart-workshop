@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to See What It Knows About You
+
+A specialist assistant that helps you find out what an AI chatbot has stored or inferred about you. It gives you prompts to run, helps you sort the answers into stated facts, saved memory and guesses, and guides you through cleaning up memory and privacy settings. It helps anyone who wants a privacy
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YjBpA4s5DTEZdluiKqdZkLP19NBzSUDiz2YLp0Rnrg0)
+
 ### ChatGPT for Shopping: Briefs, Specs, Groceries, Returns
 
 Four Agent Skills that help you use an AI assistant at the points where shopping usually goes wrong. They turn a vague wish into a clear shopping brief, decode confusing spec sheets, plan a weekly grocery list within budget, and draft return and warranty messages for you to send. They help everyday 
@@ -458,7 +464,7 @@ Eight printable pages for running birthdays in a classroom: a family questions c
 
 ### Printable Conversion Chart for mm to Inches: 6-Page Pack
 
-Eight printable pages for changing millimeters to inches and back: a 1 to 24 mm chart with decimals and ruler fractions, a half millimeter chart, a larger sizes chart, an inches to mm chart that runs up to 2 feet, everyday object sizes, workshop and craft sizes, a drill bit and hole size match page,
+Eight printable pages for changing millimeters to inches and back: a 1 to 24 mm chart with decimals and ruler fractions, a half millimeter chart for fine work, a larger sizes chart, an inches to mm chart that runs up to 2 feet, everyday object sizes, workshop and craft sizes, a personal measurement 
 
 2.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hWt7WNLLRtkf4nnEBTXA1PpK1mxovBOobw0YM3CMSNU)
 
