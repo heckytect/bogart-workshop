@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for School: Homework Planner & Tutor
+
+A custom AI homework guide that helps you understand what an assignment is really asking, break it into steps, get hints instead of answers, and receive feedback on your own drafts. It teaches honest, rule-following use of AI so you learn the material and stay out of trouble. It helps middle school,
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7NTaPgZaYhPRbRCT0XHvmIIrMsDkinj5DlMIj1jdPFS)
+
 ### Scholarship Tracker Template: Printable Pages and Sheets
 
 Seven printable pages to find, schedule, write and track scholarship applications in one place: a search list, a deadline tracker, a documents log, a recommendation request log, an essay planner, an awards and thank-you tracker, and a final check before you submit. Every table also comes as a spread
@@ -386,7 +392,7 @@ A printable cheat sheet that shows how to turn one or many screenshots into a si
 
 ### How to Convert SIM to eSIM: Step-by-Step Checklist Guide
 
-A printable planner for moving your phone number from a physical SIM card to an eSIM without losing your number or getting locked out of accounts. It includes a compatibility check, a pre-switch plan, a phone settings path for iPhone and Android, a two-factor code tracker, a scam warning list, troub
+A printable checklist guide for moving your phone number from a physical SIM card to an eSIM. It covers the phone check, backups, the general conversion steps, a log for your carrier details, troubleshooting answers and a message template for carrier support. It helps anyone switching to an eSIM who
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_o5omUTgIOGr52tXWiBWRrsy7p6q4qVUy74KsS47iTM8)
 
