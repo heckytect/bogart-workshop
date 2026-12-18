@@ -1,5 +1,11 @@
 ## Products
 
+### Printable September Calendar 2027: Daily Planner Pages
+
+Six printable pages for September 2027: a month-at-a-glance calendar, two half-month day-by-day planners, an important dates list, a bills due log and a back-to-routine checklist. It helps students, parents and anyone who wants one clear place to write down every September date.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wYyg6j5Pmh6um9GTX2KhJq4D9LwWh2PMEj8b70mFyot)
+
 ### How to Use ChatGPT for School: Homework Planner & Tutor
 
 A custom AI homework guide that helps you understand what an assignment is really asking, break it into steps, get hints instead of answers, and receive feedback on your own drafts. It teaches honest, rule-following use of AI so you learn the material and stay out of trouble. It helps middle school,
