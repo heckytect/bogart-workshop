@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompt to Stop Agreeing: 12 Honest-Feedback Prompts
+
+A pack of 12 ready-to-paste prompts that push ChatGPT, Claude or Gemini to give honest, balanced answers instead of agreeing with everything you say. It helps anyone who uses a chatbot to check ideas, plans, writing or decisions and wants real pushback, not flattery. A short guide explains how to se
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_1t7cfQTkOCFQctng12G8sbMccl7xNXbpaRAEw485Qmo)
+
 ### ChatGPT Prompts to Sound More Human: 14 Rewrite Prompts
 
 A pack of 14 ready-to-paste prompts that help you turn stiff, generic chatbot text into writing that sounds like a real person wrote it. It helps students, professionals, small business owners and anyone who drafts with AI and wants the final result to sound natural, warm and like their own voice. A
