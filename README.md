@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for SMM: Pick and Use Your AI Tool Stack
+
+An assistant that helps social media managers choose which AI tools to use, combine them into a lean workflow and write better prompts for them. It compares tool types by task, budget and risk, builds a trial plan and tracks time saved. It helps freelancers, agency staff and in-house marketers who f
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_kxlkERxzsotMwUxDsrHgrccuMHXRENxpk1guV2wviYM)
+
 ### ChatGPT Prompt to Summarize Lecture Slides: 12 Prompts
 
 A pack of 12 ready-to-paste prompts that turn lecture slides into clear summaries, study notes, key term lists, and practice questions. It helps college and high school students, adult learners, and anyone who has to review a slide deck before a test, class, or meeting.
