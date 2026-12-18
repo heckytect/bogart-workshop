@@ -1,5 +1,11 @@
 ## Products
 
+### Scholarship Tracker Template: Printable Pages and Sheets
+
+Seven printable pages to find, schedule, write and track scholarship applications in one place: a search list, a deadline tracker, a documents log, a recommendation request log, an essay planner, an awards and thank-you tracker, and a final check before you submit. Every table also comes as a spread
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_IfL69FmifkSRNbpxYtdQtY83UkryIT5hWrH0z4MQ60J)
+
 ### Starting a Homestead Checklist Pack: Printable Planner
 
 Seven printable pages for planning and running the first year of a small homestead: a land and site checklist, a 12-month plan, a start-up cost tracker, a garden planting log, an animal care log, a harvest and food storage log, and a seasonal chores checklist. It helps first-time homesteaders, new r
@@ -410,7 +416,7 @@ A pack of 18 fill-in-the-blank prompts that turn a chatbot into your rendering p
 
 ### Printable Ring Size Chart Pack: Measure and Track Sizes
 
-Eight printable pages for finding and keeping track of ring sizes: a US size chart in millimetres and inches, a US/UK/European conversion page, measuring steps, a finger measuring log set up for different times and conditions, a family and gift size list, a band width guide, a shop comparison page a
+Seven printable pages for finding and keeping track of ring sizes: a size chart in millimetres and inches, step-by-step measuring instructions, a finger measuring log, a family and gift size list, a band width guide, a shop comparison page and a before-you-order checklist. It helps anyone buying a r
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QYenq2wI4lJhrZLO8w5mditFHoWXSTRhEKCoE1ZFB0A)
 
