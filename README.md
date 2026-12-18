@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompt to Summarize Lecture Slides: 12 Prompts
+
+A pack of 12 ready-to-paste prompts that turn lecture slides into clear summaries, study notes, key term lists, and practice questions. It helps college and high school students, adult learners, and anyone who has to review a slide deck before a test, class, or meeting.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_UiSOC55DuHNai8CgQ9iRvwxGKo1nlLS8dZV334Aywi7)
+
 ### Printable September Calendar 2027: Daily Planner Pages
 
 Six printable pages for September 2027: a month-at-a-glance calendar, two half-month day-by-day planners, an important dates list, a bills due log and a back-to-routine checklist. It helps students, parents and anyone who wants one clear place to write down every September date.
