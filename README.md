@@ -1,5 +1,11 @@
 ## Products
 
+### Starting a Homestead Checklist Pack: Printable Planner
+
+Seven printable pages for planning and running the first year of a small homestead: a land and site checklist, a 12-month plan, a start-up cost tracker, a garden planting log, an animal care log, a harvest and food storage log, and a seasonal chores checklist. It helps first-time homesteaders, new r
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_I24g8lCyq7zYaHvvol2l9fpOFcbszoer5HFKk1xLRaT)
+
 ### Printable Checklist for Settling an Estate: 8-Page Pack
 
 Eight printable pages to keep the paperwork after a death in order: a first-weeks checklist, a contacts list, a documents finder, an accounts-to-notify list, an assets and debts list, an expense log, a call and letter log, and a closing checklist. It helps the person looking after a loved one's affa
