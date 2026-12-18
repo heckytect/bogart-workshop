@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Checklist for Settling an Estate: 8-Page Pack
+
+Eight printable pages to keep the paperwork after a death in order: a first-weeks checklist, a contacts list, a documents finder, an accounts-to-notify list, an assets and debts list, an expense log, a call and letter log, and a closing checklist. It helps the person looking after a loved one's affa
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_a8xY7gCUJMYReDFYa3W0Kon1PV3IsFo3HrHBP2nnPqo)
+
 ### ChatGPT Prompts to See What It Knows About You
 
 A specialist assistant that helps you find out what an AI chatbot has stored or inferred about you. It gives you prompts to run, helps you sort the answers into stated facts, saved memory and guesses, and guides you through cleaning up memory and privacy settings. It helps anyone who wants a privacy
