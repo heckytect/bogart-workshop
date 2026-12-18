@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Sound More Human: 14 Rewrite Prompts
+
+A pack of 14 ready-to-paste prompts that help you turn stiff, generic chatbot text into writing that sounds like a real person wrote it. It helps students, professionals, small business owners and anyone who drafts with AI and wants the final result to sound natural, warm and like their own voice. A
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_soAhLNRjXKTGWYESzTvXQQhuJKxGgIAm7zR2m2FC4ma)
+
 ### AI Tools for SMM: Pick and Use Your AI Tool Stack
 
 An assistant that helps social media managers choose which AI tools to use, combine them into a lean workflow and write better prompts for them. It compares tool types by task, budget and risk, builds a trial plan and tracks time saved. It helps freelancers, agency staff and in-house marketers who f
