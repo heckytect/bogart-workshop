@@ -1,5 +1,11 @@
 ## Products
 
+### Weekly Planner Template for Samsung Notes: Printable Pack
+
+Six clean weekly planner pages: a week at a glance, daily time blocks, a priority to-do list, a habit tracker, a deadlines and appointments log, and a Sunday review checklist. Print them on paper, or open the PDF on a Samsung tablet or phone and write on it with a pen or finger. It helps students, w
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iTG5v8EcdbKk7DSHV8mwGsnffJi31xjyZpCty3lKYjF)
+
 ### ChatGPT Prompts for Updating Resume: Change Log Editor
 
 An editor that interviews you about what has changed since your resume was last updated, then edits your existing resume directly and shows a before-and-after change log. It keeps a running list of your recent achievements so the next update is easy. It helps working people who have an old resume an
@@ -293,12 +299,6 @@ Five small awk tools that convert whole columns of angles in text files: radians
 Seven printable pages for students to track reading: a daily reading log, a books-read tracker, a 16-week goal chart, a chapter notes page, a vocabulary log, a want-to-read list and a finish-a-book checklist. It helps school and college students, and parents or teachers who support them, build a ste
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_CtKxb5o580Es6zsyVmnTlofzxYLJSBcUs0BEE3C2Zfn)
-
-### RV Camping Packing List Printable Pack with Checklists
-
-Eight printable pages for planning an RV camping trip: a pre-trip checklist, three packing lists, setup and departure checklists, a meal planner and a campsite cost log. It helps first-time and returning RV campers pack once, forget less and keep trips organised.
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ZzlQ7y7YoTER0wm11SHUmz3TMThaid694Hgv63Ajuul)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
