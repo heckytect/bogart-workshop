@@ -1,5 +1,11 @@
 ## Products
 
+### Log Book Template for SARS: Vehicle Travel Logbook
+
+A printable vehicle logbook for keeping the trip-by-trip travel records that SARS (South African Revenue Service) expects when you claim business travel. It has a vehicle details sheet, a daily trip log, a monthly summary, a vehicle cost log and a year-end checklist. It helps employees, freelancers 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KZe4l2nIy72n6Icpk1BqzsQOEhXWFEz97NBKo44Z1ka)
+
 ### Weekly Planner Template for Samsung Notes: Printable Pack
 
 Six clean weekly planner pages: a week at a glance, daily time blocks, a priority to-do list, a habit tracker, a deadlines and appointments log, and a Sunday review checklist. Print them on paper, or open the PDF on a Samsung tablet or phone and write on it with a pen or finger. It helps students, w
@@ -293,12 +299,6 @@ RadLog is four small awk tools for logs that record angles in radians, such as r
 Five small awk tools that convert whole columns of angles in text files: radians to degrees, degrees to radians, decimal degrees to degrees-minutes-seconds, wrapping angles into a standard range, and summarising a set of angles with a proper circular mean. It helps students, hobby programmers, surve
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mPdhE5RSz7yLAYDmVGKetId7bK97MjflWrblh1IFjtx)
-
-### Reading Tracker Template for Students: Printable Pack
-
-Seven printable pages for students to track reading: a daily reading log, a books-read tracker, a 16-week goal chart, a chapter notes page, a vocabulary log, a want-to-read list and a finish-a-book checklist. It helps school and college students, and parents or teachers who support them, build a ste
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_CtKxb5o580Es6zsyVmnTlofzxYLJSBcUs0BEE3C2Zfn)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
