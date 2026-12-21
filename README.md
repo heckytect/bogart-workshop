@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for UPSC: Prelims, Mains, DAF and CSAT
+
+A pack of 14 prompts built around the way the UPSC Civil Services Examination actually works: directive words, GS paper themes, Prelims statement traps, CSAT, ethics case studies, schemes and reports, and DAF-based interview practice. It helps aspirants who already have books or coaching and want a 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6qLWqgazN93HISDydVJ5iKSYOuUHjf0UPX2TL4ZAN9R)
+
 ### ChatGPT Prompts for UGC Creators: Pitches, Rates, Clients
 
 A pack of 13 prompts for the business side of UGC creating: finding brands, writing pitch emails, building a portfolio, setting rates, reading briefs, handling revisions and keeping clients. It helps new and growing UGC creators who can already make videos but want to get paid work and run it smooth
@@ -293,12 +299,6 @@ Four small awk tools that run a whole folder of RAR files through conversion to 
 Four small awk tools that turn a plain list of RAW file names into ready-to-run conversion commands, split big jobs into batches, summarize the converter log, and list the files that failed so you can retry them. They help photographers who convert large folders of RAW files with ImageMagick or dcra
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ulxrWLfPnsLSTKtg0n0MmJ2QhFCFQQwwYWgml0wMKjY)
-
-### Mix Ratio Percent Kit: Recipes, Fuel and Dilution
-
-Four awk tools for anyone who mixes things by ratio: paint, fuel, concrete, cleaning solutions or garden feed. They turn part ratios such as 2:1:1 into percentages, turn a ratio into real amounts for a batch size, work out the ratio needed for a target strength, and check that a recipe's percentages
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VJMrOctXbG7BG8kH4boSDfA7i1dZ86pGkh8dK0BGpQ1)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
