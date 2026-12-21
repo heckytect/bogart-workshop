@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Understanding Concepts: 12 Prompts
+
+A pack of 12 ready-to-paste prompts that help a chatbot explain hard ideas step by step, test whether you really understand them, and fix the gaps. It helps students, self-learners and professionals who keep reading about a topic without it clicking.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2JbVBOhjwmeZl9Y2IzlKdbZ2AlRvj28lzPyw937RyRm)
+
 ### Surviving Spouse Checklist Pack: Week, Month and Year
 
 Seven printable pages that put the tasks after losing a spouse in time order: a first week checklist, a first month checklist, and a checklist for months two to twelve. Also included are a who-to-notify tracker, a page for jobs your spouse used to handle, a monthly bills tracker and a gentle weekly 
