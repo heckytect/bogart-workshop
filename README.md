@@ -1,5 +1,11 @@
 ## Products
 
+### New Home Setup Checklist: First Night to First 30 Days
+
+Six printable pages for settling into a new home: a first night box checklist, a safety check, a move-in condition report, a utilities call sheet, an unpacking order checklist and a first 30 days plan. It helps renters and buyers who want a clear order of jobs from the day they get the keys.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oyAmJI2ypADblmv826CtrE4whLodcsopuyTMX4eeUmn)
+
 ### LangChain Prompt Templates: Migrate, RAG, JSON, Library
 
 Four Agent Skills for people who already have prompts in their code and want to use them as proper LangChain prompt templates. They convert hard-coded prompt strings into templates, write grounded prompts for question answering over documents, set up prompts that return structured JSON, and organize
@@ -293,12 +299,6 @@ Seven printable pages to organise your retirement planning on paper: a countdown
 Seven printable pages for running a rental home on paper: a showing day checklist, a room-by-room condition walkthrough, a turnover checklist between tenants, a rent payment log, a repair log, a seasonal upkeep checklist and an income and expense tracker. It helps small landlords and first-time owne
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SZrpqjk4ioa3cszMd4o1m3Wz1fVElRkZJCdT10LKV8k)
-
-### Recruitment Tracker Template: Printable Hiring Pack
-
-Seven printable pages for running a hiring round on paper: an open roles overview, a candidate tracker, an interview schedule, a scorecard to compare candidates, a reference check log, a recruiting source and cost tracker, and an offer and first week checklist. It helps small business owners, office
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_C6NOHGeRNZLuQ9rydCm5nuiZO5q7w6MzjbAJ02NCbEi)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
