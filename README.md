@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for UGC Creators: Pitches, Rates, Clients
+
+A pack of 13 prompts for the business side of UGC creating: finding brands, writing pitch emails, building a portfolio, setting rates, reading briefs, handling revisions and keeping clients. It helps new and growing UGC creators who can already make videos but want to get paid work and run it smooth
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iycOGRDsMpA0DqX9bKLJ9viDrIR5rqcYAuXe33WVuda)
+
 ### SAT Error Log Template with Common Mistakes Fix Sheet
 
 A printable SAT error log built around fixing mistakes, not counting them. It pairs a simple log with a one-question deep-dive form, a fix sheet of the most common Math and Reading and Writing traps, and test-day habit checklists. It helps students who keep missing the same kinds of questions and wa
@@ -293,12 +299,6 @@ Four small awk tools that turn a plain list of RAW file names into ready-to-run 
 Four awk tools for anyone who mixes things by ratio: paint, fuel, concrete, cleaning solutions or garden feed. They turn part ratios such as 2:1:1 into percentages, turn a ratio into real amounts for a batch size, work out the ratio needed for a target strength, and check that a recipe's percentages
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VJMrOctXbG7BG8kH4boSDfA7i1dZ86pGkh8dK0BGpQ1)
-
-### RadLog: Clean Radian Sensor Logs in awk
-
-RadLog is four small awk tools for logs that record angles in radians, such as robot, drone, IMU or servo data. It converts a column of a CSV log to degrees, removes the false jumps where angles wrap around pi, computes the true shortest step between samples, and summarises a column in radians and d
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jR8PdkHhI2WTboDASxNsCvqJljLN6coEHoaMK0B28Ct)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
