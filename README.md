@@ -1,5 +1,11 @@
 ## Products
 
+### Personal Expense Tracker Template: Printable Pages
+
+Six printable pages for keeping track of home spending: a daily spending log, a monthly budget against actual spending page, a bills due tracker, a subscriptions list, a savings goals page and a month-end checklist. Every table also comes as a spreadsheet with totals ready to add up. It helps indivi
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_OdRsZwjLjoxZcmc2EyiJJHT4eEouffz3Qv2KM09eChQ)
+
 ### ChatGPT Prompts for Understanding Concepts: 12 Prompts
 
 A pack of 12 ready-to-paste prompts that help a chatbot explain hard ideas step by step, test whether you really understand them, and fix the gaps. It helps students, self-learners and professionals who keep reading about a topic without it clicking.
@@ -293,12 +299,6 @@ Seven simple pages for building habits: a habit picker, a weekly grid, a four we
 Seven printable pages to get ready for a Real ID visit: a documents checklist, a name and date match check, a proof of address page, a name change paper trail, a family tracker, a visit and fee log, and a bring-with-you checklist. It helps anyone renewing or applying for a driver license or state ID
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Y91vpG8qYxFbAXxOYnHo8OxMstx5r94WS1rQW35Ca0l)
-
-### Road Trip Packing List: Clothes, Snacks and Car Kit
-
-Seven printable pages for the parts of a road trip that usually get forgotten: a day-by-day clothes plan, a snack and drink planner, a shopping list for last-minute buys, a car check, an emergency kit list, a back seat fun list and a trip spending log. It helps families, couples and friends pack the
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dRMF5d04MIFOkqUgj6lW67CHMmjX4hCxFO66V4Wlkz0)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
