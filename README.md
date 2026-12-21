@@ -1,5 +1,11 @@
 ## Products
 
+### LangChain Prompt Templates: Migrate, RAG, JSON, Library
+
+Four Agent Skills for people who already have prompts in their code and want to use them as proper LangChain prompt templates. They convert hard-coded prompt strings into templates, write grounded prompts for question answering over documents, set up prompts that return structured JSON, and organize
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ZcnuTYLFKFaUcMpwTnRxx7j3ud15mAZlsSEB03aks1M)
+
 ### Habit Tracker Template: Weekly Grid, Streaks and Review
 
 Seven printable pages for one person building daily habits: a habit list, a weekly habit grid, a daily log, a monthly streak summary, an if-then obstacle plan, a weekly review and a setup checklist. Each table is also saved as a spreadsheet file so you can type in it or print it. It helps adults who
@@ -293,12 +299,6 @@ Seven printable pages for running a rental home on paper: a showing day checklis
 Seven printable pages for running a hiring round on paper: an open roles overview, a candidate tracker, an interview schedule, a scorecard to compare candidates, a reference check log, a recruiting source and cost tracker, and an offer and first week checklist. It helps small business owners, office
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_C6NOHGeRNZLuQ9rydCm5nuiZO5q7w6MzjbAJ02NCbEi)
-
-### Habit Tracker Template for E-Ink Tablets: Printable Pack
-
-Seven simple pages for building habits: a habit picker, a weekly grid, a four week overview, a daily checklist, a sleep and mood log, a slip and restart log, and a weekly review. Print them on paper or load the PDF onto an e-ink notebook and write on it with a stylus. It helps anyone who wants a cle
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YrSJYvvftP7eLxHrSnZU6yQR1YsPqsgbk3zD21Orp52)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
