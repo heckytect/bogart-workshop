@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template User: Organize and Reuse Your Templates
+
+This assistant is a keeper for your personal collection of prompt templates. It turns each template you use into a short use-card with its purpose, blanks, a filled example, known pitfalls and a version note, so you can find and reuse it quickly. It helps anyone who keeps getting templates from othe
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xndQ8DEoXyjvOLnJ8Vw4v4ujSsFiRDpvrlp7H3cralE)
+
 ### New Home Setup Checklist: First Night to First 30 Days
 
 Six printable pages for settling into a new home: a first night box checklist, a safety check, a move-in condition report, a utilities call sheet, an unpacking order checklist and a first 30 days plan. It helps renters and buyers who want a clear order of jobs from the day they get the keys.
@@ -293,12 +299,6 @@ Eight printable pages for planning an RV camping trip: a pre-trip checklist, thr
 Seven printable pages to organise your retirement planning on paper: a countdown checklist, a spending comparison, an income list, a documents locator, a questions log, a timeline and a lifestyle checklist. It helps anyone within a few years of retiring, or just starting to think about it, to see th
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_U3fmqke2w9x9u949ASHOfA60ifCDTH1ATkhTw4Dim11)
-
-### Printable Checklist for Rental Property: Landlord Pack
-
-Seven printable pages for running a rental home on paper: a showing day checklist, a room-by-room condition walkthrough, a turnover checklist between tenants, a rent payment log, a repair log, a seasonal upkeep checklist and an income and expense tracker. It helps small landlords and first-time owne
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SZrpqjk4ioa3cszMd4o1m3Wz1fVElRkZJCdT10LKV8k)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
