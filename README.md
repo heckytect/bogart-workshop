@@ -1,5 +1,11 @@
 ## Products
 
+### Habit Tracker Template: Weekly Grid, Streaks and Review
+
+Seven printable pages for one person building daily habits: a habit list, a weekly habit grid, a daily log, a monthly streak summary, an if-then obstacle plan, a weekly review and a setup checklist. Each table is also saved as a spreadsheet file so you can type in it or print it. It helps adults who
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_zSnpwwVosocXhMmT6NlvfR7jDImtv1U3Fz6gS4dDxBA)
+
 ### Personal Expense Tracker Template: Printable Pages
 
 Six printable pages for keeping track of home spending: a daily spending log, a monthly budget against actual spending page, a bills due tracker, a subscriptions list, a savings goals page and a month-end checklist. Every table also comes as a spreadsheet with totals ready to add up. It helps indivi
@@ -293,12 +299,6 @@ Seven printable pages for running a hiring round on paper: an open roles overvie
 Seven simple pages for building habits: a habit picker, a weekly grid, a four week overview, a daily checklist, a sleep and mood log, a slip and restart log, and a weekly review. Print them on paper or load the PDF onto an e-ink notebook and write on it with a stylus. It helps anyone who wants a cle
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YrSJYvvftP7eLxHrSnZU6yQR1YsPqsgbk3zD21Orp52)
-
-### Real ID Checklist Printable: Documents, Name Match, Visit Log
-
-Seven printable pages to get ready for a Real ID visit: a documents checklist, a name and date match check, a proof of address page, a name change paper trail, a family tracker, a visit and fee log, and a bring-with-you checklist. It helps anyone renewing or applying for a driver license or state ID
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Y91vpG8qYxFbAXxOYnHo8OxMstx5r94WS1rQW35Ca0l)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
