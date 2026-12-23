@@ -6,6 +6,12 @@ Five small awk tools that repair the messy text you get when you copy from a PDF
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ezCSzgSC0lb3Z1fyMK29EXXkAYYmU8lIugx671yLZ5U)
 
+### Buying a Used Travel Trailer: Printable Inspection Sheets
+
+Eight printable pages for shopping for a used travel trailer: a side-by-side shortlist, questions for the seller, three inspection lists (outside and roof, inside and water, tires and hitch), a problems and repair estimate log, a paperwork and towing match list, and a true cost and offer worksheet. 
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_uFIznXDY45p8EResGut68rWYdnDVrqH5krfnf0YmfQu)
+
 ### Used Car Buying Printable: Inspection and Test Drive Pages
 
 Seven printable pages for buying a used car: a shortlist, questions for the seller, a walk-around inspection list, test drive notes, a problems and repair quote sheet, a side-by-side comparison and a paperwork and payment checklist. It helps first-time and nervous buyers stay calm, spot problems and
@@ -335,12 +341,6 @@ Four Agent Skills that teach Claude to review code, debug step by step, write us
 A custom assistant that explains betting odds, converts between American, decimal and fractional formats, works out implied probability, bookmaker margin and parlay math, and helps you keep a clear record and a firm spending limit. It never recommends what to bet on and never promises results. It he
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_T95Kf1GcEBJUs9vnoK6fXO9yKGBwcmp1p1yzw3FvEim)
-
-### AI Workflow for Software Engineers: Team and Comms Prompts
-
-A pack of 14 prompts for the work software engineers do around the code: daily planning, standups, design docs, review conversations, stakeholder updates, on-call handoffs, release notes and career notes. It helps working engineers and tech leads save time on writing and coordination so they can spe
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SYLdXv1i2OGr1PF83L8UxsC3Fz4xg2Hy3G4Ym02YMRB)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
