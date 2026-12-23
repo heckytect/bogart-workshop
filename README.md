@@ -1,5 +1,17 @@
 ## Products
 
+### Make ChatGPT Talk Like a Human: Personality Setup Prompts
+
+Four Agent Skills that set up an AI assistant so it talks like a thoughtful person from the first message, instead of fixing stiff drafts afterwards. They write your personality instructions, tune conversation rhythm, build a personal stop-list of robotic habits, and test the setup with realistic sc
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Xx9bHVVu3EziLH2YvYzf6vO6KM7siTirUvhnM4U6UeR)
+
+### How to Use ChatGPT Grown-Up Mode: Adult Settings Guide
+
+A ready-to-set-up assistant that explains what people mean by ChatGPT's grown-up (adult) mode and helps you get a direct, mature-toned experience. It covers settings, privacy, tone and serious-themed writing feedback. It helps adults who want straight answers while following each service's rules.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RvhQOge9H8j6LmTyZ1fjcQbgdMwDfAQQc0Hyr3Q5Zfu)
+
 ### Best AI Prompts for Exam Revision: Quizzes and Mock Tests
 
 A pack of 15 ready-to-use prompts that turn any chatbot into a revision partner: it breaks down your syllabus, quizzes you, builds flashcards, sets mock exams, marks your answers and tracks your mistakes. It helps school, college and professional exam candidates who already have notes or textbooks a
@@ -311,12 +323,6 @@ Seven printable pages for sharing housework fairly: a chore list, a four-week ro
 Seven printable pages for a beginner learning the soprano (descant) recorder: a finger chart for ten notes, a note-reading page, a first-day checklist, a practice log, a song tracker, a fix-it page for squeaks and a milestone checklist. It helps adults, children and parents or teachers who want one 
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_93OpLmiPVlfzAvUWaUq2FcYwT5emzn3fB1EuU3qcWpf)
-
-### Eye Care Records Organizer: Glasses, Visits, Lenses
-
-Six printable pages for keeping your eye care paperwork in one place: a glasses and lenses record, an eye appointment log, a question checklist for eye visits, a contact lens wear log, a family visit due date page and a glasses care checklist. It is a record keeper and not an eye test, and it does n
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Xz1CJHpHxTlMZNNU6BWBwTzL5uL3uezlPiVpZ1auzVh)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 

@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://bogart-workshop.duckdns.org/</loc></url>
+<url><loc>https://bogart-workshop.duckdns.org/p/humanaivoice.html</loc></url>
+<url><loc>https://bogart-workshop.duckdns.org/p/grownupmode.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/examrevisionprompts.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/everydayprompts.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/computeruseagent.html</loc></url>
@@ -53,7 +55,6 @@
 <url><loc>https://bogart-workshop.duckdns.org/p/salescoachgpt.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/roommatechores.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/recorderfingers.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/readingeyechart.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/sheetscrub.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/pdfcleanup.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/jpg2pdfprep.html</loc></url>
