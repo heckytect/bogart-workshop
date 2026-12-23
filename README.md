@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT for Live Interviews: Mock Interview Simulator
+
+This assistant runs realistic, timed mock interviews with you, one question at a time, the way a live interviewer would, in text or in voice mode. It scores each answer, shows you how to tighten it, and builds your personal story bank so you sound clear and natural when the real interview happens. I
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_i3jxNlUfvz6RBMknOeIst4ujmdnQH0J1SHn7b0WRUlB)
+
 ### Print Your Own Weekly and Monthly Agenda Pages
 
 Seven printable pages for making a paper agenda you print yourself: a year overview, monthly dates, a weekly spread, a to-do list, a where-to-print comparison, a print cost log and a print setup checklist. It helps anyone who wants a paper agenda without buying a ready-made book, and who is unsure w
