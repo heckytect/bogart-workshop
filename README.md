@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Education: Lessons, Quizzes, Rubrics, Feedback
+
+Four Agent Skills that help teachers, tutors and trainers use an AI agent for everyday education work. They build a clear lesson with aligned activities, write quiz questions with answer keys, create rubrics and feedback comments, and set fair classroom rules for AI use. Each skill asks before it as
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_891lbCl563LQOP0ZyBgPJvUF3iH5mE6UeMaMX3urJRO)
+
 ### ChatGPT Prompts for UPSC: Prelims, Mains, DAF and CSAT
 
 A pack of 14 prompts built around the way the UPSC Civil Services Examination actually works: directive words, GS paper themes, Prelims statement traps, CSAT, ethics case studies, schemes and reports, and DAF-based interview practice. It helps aspirants who already have books or coaching and want a 
