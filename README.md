@@ -1,5 +1,17 @@
 ## Products
 
+### Best AI Prompts for Profile Picture: 14 Avatar Ideas
+
+A pack of 14 prompts that help you decide what your profile picture should say, write clear prompts for AI image tools, and fix common problems like bad lighting, cluttered backgrounds and wrong cropping. It helps anyone who wants a better picture for work networking, gaming, community or personal a
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_UTdniYEoqtWujUN4XidNvHPSmZXAsgVUdu9J10TdupY)
+
+### Excel Template for Utility Bills: Monthly Bill Sheet
+
+A fill-in utility bill template with a monthly entry table, a 12-month summary grid, account details page, and Excel column setup instructions. It helps renters, homeowners, and roommates see what each utility costs, catch unusual bills, and never miss a due date.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SyaRoMhSgLh1T2oO1iArNjAPD4LhaLZ5RAz6h0O4qJl)
+
 ### PDF to Word Paste Fixer: Unwrap, Dehyphenate, Tidy
 
 Five small awk tools that repair the messy text you get when you copy from a PDF into Word: they strip page numbers and repeated headers, rejoin broken lines and hyphenated words, restore bullet lists, fix stray spacing, and report what is left. They help students, office workers and anyone who need
@@ -335,12 +347,6 @@ Four ready-to-run workflow skills for a small business: sort and answer the cust
 An assistant that builds, tests and improves reusable AI prompts for sales prospecting. You give it your offer and your buyer, and it creates fill-in-the-blank prompts for account research notes, personalization lines, first emails, call prep and reply triage. It helps SDRs, founders and sales manag
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_inYFTQg1cS1FSpbXrFerSglCyRGP9atukNodF0dbZi7)
-
-### Claude Skills for Software Development: 4-Skill Pack
-
-Four Agent Skills that teach Claude to review code, debug step by step, write useful tests and write clear pull request descriptions. They help solo developers, small teams and students get consistent, careful results from an AI agent on everyday coding work.
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_J0y71LxnG93AlteTFzkY9C0HudZmYSWxVw7MF3AP3hP)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
