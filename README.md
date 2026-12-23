@@ -1,5 +1,11 @@
 ## Products
 
+### PDF to Word Paste Fixer: Unwrap, Dehyphenate, Tidy
+
+Five small awk tools that repair the messy text you get when you copy from a PDF into Word: they strip page numbers and repeated headers, rejoin broken lines and hyphenated words, restore bullet lists, fix stray spacing, and report what is left. They help students, office workers and anyone who need
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ezCSzgSC0lb3Z1fyMK29EXXkAYYmU8lIugx671yLZ5U)
+
 ### Used Car Buying Printable: Inspection and Test Drive Pages
 
 Seven printable pages for buying a used car: a shortlist, questions for the seller, a walk-around inspection list, test drive notes, a problems and repair quote sheet, a side-by-side comparison and a paperwork and payment checklist. It helps first-time and nervous buyers stay calm, spot problems and
