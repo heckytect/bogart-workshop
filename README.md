@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Computer Use: Risk Advisor
+
+A risk advisor for people who let ChatGPT or another AI agent operate a browser or computer. It rates how risky a job is, decides what access the agent should get, spots tricks hidden in web pages, and guides you through what to do if something goes wrong. It helps beginners and cautious workers kee
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_bm1gWiK2AnbmbBikq1nnADYdCgY1b9t6qjsXV0sxvMB)
+
 ### AI Tools for Coding: Pick the Right Tool and Prompt It
 
 A specialist assistant that helps you choose which kind of AI tool to use for a coding job (chat, editor helper, terminal tool, review or test tool) and then writes the prompt to use with it. It teaches careful habits like keeping private details out of prompts and always testing generated code. It 
@@ -305,12 +311,6 @@ Six printable pages for keeping your eye care paperwork in one place: a glasses 
 Seven printable pages for tipping at restaurants: a ready-made tip chart, a check-splitting chart, easy mental math shortcuts, a shared-check page, a page for your own tipping rules, a tip log and a before-you-pay checklist. It helps anyone who wants to tip fairly and quickly without doing math at t
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_x4zWRY43X5XWtkFIVQdN6knS5cRV48u2mHHCW0NVJZ8)
-
-### RAR to ZIP Batch Runner Kit
-
-Four small awk tools that run a whole folder of RAR files through conversion to ZIP: they build a numbered job queue with safe output names, write the unrar and zip shell commands, turn the run log into a retry list, and report how much space the ZIPs take compared with the RARs. They help anyone wi
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_g2FpINYcFk3YesZ58qfIKKJeylUVFmYN4HtHT0echAn)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
