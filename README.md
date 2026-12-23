@@ -1,5 +1,11 @@
 ## Products
 
+### Best AI Prompts for Visuals: Art, Product, Cartoon Pack
+
+A pack of 12 prompts that help you write strong, detailed descriptions for AI picture makers such as Midjourney, DALL-E, Firefly, Gemini and Stable Diffusion. It covers scenes, products, cartoon characters, comic panels, posters, children's book art and fixing results that come out wrong. It helps b
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eKOlfpq97a4O4CIfEk7UpE9SkrBJ5KgyfiFx91GIwbg)
+
 ### ChatGPT Prompts for PowerPoint Slides: Outline, Notes, Polish
 
 Four Agent Skills that take you from a rough topic to a finished PowerPoint presentation. They draft a slide-by-slide outline, tighten wordy slide text and suggest visuals, write timed speaker notes, and rehearse the questions your audience may ask. They help students, professionals and anyone who h
