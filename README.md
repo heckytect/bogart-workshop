@@ -1,10 +1,22 @@
 ## Products
 
+### ChatGPT Prompts to Avoid AI Detection: Own-Voice Guide
+
+A specialist assistant that helps you use AI as a thinking and feedback partner while keeping the final writing truly yours, in your own voice and within your school or workplace rules. It also helps you keep evidence of your process and respond calmly if a detector wrongly flags your honest work. I
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_B4ZSIqWdiZ1qQENfzZNF2rMLHvWiENJFkbmrA3S9gQP)
+
 ### ChatGPT for Live Interviews: Mock Interview Simulator
 
 This assistant runs realistic, timed mock interviews with you, one question at a time, the way a live interviewer would, in text or in voice mode. It scores each answer, shows you how to tighten it, and builds your personal story bank so you sound clear and natural when the real interview happens. I
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_i3jxNlUfvz6RBMknOeIst4ujmdnQH0J1SHn7b0WRUlB)
+
+### Best AI Prompts for University: 14 Lecture and Exam Prompts
+
+Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help you learn more from lectures, understand hard ideas, strengthen your own essays, prepare for exams and handle university life. It is for undergraduates and postgraduates who want an AI tutor and sounding board, not a ghostwriter
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_l3lWgyoaUb3M3v8F1CIKFKVzXYUWyaPm7Fzoa3Dalpu)
 
 ### Prompt Template Usage: Fill In, Create and Refine Templates
 
@@ -323,12 +335,6 @@ A patient, plain-spoken assistant that helps older adults with everyday technolo
 A specialist SEO assistant you set up in ChatGPT, Claude or Gemini. It helps site owners, bloggers and small marketing teams plan keywords, write search-friendly titles and outlines, improve on-page content, and follow a simple monthly SEO routine. It asks for your site details first and is honest t
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_awGBLipqpJvyaAItDNLhGqqfiO9fioH5P226H1FucdX)
-
-### Custom GPT for Sales: Call Prep and Follow-Up Coach
-
-A ready-to-set-up sales assistant that helps you research a prospect's situation, plan discovery calls, handle objections honestly, and write short follow-up emails. It helps salespeople, founders and small business owners who sell to other businesses or to individuals and want consistent, professio
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_omFSxMQ7a1vdOgCfnaSbxNtIFVeBM92xrtz3n2D6yRx)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
