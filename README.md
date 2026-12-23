@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Improve PowerPoint Presentation: Slide Fixer
+
+A specialist assistant that reviews your PowerPoint slide text or outline, finds what is unclear, crowded or off-message, and rewrites it into stronger slides with speaker notes and simple layout advice. It helps students, professionals and small business owners who have a draft deck and want it cle
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Gt4JSWMI4pqzWgF6akTdV1fvpAhpacw90kGGA1EqZ69)
+
 ### Best AI Prompts for Profile Picture: 14 Avatar Ideas
 
 A pack of 14 prompts that help you decide what your profile picture should say, write clear prompts for AI image tools, and fix common problems like bad lighting, cluttered backgrounds and wrong cropping. It helps anyone who wants a better picture for work networking, gaming, community or personal a
