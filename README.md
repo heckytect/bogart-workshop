@@ -12,6 +12,12 @@ This assistant runs realistic, timed mock interviews with you, one question at a
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_i3jxNlUfvz6RBMknOeIst4ujmdnQH0J1SHn7b0WRUlB)
 
+### ChatGPT Prompts to Unlock Full Potential: 15 Prompts
+
+A set of 15 prompts that help you get far more out of ChatGPT, Claude or Gemini by changing how you ask: giving context, setting roles, asking for questions first, testing answers and improving your own prompts. It helps beginners and regular users who feel their chatbot gives generic or shallow ans
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yjuxeE5RpVp5qIGO6VULz6HeIcF4vwOjJlXlm2vZqVO)
+
 ### Best AI Prompts for University: 14 Lecture and Exam Prompts
 
 Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help you learn more from lectures, understand hard ideas, strengthen your own essays, prepare for exams and handle university life. It is for undergraduates and postgraduates who want an AI tutor and sounding board, not a ghostwriter
@@ -329,12 +335,6 @@ A pack of 14 prompts for the work software engineers do around the code: daily p
 A patient, plain-spoken assistant that helps older adults with everyday technology: phones, video calls, email, photos, online forms and spotting scams. It explains one small step at a time, never rushes, and never asks for passwords or card numbers. It also helps family members who want to set it u
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_rE7KfwJziJG6ibfdo7owBGgkHg78tihiT67mU37QAXk)
-
-### Custom GPT for SEO: Ready-to-Set-Up SEO Assistant
-
-A specialist SEO assistant you set up in ChatGPT, Claude or Gemini. It helps site owners, bloggers and small marketing teams plan keywords, write search-friendly titles and outlines, improve on-page content, and follow a simple monthly SEO routine. It asks for your site details first and is honest t
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_awGBLipqpJvyaAItDNLhGqqfiO9fioH5P226H1FucdX)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
