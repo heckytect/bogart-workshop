@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Unlimited Chats: Stretch Your Limits
+
+Three Agent Skills that help you get far more done within ChatGPT's usage limits, without any tricks or rule-breaking. One bundles your tasks into fewer messages, one turns a long chat into a short handoff note for a fresh chat, and one reviews how you use ChatGPT and finds wasted messages. They hel
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_D7ZUEcxNROa4xVY0BxtQVGeXd6thddmOSdn2H0FgVLW)
+
 ### AI Tools for Education: Lessons, Quizzes, Rubrics, Feedback
 
 Four Agent Skills that help teachers, tutors and trainers use an AI agent for everyday education work. They build a clear lesson with aligned activities, write quiz questions with answer keys, create rubrics and feedback comments, and set fair classroom rules for AI use. Each skill asks before it as
@@ -299,12 +305,6 @@ Seven printable pages for tipping at restaurants: a ready-made tip chart, a chec
 Four small awk tools that run a whole folder of RAR files through conversion to ZIP: they build a numbered job queue with safe output names, write the unrar and zip shell commands, turn the run log into a retry list, and report how much space the ZIPs take compared with the RARs. They help anyone wi
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_g2FpINYcFk3YesZ58qfIKKJeylUVFmYN4HtHT0echAn)
-
-### RAW to JPEG Batch Runner Kit: Commands, Batches, Retries
-
-Four small awk tools that turn a plain list of RAW file names into ready-to-run conversion commands, split big jobs into batches, summarize the converter log, and list the files that failed so you can retry them. They help photographers who convert large folders of RAW files with ImageMagick or dcra
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ulxrWLfPnsLSTKtg0n0MmJ2QhFCFQQwwYWgml0wMKjY)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
