@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for PowerPoint Slides: Outline, Notes, Polish
+
+Four Agent Skills that take you from a rough topic to a finished PowerPoint presentation. They draft a slide-by-slide outline, tighten wordy slide text and suggest visuals, write timed speaker notes, and rehearse the questions your audience may ask. They help students, professionals and anyone who h
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_sxl0zxiPR5o7kwoAesE4IC7XTFcBlWI5yBDy041C3G2)
+
 ### ChatGPT Prompts to Improve PowerPoint Presentation: Slide Fixer
 
 A specialist assistant that reviews your PowerPoint slide text or outline, finds what is unclear, crowded or off-message, and rewrites it into stronger slides with speaker notes and simple layout advice. It helps students, professionals and small business owners who have a draft deck and want it cle
