@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Coding: Pick the Right Tool and Prompt It
+
+A specialist assistant that helps you choose which kind of AI tool to use for a coding job (chat, editor helper, terminal tool, review or test tool) and then writes the prompt to use with it. It teaches careful habits like keeping private details out of prompts and always testing generated code. It 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_rTOdzAGySAizkrFcbK1buM023SDWgHGXlFddB4SqSbu)
+
 ### How to Use ChatGPT for Unlimited Chats: Stretch Your Limits
 
 Three Agent Skills that help you get far more done within ChatGPT's usage limits, without any tricks or rule-breaking. One bundles your tasks into fewer messages, one turns a long chat into a short handoff note for a fresh chat, and one reviews how you use ChatGPT and finds wasted messages. They hel
