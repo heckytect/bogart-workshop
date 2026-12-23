@@ -6,6 +6,12 @@ Five small awk tools that repair the messy text you get when you copy from a PDF
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ezCSzgSC0lb3Z1fyMK29EXXkAYYmU8lIugx671yLZ5U)
 
+### 50 US States List: Printable Sheets for Learning and Games
+
+Seven printable pages built around the 50 US states: three alphabetical lists with abbreviations and capitals, a capital city quiz sheet, a 20 day practice chart, a record of states you have been to, and a license plate spotting game. It helps students, parents, teachers and road trip families who w
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TkUHATrUArC0uMojuiVXOSPd9ONDkkoat4Y232pFBuU)
+
 ### Buying a Used Travel Trailer: Printable Inspection Sheets
 
 Eight printable pages for shopping for a used travel trailer: a side-by-side shortlist, questions for the seller, three inspection lists (outside and roof, inside and water, tires and hitch), a problems and repair estimate log, a paperwork and towing match list, and a true cost and offer worksheet. 
@@ -335,12 +341,6 @@ An assistant that builds, tests and improves reusable AI prompts for sales prosp
 Four Agent Skills that teach Claude to review code, debug step by step, write useful tests and write clear pull request descriptions. They help solo developers, small teams and students get consistent, careful results from an AI agent on everyday coding work.
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_J0y71LxnG93AlteTFzkY9C0HudZmYSWxVw7MF3AP3hP)
-
-### AI Prompts for Sports Betting: Odds Math & Limits Coach
-
-A custom assistant that explains betting odds, converts between American, decimal and fractional formats, works out implied probability, bookmaker margin and parlay math, and helps you keep a clear record and a firm spending limit. It never recommends what to bet on and never promises results. It he
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_T95Kf1GcEBJUs9vnoK6fXO9yKGBwcmp1p1yzw3FvEim)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
