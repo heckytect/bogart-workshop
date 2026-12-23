@@ -1,5 +1,11 @@
 ## Products
 
+### Print Your Own Weekly and Monthly Agenda Pages
+
+Seven printable pages for making a paper agenda you print yourself: a year overview, monthly dates, a weekly spread, a to-do list, a where-to-print comparison, a print cost log and a print setup checklist. It helps anyone who wants a paper agenda without buying a ready-made book, and who is unsure w
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TIfyrOlnTll7BJqW7MWHaTUMDfmXHimnmxCVr070dCs)
+
 ### Make ChatGPT Talk Like a Human: Personality Setup Prompts
 
 Four Agent Skills that set up an AI assistant so it talks like a thoughtful person from the first message, instead of fixing stiff drafts afterwards. They write your personality instructions, tune conversation rhythm, build a personal stop-list of robotic habits, and test the setup with realistic sc
@@ -317,12 +323,6 @@ A ready-to-set-up sales assistant that helps you research a prospect's situation
 Seven printable pages for sharing housework fairly: a chore list, a four-week rotation, a weekly check-off grid, a missed chore and swap log, a shared supplies log, a monthly deep clean checklist and a house meeting checklist. It helps roommates and flatmates keep the home clean and avoid arguments 
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2uwPyy0qrgcgpe8tvcKXF2WTZ1Nj4sMf2gxOX0zxHK9)
-
-### Recorder Finger Chart for Beginners: Printable Pack
-
-Seven printable pages for a beginner learning the soprano (descant) recorder: a finger chart for ten notes, a note-reading page, a first-day checklist, a practice log, a song tracker, a fix-it page for squeaks and a milestone checklist. It helps adults, children and parents or teachers who want one 
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_93OpLmiPVlfzAvUWaUq2FcYwT5emzn3fB1EuU3qcWpf)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
