@@ -6,6 +6,12 @@ This assistant runs realistic, timed mock interviews with you, one question at a
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_i3jxNlUfvz6RBMknOeIst4ujmdnQH0J1SHn7b0WRUlB)
 
+### Prompt Template Usage: Fill In, Create and Refine Templates
+
+Four Agent Skills that help you actually use prompt templates: fill in a template with the right details, turn a prompt that worked into a reusable template, refine a template that gives weak results, and keep your templates in a tidy library. They help anyone who collects prompt templates but is un
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GhCfohBZeg5KL0UHd6p8SrXQ18aKd70c5HBvc0aKsYD)
+
 ### Print Your Own Weekly and Monthly Agenda Pages
 
 Seven printable pages for making a paper agenda you print yourself: a year overview, monthly dates, a weekly spread, a to-do list, a where-to-print comparison, a print cost log and a print setup checklist. It helps anyone who wants a paper agenda without buying a ready-made book, and who is unsure w
@@ -323,12 +329,6 @@ A specialist SEO assistant you set up in ChatGPT, Claude or Gemini. It helps sit
 A ready-to-set-up sales assistant that helps you research a prospect's situation, plan discovery calls, handle objections honestly, and write short follow-up emails. It helps salespeople, founders and small business owners who sell to other businesses or to individuals and want consistent, professio
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_omFSxMQ7a1vdOgCfnaSbxNtIFVeBM92xrtz3n2D6yRx)
-
-### Printable Chore Chart for Roommates: 7-Page Pack
-
-Seven printable pages for sharing housework fairly: a chore list, a four-week rotation, a weekly check-off grid, a missed chore and swap log, a shared supplies log, a monthly deep clean checklist and a house meeting checklist. It helps roommates and flatmates keep the home clean and avoid arguments 
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2uwPyy0qrgcgpe8tvcKXF2WTZ1Nj4sMf2gxOX0zxHK9)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
