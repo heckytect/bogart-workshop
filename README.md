@@ -512,7 +512,7 @@ A pack of 12 ready-to-paste prompts for getting a professional headshot that loo
 
 ### AI Tools for Animation: 14 Chatbot Prompts for Animators
 
-A pack of 14 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into an animation planning partner. It covers story ideas, character design, storyboards, shot lists, prompts for AI image and video tools, timing, sound and feedback. It helps hobbyists, students, small creators and marketers w
+A pack of 20 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into an animation planning partner, from the first idea to a checked final file. It covers briefs, story, characters, style guides, storyboards, prompts for AI image and video tools, fixing bad AI output, timing, sound, feedback
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qptj6U3CWNErHBHIcYLMjYnQu1N6onlf2iwq90UfXqe)
 
