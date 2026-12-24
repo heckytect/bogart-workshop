@@ -1,5 +1,11 @@
 ## Products
 
+### USD to PHP Payout Math: Net, Rates, Monthly Totals
+
+Four small awk tools that turn a list of USD payments into what you actually receive in pesos. They work out the PayPal-style fee, apply an exchange rate with a bank spread, compare providers, and total your pesos by month. They help freelancers and families in the Philippines who get paid in dollar
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mP5lUIIfB9ZSey75A9YmzBY6ANP6xww5VGFxO4Zf7PB)
+
 ### PayPal Dollar-to-Peso Receipts Ledger
 
 Five small awk tools that turn a plain list of PayPal dollar payments into peso amounts you can trust. They check your list, take off PayPal's fee, apply your rate and bank spread, compare rates, and total by month. Built for freelancers and online sellers in the Philippines who get paid in USD.
@@ -383,12 +389,6 @@ A pack of 12 ready-to-paste prompts that help you build a written trading routin
 Four Agent Skills for self-directed investors who want to dig into a company from documents they paste in. They read annual report sections for risks and accounting warning signs, build low, base and high valuation scenarios and a what-is-priced-in check, compare several companies side by side, and 
 
 9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_9zjHmt7NReLJ4eVEheVH4kaxz3lCEaRoVsMmv0rLpr9)
-
-### ChatGPT Prompts for Starting a Business From Scratch
-
-A pack of 14 ready-to-paste prompts that walk you from a rough idea to a first launch plan using ChatGPT, Claude or Gemini. It covers idea checking, customers, business model, pricing, costs, first sales, and a 90-day plan. It helps first-time founders, side-hustlers and career changers who have no 
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KpxkMH8nPYD65bpXYM0fumtJRnFK3Eohl2nNe1RazLI)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
