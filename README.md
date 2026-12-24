@@ -1,5 +1,11 @@
 ## Products
 
+### USDT to PHP Payout Desk: Quote, Compare, Ledger
+
+Four small awk tools for anyone who sells USDT for Philippine pesos. They quote the peso payout after fees, compare offers from different apps, work out how much USDT you must sell for a peso goal, and total your past conversions. Helpful for freelancers and remote workers paid in stablecoins.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hxy6TglITEDQ0nrDooHIFLjqZANJ7YjhGdbeg1kHdLI)
+
 ### USD to PHP Payout Math: Net, Rates, Monthly Totals
 
 Four small awk tools that turn a list of USD payments into what you actually receive in pesos. They work out the PayPal-style fee, apply an exchange rate with a bank spread, compare providers, and total your pesos by month. They help freelancers and families in the Philippines who get paid in dollar
@@ -383,12 +389,6 @@ This assistant turns one selfie into a matching set of avatars, stickers, emoji-
 A pack of 12 ready-to-paste prompts that help you build a written trading routine: set rules, size risk, journal each trade, review your week and handle emotional moments. It is for beginner and part-time traders who want more discipline and consistency. It does not research companies, give financia
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dcMtP35tRWGMHwPwZP1b1epXGP5HsNxLxuWsP2rVOl2)
-
-### Stock Analysis Workbench: Filings, Valuation, Journal
-
-Four Agent Skills for self-directed investors who want to dig into a company from documents they paste in. They read annual report sections for risks and accounting warning signs, build low, base and high valuation scenarios and a what-is-priced-in check, compare several companies side by side, and 
-
-9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_9zjHmt7NReLJ4eVEheVH4kaxz3lCEaRoVsMmv0rLpr9)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
