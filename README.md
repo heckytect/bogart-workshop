@@ -1,5 +1,11 @@
 ## Products
 
+### Water, Sleep and Mood Habit Tracker Pages
+
+Six printable pages for tracking three simple everyday health habits: drinking water, getting enough sleep and keeping your mood steady. The pack has a targets page, a two week daily log, a sleep times log, a mood and energy check, a twelve week review grid and a weekly reset checklist. Every table 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hUyAm5qc1Nvp5q0oB0Ii0HAz9gS37uYaLf7rK20MF5Z)
+
 ### ChatGPT for Beginners: 4 Skills to Learn the Basics Fast
 
 Four Agent Skills that walk a complete newcomer through ChatGPT: a guided first chat, a coach that turns vague requests into clear messages, a finder for everyday uses that fit your own life, and a safety and fact-check routine. They help anyone who has heard of ChatGPT but does not know where to be
@@ -197,12 +203,6 @@ Six printable pages for settling into a new home: a first night box checklist, a
 Four Agent Skills for people who already have prompts in their code and want to use them as proper LangChain prompt templates. They convert hard-coded prompt strings into templates, write grounded prompts for question answering over documents, set up prompts that return structured JSON, and organize
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ZcnuTYLFKFaUcMpwTnRxx7j3ud15mAZlsSEB03aks1M)
-
-### Habit Tracker Template: Weekly Grid, Streaks and Review
-
-Seven printable pages for one person building daily habits: a habit list, a weekly habit grid, a daily log, a monthly streak summary, an if-then obstacle plan, a weekly review and a setup checklist. Each table is also saved as a spreadsheet file so you can type in it or print it. It helps adults who
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_zSnpwwVosocXhMmT6NlvfR7jDImtv1U3Fz6gS4dDxBA)
 
 ### Personal Expense Tracker Template: Printable Pages
 
