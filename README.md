@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Tracker Template Pack: Goals, Mood, Sleep, Books
+
+Seven printable pages for keeping simple trackers on paper: goals, mood and energy, sleep, books, subscriptions, project steps and a monthly reset list. It is a paper version of the trackers many people build in note apps, and it helps anyone who wants to see their progress without a screen.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hTREgWegQtXXV2rVrBXoD30qEYYc8Ofl7BdeX3hdRPa)
+
 ### Points to Miles Ratio Kit for Bank Rewards
 
 Five small awk tools that keep a plain-text rewards ledger clean, total it by source, warn about points that are about to expire, convert points into miles for any ratio and transfer block, and show how many more points you need for a miles goal. It helps anyone who is saving bank card points for an
