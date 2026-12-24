@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Will Information Pack: Gather Everything First
+
+Seven printable pages to help you get your thoughts and papers together before you meet a lawyer or fill in a will form: decisions, people, gifts, money and property, papers, questions, and final wishes. It helps anyone making a first will or updating an old one, and it saves time because everything
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ESZp9W5ldtExFeBOUNkoa7ynIiq3iD5D6roRV0xUdu5)
+
 ### Blank Ukulele Chord Chart Printable: Diagrams and Songs
 
 Six printable pages for ukulele players: a fret chart of 20 common chords with room to add your own, a song chord sheet, a chord change drill, a strumming pattern page, a favorite songs list and a practice log. It helps beginners and hobby players who want to write down chords and keep their playing
