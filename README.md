@@ -6,6 +6,12 @@ Eight printable pages to gather everything your family would need to find in one
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_z9i5KCLFn5Efc9VeKQtymxNVfp3grRQ3UX3zF1kDecm)
 
+### Undated Weekly Template Printable Pages for Any Week
+
+Seven printable pages for organising any week on paper, with no dates printed so you can start whenever you like. The pages cover a week overview, goals, hour-by-hour time blocks, a task list, appointments, meals and shopping, and an end-of-week review. It helps students, workers, parents and anyone
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RDcetvwVgla4XhyBXdHInfqJgw328rrQKPXvZ3ukHGM)
+
 ### After a Death UK: Printable To-Do List and Who to Tell
 
 Seven printable pages to help you keep track of what needs doing after someone has died in the UK: a first days to-do list, a list of people to tell, an organisations list, a papers page, a money page, funeral choices and a call notes page. It is written for ordinary people coping with a loss, wheth
@@ -377,12 +383,6 @@ A pack of 14 ready-to-paste prompts that help you plan, write and improve social
 Five Agent Skills that help Claude build a brand voice guide, plan a content calendar, write platform-ready posts, turn one long piece into many posts, and review post performance. They help small business owners, freelancers and marketers who run social accounts without a big team.
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5vwUFwSefdBfF8H1NjZEHEuBba6NTVdpzv99S4EWem2)
-
-### Small Business AI Workflows: Inbox, Invoices, Weekly Brief
-
-Four ready-to-run workflow skills for a small business: sort and answer the customer inbox, chase overdue invoices politely, turn a week of messy notes into a Monday briefing, and fix an AI workflow whose output keeps coming out wrong. They help owners and small teams who want working routines, not 
-
-9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jdaLcZ0ySl5XkZBgp9IYFP1rmNUqg96QpwKLr34QU0f)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
