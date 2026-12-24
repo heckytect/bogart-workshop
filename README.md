@@ -740,7 +740,7 @@ A pack of 20 ready-to-paste prompts that help you match your resume to one speci
 
 ### Budget Template for College Student: Monthly Planner
 
-A printable semester and monthly budget template for college students with uneven income, financial aid refunds, and tight spending. It turns your refund and paychecks into a weekly spending limit, maps bills to paydays, stress-tests your plan against low income or a late refund, and gives you a cle
+A printable semester and monthly budget template for college students with uneven income, financial aid refunds, and tight spending. It turns your refund and paychecks into a weekly spending limit, matches bills to paydays, stress-tests your plan, and gives you an order of cuts, a roommate split, a 
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yn1pulKxSRODODA8py44Gj06n54CgjB6EZvja34CyyM)
 
