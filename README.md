@@ -1,5 +1,11 @@
 ## Products
 
+### UnitShift: Metric and Imperial Text Toolkit
+
+UnitShift is four small awk tools that find, clean up, convert and total quantities such as 10mi, 5kg or 100F inside plain text files. It helps anyone with trip logs, recipes, shipping notes or workout diaries who needs to switch between metric and imperial without retyping numbers.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_E4Kq02HNUo8Fdq3sT2paMsyOgSQRnhN0Mv7hy2vy48W)
+
 ### Trustee After Death Printable Pack: Steps and Records
 
 Eight printable pages for a person who has become the trustee of a loved one's living trust: a first 30 days list, a contacts page, a documents finder, an asset inventory, a notices log, a bills tracker, a money in and out ledger, and a closing list. It helps first-time trustees stay organized and k
@@ -383,12 +389,6 @@ A pack of 14 ready-to-paste prompts that walk you from a rough idea to a first l
 A pack of 14 ready-to-paste prompts that help you plan, write and improve social media posts with ChatGPT, Claude or Gemini. It is for small business owners, creators, freelancers and community managers who want consistent, on-brand posts without staring at a blank screen.
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xqIYwnSbrF1aaFWpHwR0XI6QkN2DBNG9Z3xUi2UonCo)
-
-### Claude Skills for Social Media Marketing: 5-Skill Pack
-
-Five Agent Skills that help Claude build a brand voice guide, plan a content calendar, write platform-ready posts, turn one long piece into many posts, and review post performance. They help small business owners, freelancers and marketers who run social accounts without a big team.
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5vwUFwSefdBfF8H1NjZEHEuBba6NTVdpzv99S4EWem2)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
