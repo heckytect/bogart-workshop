@@ -1,5 +1,11 @@
 ## Products
 
+### Trustee After Death Printable Pack: Steps and Records
+
+Eight printable pages for a person who has become the trustee of a loved one's living trust: a first 30 days list, a contacts page, a documents finder, an asset inventory, a notices log, a bills tracker, a money in and out ledger, and a closing list. It helps first-time trustees stay organized and k
+
+9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_OUHZwZq81z96grZFsrKlqM6bgdFyh9aPMoeVT0mKe1B)
+
 ### Estate Organizer Printable: Documents, Assets, Contacts
 
 Eight printable pages to gather everything your family would need to find in one place: a first-steps list, a document locator, an asset list, monthly bills and debts, online services, key contacts, personal wishes and household matters, and a yearly review log. It helps adults who are getting their
