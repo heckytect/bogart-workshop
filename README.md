@@ -1,5 +1,17 @@
 ## Products
 
+### Blank Ukulele Chord Chart Printable: Diagrams and Songs
+
+Six printable pages for ukulele players: a fret chart of 20 common chords with room to add your own, a song chord sheet, a chord change drill, a strumming pattern page, a favorite songs list and a practice log. It helps beginners and hobby players who want to write down chords and keep their playing
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qyIOQQGrLy3ZZBZL1BPE7zlx1W3rABEY6RMFG3bFmO2)
+
+### Executor of Living Trust: Printable Step-by-Step Pack
+
+Seven printable pages for the person who has to carry out a living trust after its owner has died: a first steps list, a papers finder, a property inventory, a contacts sheet, a notice tracker, a bills paid log and a beneficiary handout record. It helps first-time trustees, often called executors, k
+
+8.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SiazOz9aQMUH84hQOiDCHzzoHTTqhVeJhgA9p3fcrgu)
+
 ### Printable Sight Words Chart for UKG: Word Lists and Games
 
 Seven printable pages for children in upper kindergarten: two charts with 48 common sight words and a sentence for each, a trace-and-spell page, a sentence page, a home games list, a weekly progress log and a list of goals for Grade 1. It helps parents and teachers who want a simple, steady way to p
@@ -389,12 +401,6 @@ Four Agent Skills for developers who already use Hugging Face smolagents and nee
 A specialist assistant that helps you write, fix and organise prompt templates for Microsoft Semantic Kernel. It drafts the template text, the YAML config, input variables and execution settings in the template format you choose. It suits .NET and Python developers who are new to Semantic Kernel or 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_r9dWiQJEu0inB8QgONTzGJyIjSVUY9nB10f0h0YlJlr)
-
-### Prompt Template SillyTavern: 12 Character Card Prompts
-
-A pack of 12 prompts that you paste into a chatbot such as ChatGPT, Claude or Gemini to draft the text you need for SillyTavern: character descriptions, first messages, example dialogue, system prompt templates, lorebook entries, personas and chat summaries. It helps hobbyist writers and roleplayers
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RX9lMhzXH55bti9Uv28YfraewpQblbV9mXtHo0i67zv)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
