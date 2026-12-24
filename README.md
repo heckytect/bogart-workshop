@@ -1,5 +1,11 @@
 ## Products
 
+### PayPal Dollar-to-Peso Receipts Ledger
+
+Five small awk tools that turn a plain list of PayPal dollar payments into peso amounts you can trust. They check your list, take off PayPal's fee, apply your rate and bank spread, compare rates, and total by month. Built for freelancers and online sellers in the Philippines who get paid in USD.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_USGYDavBf6baV6mX7u9jD77sATTPK4BulYQUp0RnDFr)
+
 ### UnitShift: Metric and Imperial Text Toolkit
 
 UnitShift is four small awk tools that find, clean up, convert and total quantities such as 10mi, 5kg or 100F inside plain text files. It helps anyone with trip logs, recipes, shipping notes or workout diaries who needs to switch between metric and imperial without retyping numbers.
@@ -383,12 +389,6 @@ Four Agent Skills for self-directed investors who want to dig into a company fro
 A pack of 14 ready-to-paste prompts that walk you from a rough idea to a first launch plan using ChatGPT, Claude or Gemini. It covers idea checking, customers, business model, pricing, costs, first sales, and a 90-day plan. It helps first-time founders, side-hustlers and career changers who have no 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KpxkMH8nPYD65bpXYM0fumtJRnFK3Eohl2nNe1RazLI)
-
-### ChatGPT Prompts for Social Media Posts: 14 Prompt Pack
-
-A pack of 14 ready-to-paste prompts that help you plan, write and improve social media posts with ChatGPT, Claude or Gemini. It is for small business owners, creators, freelancers and community managers who want consistent, on-brand posts without staring at a blank screen.
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xqIYwnSbrF1aaFWpHwR0XI6QkN2DBNG9Z3xUi2UonCo)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
