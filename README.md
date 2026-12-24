@@ -1,5 +1,11 @@
 ## Products
 
+### Points to Miles Ratio Kit for Bank Rewards
+
+Five small awk tools that keep a plain-text rewards ledger clean, total it by source, warn about points that are about to expire, convert points into miles for any ratio and transfer block, and show how many more points you need for a miles goal. It helps anyone who is saving bank card points for an
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_IoA1mYqVusGqog9Srp0FAS7PAltFqKu2OaEXn0lEJKE)
+
 ### USDT to PHP Payout Desk: Quote, Compare, Ledger
 
 Four small awk tools for anyone who sells USDT for Philippine pesos. They quote the peso payout after fees, compare offers from different apps, work out how much USDT you must sell for a peso goal, and total your past conversions. Helpful for freelancers and remote workers paid in stablecoins.
@@ -383,12 +389,6 @@ A pack of 12 prompts that you paste into a chatbot such as ChatGPT, Claude or Ge
 This assistant turns one selfie into a matching set of avatars, stickers, emoji-style icons or themed portraits. It writes a reusable style lock prompt, so every image in the set keeps the same look. It helps creators, gamers, teachers, small business owners and anyone who wants a consistent cartoon
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GskrT6cRICYscfqHvdahpA1rmHFbC9LqgvX6I3RTL3f)
-
-### AI Prompts for Stock Trading: Journal, Risk and Discipline
-
-A pack of 12 ready-to-paste prompts that help you build a written trading routine: set rules, size risk, journal each trade, review your week and handle emotional moments. It is for beginner and part-time traders who want more discipline and consistency. It does not research companies, give financia
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dcMtP35tRWGMHwPwZP1b1epXGP5HsNxLxuWsP2rVOl2)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
