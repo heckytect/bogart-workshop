@@ -1,5 +1,17 @@
 ## Products
 
+### After a Death UK: Printable To-Do List and Who to Tell
+
+Seven printable pages to help you keep track of what needs doing after someone has died in the UK: a first days to-do list, a list of people to tell, an organisations list, a papers page, a money page, funeral choices and a call notes page. It is written for ordinary people coping with a loss, wheth
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oiezMYWGURajO3OMEMIRJ3tEgya5eTQG15kiW27nuDs)
+
+### Newborn Baby Printable Pack: Hospital Bag, Feeding, Diapers
+
+Eight printable pages for the weeks before and after a baby arrives: a hospital bag list, a home-ready list, a paperwork and to-do list, feeding, diaper and sleep logs, a page for the doctor's questions, and a gifts and thank-you tracker. It helps new and expecting parents, and the family helping th
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_265VJ4O8WS2IodBCtIfXnQ8wR3ruxymb60XGw4GpheZ)
+
 ### Water, Sleep and Mood Habit Tracker Pages
 
 Six printable pages for tracking three simple everyday health habits: drinking water, getting enough sleep and keeping your mood steady. The pack has a targets page, a two week daily log, a sleep times log, a mood and energy check, a twelve week review grid and a weekly reset checklist. Every table 
@@ -365,12 +377,6 @@ Five Agent Skills that help Claude build a brand voice guide, plan a content cal
 Four ready-to-run workflow skills for a small business: sort and answer the customer inbox, chase overdue invoices politely, turn a week of messy notes into a Monday briefing, and fix an AI workflow whose output keeps coming out wrong. They help owners and small teams who want working routines, not 
 
 9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jdaLcZ0ySl5XkZBgp9IYFP1rmNUqg96QpwKLr34QU0f)
-
-### AI Prompts for Sales Prospecting: Reusable Prompt Builder
-
-An assistant that builds, tests and improves reusable AI prompts for sales prospecting. You give it your offer and your buyer, and it creates fill-in-the-blank prompts for account research notes, personalization lines, first emails, call prep and reply triage. It helps SDRs, founders and sales manag
-
-7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_inYFTQg1cS1FSpbXrFerSglCyRGP9atukNodF0dbZi7)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
