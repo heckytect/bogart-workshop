@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT for Beginners: 4 Skills to Learn the Basics Fast
+
+Four Agent Skills that walk a complete newcomer through ChatGPT: a guided first chat, a coach that turns vague requests into clear messages, a finder for everyday uses that fit your own life, and a safety and fact-check routine. They help anyone who has heard of ChatGPT but does not know where to be
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_3vQeqO5sR95QP8JBeTr3KonOSsF30OBmPG37d1Z8TO1)
+
 ### Best AI Prompts for Visuals: Art, Product, Cartoon Pack
 
 A pack of 12 prompts that help you write strong, detailed descriptions for AI picture makers such as Midjourney, DALL-E, Firefly, Gemini and Stable Diffusion. It covers scenes, products, cartoon characters, comic panels, posters, children's book art and fixing results that come out wrong. It helps b
