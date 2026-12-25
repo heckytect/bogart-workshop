@@ -1,5 +1,11 @@
 ## Products
 
+### Custom GPT for Business: Small Business Operations Coach
+
+A specialist assistant that helps a small business owner decide which jobs a custom GPT, Claude Project or Gemini Gem should handle, then drafts the instructions, knowledge files and rollout rules for it. It helps owners, managers and freelancers who want a working business assistant without technic
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_lAGimLoi6OaiFssadEvpW8SQc88iJPk8wT7GU23BjHl)
+
 ### AI Prompts for Beautiful Girl Portraits: 14 Art Prompts
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that write detailed text descriptions for AI art tools, so you can make tasteful portraits of fictional, beautiful adult women. They also help with character backstories and descriptive writing. It suits hobby artists, writers, game de
