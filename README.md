@@ -1,5 +1,11 @@
 ## Products
 
+### AI Assistant for Android Like Siri: Voice Helper Guide
+
+A ready-to-set-up assistant that helps Android owners get a Siri-style voice experience on their phone. It explains which built-in voice assistants exist, how to switch them on, what to say, and how to fix common problems. It suits people moving from an iPhone and anyone who has never used voice con
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Md7zlgoW745FA4wukVcIsAGiqjmtMyxzUFO171CGZEc)
+
 ### Popular AI Tools Guide: Match Your Needs to the Right One
 
 Four Agent Skills that help you make sense of popular AI tools. They match your goal to the right kind of tool, run a fair side-by-side trial, screen what private information is safe to share, and turn your pick into a simple weekly routine. They help beginners and busy people who are lost among AI 
