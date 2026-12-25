@@ -1,5 +1,11 @@
 ## Products
 
+### AI Assistant for Acrobat: Cancel Subscription and Cost
+
+A specialist assistant that helps you understand your Adobe Acrobat plan, the cost of the Acrobat AI Assistant add-on, and the exact steps to cancel or downgrade without surprise fees. It explains the billing types, cancellation timing and refund windows in plain language, and drafts support message
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_d0Yvxd8WkmHwNYc9AI9ZEudW82huc6xBU5vA90BVAco)
+
 ### Best AI Prompts for Accuracy: 14 Prompts to Cut Errors
 
 Fourteen ready-to-paste prompts that make ChatGPT, Claude or Gemini more careful: admitting uncertainty, separating facts from guesses, sticking to your own text, and auditing its own answers. It helps students, writers, professionals and everyday users who want fewer made-up details and a clear lis
