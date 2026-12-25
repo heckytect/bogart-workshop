@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Asking to Verify Age: Guide for Adults and Parents
+
+A specialist assistant that explains why an AI chat service may ask you to confirm your age, what the usual options look like, and how to respond calmly if you are asked or think you were wrongly treated as under 18. It also helps you recognise fake-looking verification messages and helps parents ta
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5v6ANwSDhsR9mR9JNOK5zwQBrKFIOPZkaHwRB3kNAoP)
+
 ### JSON Prompt Template for Veo 3: Shots, Scenes, Dialogue
 
 Four Agent Skills that turn a rough video idea into a clean, structured JSON prompt for Veo 3. They write the prompt, split a story into 8-second shots, keep characters and style consistent across clips, and diagnose a prompt that gave a bad result. They help creators, marketers and hobbyists who wa
@@ -497,12 +503,6 @@ A pack of 12 ready-to-paste prompts that turn lecture slides into clear summarie
 Six printable pages for September 2027: a month-at-a-glance calendar, two half-month day-by-day planners, an important dates list, a bills due log and a back-to-routine checklist. It helps students, parents and anyone who wants one clear place to write down every September date.
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wYyg6j5Pmh6um9GTX2KhJq4D9LwWh2PMEj8b70mFyot)
-
-### How to Use ChatGPT for School: Homework Planner & Tutor
-
-A custom AI homework guide that helps you understand what an assignment is really asking, break it into steps, get hints instead of answers, and receive feedback on your own drafts. It teaches honest, rule-following use of AI so you learn the material and stay out of trouble. It helps middle school,
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7NTaPgZaYhPRbRCT0XHvmIIrMsDkinj5DlMIj1jdPFS)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
