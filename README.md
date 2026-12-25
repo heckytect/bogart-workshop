@@ -1,5 +1,11 @@
 ## Products
 
+### Blank Chart Prediction for Virgo Ascendant: Fill-In Pages
+
+Seven printable pages for anyone with a Virgo rising sign who wants to fill in a blank chart and write down their own predictions. It includes a Virgo rising house map, a placements sheet, an aspect list, prediction entries, a transit watch page, a step-by-step walk-through and a yearly scorecard. I
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GgQCWmCnze6m7Uny6wyg950egq07R6weeOEdq2Zow0Y)
+
 ### ChatGPT Prompts to Go Viral: Hooks, Scripts, Captions
 
 A set of 12 prompts that help you turn an idea into short videos, posts and captions that people are more likely to watch, share and save. It covers hooks, scripts, captions, topic angles, trend adaptation and review of results. It helps creators, small business owners and anyone growing an audience
@@ -497,12 +503,6 @@ Six printable pages for keeping track of home spending: a daily spending log, a 
 A pack of 12 ready-to-paste prompts that help a chatbot explain hard ideas step by step, test whether you really understand them, and fix the gaps. It helps students, self-learners and professionals who keep reading about a topic without it clicking.
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2JbVBOhjwmeZl9Y2IzlKdbZ2AlRvj28lzPyw937RyRm)
-
-### Surviving Spouse Checklist Pack: Week, Month and Year
-
-Seven printable pages that put the tasks after losing a spouse in time order: a first week checklist, a first month checklist, and a checklist for months two to twelve. Also included are a who-to-notify tracker, a page for jobs your spouse used to handle, a monthly bills tracker and a gentle weekly 
-
-7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_rzREhVFGahEJKWh1jwFGDiLTp9RDtAIDvAQBS1Fbt5i)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
