@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Ads: Headlines, Hooks and Offers Pack
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you turn a product into clear audience insight, honest angles, headlines, short social ads, search ad lines and test ideas. It is for small business owners, freelancers and marketers who want solid first drafts and sharper th
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fo9FMGrmx9mCof3GqqE2QHKI2yIl8Juv7aBys3KSUj6)
+
 ### AI Assistant for Acrobat: Cancel Subscription and Cost
 
 A specialist assistant that helps you understand your Adobe Acrobat plan, the cost of the Acrobat AI Assistant add-on, and the exact steps to cancel or downgrade without surprise fees. It explains the billing types, cancellation timing and refund windows in plain language, and drafts support message
