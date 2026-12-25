@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Vital Signs Chart for Adults: Daily Log Pages
+
+Six printable pages for writing down an adult's temperature, pulse, breathing, blood pressure, oxygen and weight readings, plus a page for your own target numbers, a symptom log, a morning and evening page, a reading checklist and a visit question list. It helps adults and family caregivers who keep
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ViB9Wm1MS9EC1GLb6cSioiBEi1Exi9hlYl8O34YE48T)
+
 ### AI Prompts for Ads: Headlines, Hooks and Offers Pack
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you turn a product into clear audience insight, honest angles, headlines, short social ads, search ad lines and test ideas. It is for small business owners, freelancers and marketers who want solid first drafts and sharper th
