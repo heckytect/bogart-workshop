@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template Variables: Placeholder Designer for AI
+
+A specialist assistant that turns any prompt you reuse into a clean template with well-named variables, defaults, and fill-in instructions. It also tidies messy templates, checks them for gaps, and keeps simple version notes. It helps freelancers, marketers, students, developers and small teams who 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_MECsicoFMei5zexdw5xXvZZtWE9skSky9j6aJ0jsc9V)
+
 ### Custom GPT for Branding: Brand Strategy Coach Kit
 
 A ready-to-paste specialist assistant that guides you through building a brand: positioning, audience, personality, naming ideas, taglines, and a one-page brand guide. It works in a custom GPT, a Claude Project or a Gemini Gem. It helps founders, freelancers, side-hustlers and small teams who want a
@@ -497,12 +503,6 @@ A specialist assistant that helps you find out what an AI chatbot has stored or 
 Four Agent Skills that help you use an AI assistant at the points where shopping usually goes wrong. They turn a vague wish into a clear shopping brief, decode confusing spec sheets, plan a weekly grocery list within budget, and draft return and warranty messages for you to send. They help everyday 
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ixpLyJXqh1uaasRisbdZIv5sUU0x3PHnZV9Tl2Rjg9U)
-
-### Prompt Template for Suno: Reusable Song Spec Sheets
-
-A pack of 12 chatbot prompts that build reusable Suno templates instead of one-off songs: a personal style library, genre-specific fill-in sheets, a tag cheat sheet, a revision log and a batch planner. It helps regular Suno users, video creators and small teams who make many songs and want consisten
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yYctO0o4ABlNL2ZiA4PuSDexHu3S3zVGimMIl0wH8qb)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
