@@ -1,5 +1,11 @@
 ## Products
 
+### Custom GPT for Branding: Brand Strategy Coach Kit
+
+A ready-to-paste specialist assistant that guides you through building a brand: positioning, audience, personality, naming ideas, taglines, and a one-page brand guide. It works in a custom GPT, a Claude Project or a Gemini Gem. It helps founders, freelancers, side-hustlers and small teams who want a
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qiWYm33WLQjXHS4GKz6R2VEsNQoOVM1q9c8Xj04zyJu)
+
 ### AI Workflow for Blender: Scene Briefs, Modeling, Fixes
 
 Four Agent Skills that give your AI agent a clear workflow for Blender projects: turn a rough idea into a scoped scene brief, plan a model step by step, diagnose common problems such as black or slow renders and odd shading, and prepare lighting and final output settings. They help beginners and hob
