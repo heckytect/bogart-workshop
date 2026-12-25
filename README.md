@@ -1,5 +1,23 @@
 ## Products
 
+### Vybe Points to Miles: Sum, Rank, Goal Tools
+
+Four small awk tools that take a plain points log and turn it into miles. They total points per program, convert them at a rate you choose, rank programs by miles earned, and show how far you are from a goal. Useful for anyone who collects points in several programs and wants a clear answer before m
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7OV9ecPOEnXlNCbDO1pyyYuT0mzwdMtPq91lX2hlsQ7)
+
+### How to Use ChatGPT for Voice Translation: Spoken Phrases
+
+A specialist assistant that turns your AI chat app into a spoken-language helper. It translates short phrases, shows how to pronounce them, adjusts politeness, and can run a back-and-forth interpreter mode between two people. It helps people who talk with relatives, hosts, coworkers, neighbours or h
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_acvBLiNHSh53JUvXtafOYS6mhVcoIGuQZqsQ23C5iY1)
+
+### ChatGPT Prompts for Vision Board: 14 Dream-to-Goal Prompts
+
+A set of 14 prompts that help you work out what you really want, turn vague wishes into clear goals, choose images and words for your vision board, and keep it useful all year. It helps anyone making a paper, digital or Pinterest-style board who wants it to lead to real action instead of just lookin
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_XMLute9oATe4sOdIkuAQlfpbfQLBYJ9PwPyJF201F8u)
+
 ### ChatGPT for Virtual Interviews: Stories, Camera, Thank-You
 
 Four Agent Skills that help you use ChatGPT honestly and well before, during and after a video interview. They decode the job and likely questions, turn your real experience into short spoken stories, plan your camera, sound and room, and write the thank-you note and debrief. They help job seekers a
@@ -77,6 +95,12 @@ A set of 14 prompts that help veterans prepare for a VA disability claim. They c
 Seven printable pages for anyone starting Urdu: two full alphabet charts with names and sound hints, a look-alike letters sheet, an eight-step letter schedule, a tracing and saying log, a short terms list and a milestones checklist. It helps adult beginners, parents and children who want one clear c
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eW1LgTwXRYZS91x8dmIqr21BSxuul3Ya3xD7h0mKZtx)
+
+### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
+
+Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help boys learn things their way, get unstuck on homework, build hobby projects, practise sports skills, handle nerves and have fun with stories and ideas. It is for boys roughly 10 to 17 and for parents who want a safe, useful way t
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yc3m5i5A33BTlNUQEj1oboSRCf166gW8MBfbn19NBQ3)
 
 ### Prompt Template Variables: Placeholder Designer for AI
 
@@ -491,18 +515,6 @@ This assistant is a keeper for your personal collection of prompt templates. It 
 Six printable pages for settling into a new home: a first night box checklist, a safety check, a move-in condition report, a utilities call sheet, an unpacking order checklist and a first 30 days plan. It helps renters and buyers who want a clear order of jobs from the day they get the keys.
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oyAmJI2ypADblmv826CtrE4whLodcsopuyTMX4eeUmn)
-
-### LangChain Prompt Templates: Migrate, RAG, JSON, Library
-
-Four Agent Skills for people who already have prompts in their code and want to use them as proper LangChain prompt templates. They convert hard-coded prompt strings into templates, write grounded prompts for question answering over documents, set up prompts that return structured JSON, and organize
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ZcnuTYLFKFaUcMpwTnRxx7j3ud15mAZlsSEB03aks1M)
-
-### Personal Expense Tracker Template: Printable Pages
-
-Six printable pages for keeping track of home spending: a daily spending log, a monthly budget against actual spending page, a bills due tracker, a subscriptions list, a savings goals page and a month-end checklist. Every table also comes as a spreadsheet with totals ready to add up. It helps indivi
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_OdRsZwjLjoxZcmc2EyiJJHT4eEouffz3Qv2KM09eChQ)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
