@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for VA Disability Claim: 14 Prompts and Guide
+
+A set of 14 prompts that help veterans prepare for a VA disability claim. They cover organizing your history, writing a clear personal statement, preparing for the exam, decoding a decision letter and planning next steps. It helps veterans, family members and caregivers who want to feel organized an
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_z5QPc28NlbHCvhTg2v1SdXbaldHbvvkAHE67G1Jup76)
+
 ### Printable Urdu Alphabet Chart: Letters, Sounds, Steps
 
 Seven printable pages for anyone starting Urdu: two full alphabet charts with names and sound hints, a look-alike letters sheet, an eight-step letter schedule, a tracing and saying log, a short terms list and a milestones checklist. It helps adult beginners, parents and children who want one clear c
@@ -497,12 +503,6 @@ Seven printable pages for planning and running the first year of a small homeste
 Eight printable pages to keep the paperwork after a death in order: a first-weeks checklist, a contacts list, a documents finder, an accounts-to-notify list, an assets and debts list, an expense log, a call and letter log, and a closing checklist. It helps the person looking after a loved one's affa
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_a8xY7gCUJMYReDFYa3W0Kon1PV3IsFo3HrHBP2nnPqo)
-
-### ChatGPT Prompts to See What It Knows About You
-
-A specialist assistant that helps you find out what an AI chatbot has stored or inferred about you. It gives you prompts to run, helps you sort the answers into stated facts, saved memory and guesses, and guides you through cleaning up memory and privacy settings. It helps anyone who wants a privacy
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YjBpA4s5DTEZdluiKqdZkLP19NBzSUDiz2YLp0Rnrg0)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
