@@ -1,5 +1,11 @@
 ## Products
 
+### Vegetable Soil pH Chart: Ideal Ranges and Garden Log
+
+Six sheets for home gardeners: a chart of the best soil pH for 24 common vegetables, a soil reading log, a quick guide to materials that raise or lower pH, a bed matching sheet, a results page and a checklist for taking a good reading. It helps anyone who wants to know why a crop struggles and which
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mRV2voNNNLsC2yqlf4PxL0IRTK352aRl9FL4w0QwVkC)
+
 ### Blank Vedic Chart Tables: North and South Indian Style
 
 Eight fill-in pages for writing down a Vedic (Jyotish) birth chart by hand: a sign key, a South Indian style table, a North Indian style house table, a Virgo rising sign map, a positions table, a dasha period table, a chart collection page and a before-you-start checklist. These are tables for recor
@@ -497,12 +503,6 @@ A custom AI homework guide that helps you understand what an assignment is reall
 Seven printable pages to find, schedule, write and track scholarship applications in one place: a search list, a deadline tracker, a documents log, a recommendation request log, an essay planner, an awards and thank-you tracker, and a final check before you submit. Every table also comes as a spread
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_IfL69FmifkSRNbpxYtdQtY83UkryIT5hWrH0z4MQ60J)
-
-### Starting a Homestead Checklist Pack: Printable Planner
-
-Seven printable pages for planning and running the first year of a small homestead: a land and site checklist, a 12-month plan, a start-up cost tracker, a garden planting log, an animal care log, a harvest and food storage log, and a seasonal chores checklist. It helps first-time homesteaders, new r
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_I24g8lCyq7zYaHvvol2l9fpOFcbszoer5HFKk1xLRaT)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
