@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Beautiful Girl Portraits: 14 Art Prompts
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that write detailed text descriptions for AI art tools, so you can make tasteful portraits of fictional, beautiful adult women. They also help with character backstories and descriptive writing. It suits hobby artists, writers, game de
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_PpkGRvsvvplGa4O9H0z1aaHeFbA621VAH5tSW3fanNd)
+
 ### Prompt Template for Batch Processing: Bulk Run Kit
 
 A specialist assistant that turns one task into a reusable prompt template with fill-in fields, so you can run it over dozens or thousands of items with consistent results. It helps you design the template, set the output format, test on a small sample, and plan the run. It suits analysts, marketers
