@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Annual Performance Review: 14 Prompts
+
+Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help you gather your year's work, describe your results honestly, set goals and prepare for the review conversation. It also covers the manager's side: turning notes into fair, specific feedback. It helps employees and managers who d
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SSB8Pe2dWzoH0z6Xxtd2byVXtMEGw6bC792zn3Tz7MM)
+
 ### Beach Vacation Printables: Gear, Sun, Kids and Leaving Home
 
 Seven printable pages for a beach holiday: a things-to-sort-out list, a bookings and phone numbers sheet, a clothes grid for each person, a beach bag list, a kids and baby list, a locking-up-home list and a spending log. It helps families, couples and friends get ready without forgetting the small t
