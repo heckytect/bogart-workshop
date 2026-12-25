@@ -42,6 +42,12 @@ Seven printable pages for the month of August: two day-by-day date pages, a birt
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_tz5SMy4wlDbCmQWIPXEL6YJh7WmbdxVAdRNPV1AuSjn)
 
+### Immutable Prompt Template Versions: Freeze and Roll Back
+
+Four Agent Skills for working with prompt templates whose published versions can never be edited. They freeze a draft into a clean version record, turn change requests into a new version, compare two versions on test inputs, and plan safe rollbacks. They help developers, prompt writers and teams who
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_pYSRZp1Q59SOhv9RJhs8H51H17KTOJIzGF0GB0QdOdL)
+
 ### CSV Utility Van: Peek, Filter, Sum, Dedupe
 
 CSV Utility Van is a set of five small awk tools for everyday CSV files: list the columns, pick columns, filter rows, drop duplicates and total a column by group. It helps anyone who gets a CSV export and wants quick answers in the terminal without opening a spreadsheet.
@@ -491,12 +497,6 @@ Four Agent Skills that help you use an AI assistant at the points where shopping
 A pack of 12 chatbot prompts that build reusable Suno templates instead of one-off songs: a personal style library, genre-specific fill-in sheets, a tag cheat sheet, a revision log and a batch planner. It helps regular Suno users, video creators and small teams who make many songs and want consisten
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yYctO0o4ABlNL2ZiA4PuSDexHu3S3zVGimMIl0wH8qb)
-
-### Spring AI PromptTemplate Refactor and Debug Toolkit
-
-Three Agent Skills for Java developers who already use Spring AI. One moves hard-coded prompt strings into versioned template files, one diagnoses PromptTemplate errors such as brace clashes, missing variables and unfilled placeholders, and one writes offline tests that guard templates against regre
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_JWJjgEuafEwsnk8iKT6mbrGqkSuu5LLziLBbf2dVck4)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
