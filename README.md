@@ -1,5 +1,11 @@
 ## Products
 
+### AI Workflow for Blender: Scene Briefs, Modeling, Fixes
+
+Four Agent Skills that give your AI agent a clear workflow for Blender projects: turn a rough idea into a scoped scene brief, plan a model step by step, diagnose common problems such as black or slow renders and odd shading, and prepare lighting and final output settings. They help beginners and hob
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_tRdEiekCypVbFlg7uTV65VO8Y8eZDuMQteegp0KoB43)
+
 ### Custom GPT for Business: Small Business Operations Coach
 
 A specialist assistant that helps a small business owner decide which jobs a custom GPT, Claude Project or Gemini Gem should handle, then drafts the instructions, knowledge files and rollout rules for it. It helps owners, managers and freelancers who want a working business assistant without technic
