@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Calendar for August: Back-to-School Pack
+
+Seven printable pages for the month of August: two day-by-day date pages, a birthdays and events list, a school supplies shopping list, a back-to-school checklist, a money due page and a last-weeks-of-summer fun list. It helps parents, students and busy households who want one clear place to write d
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_tz5SMy4wlDbCmQWIPXEL6YJh7WmbdxVAdRNPV1AuSjn)
+
 ### CSV Utility Van: Peek, Filter, Sum, Dedupe
 
 CSV Utility Van is a set of five small awk tools for everyday CSV files: list the columns, pick columns, filter rows, drop duplicates and total a column by group. It helps anyone who gets a CSV export and wants quick answers in the terminal without opening a spreadsheet.
