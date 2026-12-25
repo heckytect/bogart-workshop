@@ -1,5 +1,17 @@
 ## Products
 
+### CSV Utility Van: Peek, Filter, Sum, Dedupe
+
+CSV Utility Van is a set of five small awk tools for everyday CSV files: list the columns, pick columns, filter rows, drop duplicates and total a column by group. It helps anyone who gets a CSV export and wants quick answers in the terminal without opening a spreadsheet.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_vyn34U6Iwj56QbeOBI4KVZkpX0LwmjDjRDK7p3C4h4h)
+
+### Atome to Maya Wallet Fee Math Desk
+
+Four small awk tools that do the arithmetic when you are weighing a cash-out offer that moves Atome credit into a Maya wallet. They quote the net amount after fees, rank competing offers, work out how much credit you must use to net a goal, and total your past cash-outs by method. Useful for anyone 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_zyC9SKaVEIz4nZ6bJ6fiX7rOheftabU88PdCk1xZJQN)
+
 ### CSV Guard: Validate and Profile Tabular Data
 
 CSV Guard is five small awk tools that check a CSV file before you load it anywhere: they tidy the separators, find rows with the wrong number of fields, count empty cells, catch duplicate keys and profile the type of each column. It helps analysts, small business owners and anyone who receives mess
@@ -443,12 +455,6 @@ A pack of 12 chatbot prompts that build reusable Suno templates instead of one-o
 Three Agent Skills for Java developers who already use Spring AI. One moves hard-coded prompt strings into versioned template files, one diagnoses PromptTemplate errors such as brace clashes, missing variables and unfilled placeholders, and one writes offline tests that guard templates against regre
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_JWJjgEuafEwsnk8iKT6mbrGqkSuu5LLziLBbf2dVck4)
-
-### Prompt Template for Sora 2: Short Story and Film Scenes
-
-A pack of 13 fill-in chatbot prompts that turn a story idea into ready-to-paste Sora 2 prompts for short films, scenes and multi-shot sequences. It covers scene building, shot lists, character consistency, dialogue and sound, camera moves, lighting and fixing results. It helps hobby filmmakers, writ
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_cgRYWfGFT2O77zmkXQ8cfpuWub8kH4RyWIgNc4HkquQ)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
