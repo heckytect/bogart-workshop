@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT for Virtual Interviews: Stories, Camera, Thank-You
+
+Four Agent Skills that help you use ChatGPT honestly and well before, during and after a video interview. They decode the job and likely questions, turn your real experience into short spoken stories, plan your camera, sound and room, and write the thank-you note and debrief. They help job seekers a
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QIkDfFFiFahUnGOxY6fed6QshAjtVKIv9PWEI4FX5at)
+
 ### Blank Chart Prediction for Virgo Ascendant: Fill-In Pages
 
 Seven printable pages for anyone with a Virgo rising sign who wants to fill in a blank chart and write down their own predictions. It includes a Virgo rising house map, a placements sheet, an aspect list, prediction entries, a transit watch page, a step-by-step walk-through and a yearly scorecard. I
@@ -497,12 +503,6 @@ Four Agent Skills for people who already have prompts in their code and want to 
 Six printable pages for keeping track of home spending: a daily spending log, a monthly budget against actual spending page, a bills due tracker, a subscriptions list, a savings goals page and a month-end checklist. Every table also comes as a spreadsheet with totals ready to add up. It helps indivi
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_OdRsZwjLjoxZcmc2EyiJJHT4eEouffz3Qv2KM09eChQ)
-
-### ChatGPT Prompts for Understanding Concepts: 12 Prompts
-
-A pack of 12 ready-to-paste prompts that help a chatbot explain hard ideas step by step, test whether you really understand them, and fix the gaps. It helps students, self-learners and professionals who keep reading about a topic without it clicking.
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2JbVBOhjwmeZl9Y2IzlKdbZ2AlRvj28lzPyw937RyRm)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
