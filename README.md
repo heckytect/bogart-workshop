@@ -1,5 +1,11 @@
 ## Products
 
+### Beach Vacation Printables: Gear, Sun, Kids and Leaving Home
+
+Seven printable pages for a beach holiday: a things-to-sort-out list, a bookings and phone numbers sheet, a clothes grid for each person, a beach bag list, a kids and baby list, a locking-up-home list and a spending log. It helps families, couples and friends get ready without forgetting the small t
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_j9GcmpmRi8Jkkw5MzcD1sVL4NU1iMA7YODrpA0nZnqA)
+
 ### AI Assistant for Android Like Siri: Voice Helper Guide
 
 A ready-to-set-up assistant that helps Android owners get a Siri-style voice experience on their phone. It explains which built-in voice assistants exist, how to switch them on, what to say, and how to fix common problems. It suits people moving from an iPhone and anyone who has never used voice con
@@ -437,12 +443,6 @@ A pack of 13 fill-in chatbot prompts that turn a story idea into ready-to-paste 
 Four Agent Skills for developers who already use Hugging Face smolagents and need to fix, upgrade and verify their custom prompt templates. They trace a bad agent run back to the template line that caused it, carry your customizations over to a new smolagents version, build a small before and after 
 
 9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_CTxDgP19Uchvo42B46DBXt54oGWw4a6JxUPhB2Rs8ce)
-
-### Semantic Kernel Prompt Templates Helper: YAML, Handlebars
-
-A specialist assistant that helps you write, fix and organise prompt templates for Microsoft Semantic Kernel. It drafts the template text, the YAML config, input variables and execution settings in the template format you choose. It suits .NET and Python developers who are new to Semantic Kernel or 
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_r9dWiQJEu0inB8QgONTzGJyIjSVUY9nB10f0h0YlJlr)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
