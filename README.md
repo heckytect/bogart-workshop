@@ -524,7 +524,7 @@ A pack of 12 ready-to-paste prompts that turn a chatbot into a question-answerin
 
 ### ChatGPT Prompts for a Professional Headshot: 12 Prompts
 
-A pack of 12 ready-to-paste prompts for getting a professional headshot that looks like you. It covers planning a shoot, choosing outfits and backgrounds, writing instructions for a photographer, giving AI image tools realistic edit requests, and picking the best photo from a set. It helps job seeke
+A pack of 16 ready-to-paste prompts for getting a professional headshot that still looks like you. It covers planning the look, outfits, backgrounds, posing, directing a photographer or friend, honest AI-assisted edits, choosing the best photo, and using it across platforms. It helps job seekers, fr
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_nKAi2QNUsYd6uaX8fGZlNmzoFfRo8DNkpv2Ly1FTIyh)
 
