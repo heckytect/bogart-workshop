@@ -1,5 +1,11 @@
 ## Products
 
+### Vertex Form Quadratic Kit: Parabola Algebra Tools
+
+Four small awk tools that convert quadratics between vertex form and standard form, describe each parabola, and print a table of points around the vertex. They help algebra students, tutors and teachers check homework and build worksheets from a plain list of numbers.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wPnJgiqc8EHSawyyFnLF52ykbbAQr8eGuoPwp1TCj7c)
+
 ### ChatGPT Asking to Verify Age: Guide for Adults and Parents
 
 A specialist assistant that explains why an AI chat service may ask you to confirm your age, what the usual options look like, and how to respond calmly if you are asked or think you were wrongly treated as under 18. It also helps you recognise fake-looking verification messages and helps parents ta
@@ -497,12 +503,6 @@ An assistant that helps social media managers choose which AI tools to use, comb
 A pack of 12 ready-to-paste prompts that turn lecture slides into clear summaries, study notes, key term lists, and practice questions. It helps college and high school students, adult learners, and anyone who has to review a slide deck before a test, class, or meeting.
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_UiSOC55DuHNai8CgQ9iRvwxGKo1nlLS8dZV334Aywi7)
-
-### Printable September Calendar 2027: Daily Planner Pages
-
-Six printable pages for September 2027: a month-at-a-glance calendar, two half-month day-by-day planners, an important dates list, a bills due log and a back-to-routine checklist. It helps students, parents and anyone who wants one clear place to write down every September date.
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wYyg6j5Pmh6um9GTX2KhJq4D9LwWh2PMEj8b70mFyot)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
