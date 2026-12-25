@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Go Viral: Hooks, Scripts, Captions
+
+A set of 12 prompts that help you turn an idea into short videos, posts and captions that people are more likely to watch, share and save. It covers hooks, scripts, captions, topic angles, trend adaptation and review of results. It helps creators, small business owners and anyone growing an audience
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Ectcpsr5VcVU88pHXHMW9rXdX0ESjkpfb5BdK0ftKYh)
+
 ### ChatGPT Prompts for Vinted Sellers: 15 Listing Prompts
 
 Fifteen prompts that help you write clear, honest Vinted listings, set sensible prices, answer buyers politely and handle bundles, offers and problems. It helps anyone clearing out a wardrobe or running a small second-hand side business who wants to save time and sell more steadily.
@@ -497,12 +503,6 @@ A pack of 12 ready-to-paste prompts that help a chatbot explain hard ideas step 
 Seven printable pages that put the tasks after losing a spouse in time order: a first week checklist, a first month checklist, and a checklist for months two to twelve. Also included are a who-to-notify tracker, a page for jobs your spouse used to handle, a monthly bills tracker and a gentle weekly 
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_rzREhVFGahEJKWh1jwFGDiLTp9RDtAIDvAQBS1Fbt5i)
-
-### ChatGPT Prompt to Stop Agreeing: 12 Honest-Feedback Prompts
-
-A pack of 12 ready-to-paste prompts that push ChatGPT, Claude or Gemini to give honest, balanced answers instead of agreeing with everything you say. It helps anyone who uses a chatbot to check ideas, plans, writing or decisions and wants real pushback, not flattery. A short guide explains how to se
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_1t7cfQTkOCFQctng12G8sbMccl7xNXbpaRAEw485Qmo)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
