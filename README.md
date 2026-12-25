@@ -1,5 +1,11 @@
 ## Products
 
+### JSON Prompt Template for Veo 3: Shots, Scenes, Dialogue
+
+Four Agent Skills that turn a rough video idea into a clean, structured JSON prompt for Veo 3. They write the prompt, split a story into 8-second shots, keep characters and style consistent across clips, and diagnose a prompt that gave a bad result. They help creators, marketers and hobbyists who wa
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_O8OhH8rdq8MYgWB9MfwDEujwiI2GkBLaNiCvx29TvjQ)
+
 ### Vegetable Soil pH Chart: Ideal Ranges and Garden Log
 
 Six sheets for home gardeners: a chart of the best soil pH for 24 common vegetables, a soil reading log, a quick guide to materials that raise or lower pH, a bed matching sheet, a results page and a checklist for taking a good reading. It helps anyone who wants to know why a crop struggles and which
@@ -497,12 +503,6 @@ Six printable pages for September 2027: a month-at-a-glance calendar, two half-m
 A custom AI homework guide that helps you understand what an assignment is really asking, break it into steps, get hints instead of answers, and receive feedback on your own drafts. It teaches honest, rule-following use of AI so you learn the material and stay out of trouble. It helps middle school,
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7NTaPgZaYhPRbRCT0XHvmIIrMsDkinj5DlMIj1jdPFS)
-
-### Scholarship Tracker Template: Printable Pages and Sheets
-
-Seven printable pages to find, schedule, write and track scholarship applications in one place: a search list, a deadline tracker, a documents log, a recommendation request log, an essay planner, an awards and thank-you tracker, and a final check before you submit. Every table also comes as a spread
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_IfL69FmifkSRNbpxYtdQtY83UkryIT5hWrH0z4MQ60J)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
