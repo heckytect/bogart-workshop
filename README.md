@@ -1,5 +1,11 @@
 ## Products
 
+### Claude Skills for Business Analyst: Requirements & Stories
+
+Four Agent Skills that help a business analyst turn messy input into clear work: plan stakeholder interviews, write a clean requirements list, produce user stories with acceptance criteria, and compare a current and future process to find gaps. They help new and experienced analysts, product owners 
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7qpgHXmrVNpYvtcZK48K1dhVzqt9K6wxwfmGX091ZKq)
+
 ### AVI to MP4 Library Estimator Kit
 
 Four small awk tools that plan an AVI to MP4 batch job from a plain CSV list of your files. They validate the list, estimate the MP4 sizes, split the work into disk-friendly batches and write ready-to-run ffmpeg command lines. Useful for anyone with a folder of old AVI recordings who wants a plan be
