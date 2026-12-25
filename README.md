@@ -1,5 +1,11 @@
 ## Products
 
+### Vertical Template Sheets: Tall Mon-to-Sun Page Layouts
+
+Seven printable pages with a tall layout where the days run down the page: a seven-row overview, an hour-by-hour sheet, a big task list, meals and shopping, appointments, a Sunday reset checklist and a look-back page. It helps anyone who finds side-to-side calendars cramped and wants to plan a whole
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iM9SqbJ7Ar3K1XQZZvXKz92afY24fwtEcSpng0dTF3c)
+
 ### Vertex Form Quadratic Kit: Parabola Algebra Tools
 
 Four small awk tools that convert quadratics between vertex form and standard form, describe each parabola, and print a table of points around the vertex. They help algebra students, tutors and teachers check homework and build worksheets from a plain list of numbers.
@@ -497,12 +503,6 @@ A pack of 14 ready-to-paste prompts that help you turn stiff, generic chatbot te
 An assistant that helps social media managers choose which AI tools to use, combine them into a lean workflow and write better prompts for them. It compares tool types by task, budget and risk, builds a trial plan and tracks time saved. It helps freelancers, agency staff and in-house marketers who f
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_kxlkERxzsotMwUxDsrHgrccuMHXRENxpk1guV2wviYM)
-
-### ChatGPT Prompt to Summarize Lecture Slides: 12 Prompts
-
-A pack of 12 ready-to-paste prompts that turn lecture slides into clear summaries, study notes, key term lists, and practice questions. It helps college and high school students, adult learners, and anyone who has to review a slide deck before a test, class, or meeting.
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_UiSOC55DuHNai8CgQ9iRvwxGKo1nlLS8dZV334Aywi7)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
