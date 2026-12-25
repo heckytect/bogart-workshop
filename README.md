@@ -1,5 +1,11 @@
 ## Products
 
+### AVI to MP4 Library Estimator Kit
+
+Four small awk tools that plan an AVI to MP4 batch job from a plain CSV list of your files. They validate the list, estimate the MP4 sizes, split the work into disk-friendly batches and write ready-to-run ffmpeg command lines. Useful for anyone with a folder of old AVI recordings who wants a plan be
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mdZreOpsUigF9x3XRvmnK48Q77gVUxqz1iG9D0sPAOh)
+
 ### Printable Calendar for August: Back-to-School Pack
 
 Seven printable pages for the month of August: two day-by-day date pages, a birthdays and events list, a school supplies shopping list, a back-to-school checklist, a money due page and a last-weeks-of-summer fun list. It helps parents, students and busy households who want one clear place to write d
