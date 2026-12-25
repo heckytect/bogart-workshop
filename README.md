@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template for Batch Processing: Bulk Run Kit
+
+A specialist assistant that turns one task into a reusable prompt template with fill-in fields, so you can run it over dozens or thousands of items with consistent results. It helps you design the template, set the output format, test on a small sample, and plan the run. It suits analysts, marketers
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jk3zF3wGWUMCsiMgfQIkaptjLFCmm6i9tYu0g4c2UFR)
+
 ### Claude Skills for Business Analyst: Requirements & Stories
 
 Four Agent Skills that help a business analyst turn messy input into clear work: plan stakeholder interviews, write a clean requirements list, produce user stories with acceptance criteria, and compare a current and future process to find gaps. They help new and experienced analysts, product owners 
