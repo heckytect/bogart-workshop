@@ -1,5 +1,11 @@
 ## Products
 
+### Best AI Prompts for Accuracy: 14 Prompts to Cut Errors
+
+Fourteen ready-to-paste prompts that make ChatGPT, Claude or Gemini more careful: admitting uncertainty, separating facts from guesses, sticking to your own text, and auditing its own answers. It helps students, writers, professionals and everyday users who want fewer made-up details and a clear lis
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iiKll16Uv0ku0T4Ene9c6Bm2BN9EyraQvjGMb1XJbwd)
+
 ### Printable Will Information Pack: Gather Everything First
 
 Seven printable pages to help you get your thoughts and papers together before you meet a lawyer or fill in a will form: decisions, people, gifts, money and property, papers, questions, and final wishes. It helps anyone making a first will or updating an old one, and it saves time because everything
