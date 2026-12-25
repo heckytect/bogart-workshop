@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Vinted Sellers: 15 Listing Prompts
+
+Fifteen prompts that help you write clear, honest Vinted listings, set sensible prices, answer buyers politely and handle bundles, offers and problems. It helps anyone clearing out a wardrobe or running a small second-hand side business who wants to save time and sell more steadily.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_DxXQmfRP3tUIFEOiDCJzactgh7f91IbZ43KQf0xgT6Y)
+
 ### Prompt Templates for Vibe Coding: AI App Prompt Kit
 
 A specialist assistant that gives you fill-in-the-blank prompt templates for vibe coding, where you describe an app in plain English and an AI tool writes the code. It helps you turn a rough idea into clear prompts, ask for small safe steps, report bugs properly and keep numbered, unchanging version
@@ -497,12 +503,6 @@ Seven printable pages that put the tasks after losing a spouse in time order: a 
 A pack of 12 ready-to-paste prompts that push ChatGPT, Claude or Gemini to give honest, balanced answers instead of agreeing with everything you say. It helps anyone who uses a chatbot to check ideas, plans, writing or decisions and wants real pushback, not flattery. A short guide explains how to se
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_1t7cfQTkOCFQctng12G8sbMccl7xNXbpaRAEw485Qmo)
-
-### ChatGPT Prompts to Sound More Human: 14 Rewrite Prompts
-
-A pack of 14 ready-to-paste prompts that help you turn stiff, generic chatbot text into writing that sounds like a real person wrote it. It helps students, professionals, small business owners and anyone who drafts with AI and wants the final result to sound natural, warm and like their own voice. A
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_soAhLNRjXKTGWYESzTvXQQhuJKxGgIAm7zR2m2FC4ma)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
