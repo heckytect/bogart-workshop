@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Urdu Alphabet Chart: Letters, Sounds, Steps
+
+Seven printable pages for anyone starting Urdu: two full alphabet charts with names and sound hints, a look-alike letters sheet, an eight-step letter schedule, a tracing and saying log, a short terms list and a milestones checklist. It helps adult beginners, parents and children who want one clear c
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eW1LgTwXRYZS91x8dmIqr21BSxuul3Ya3xD7h0mKZtx)
+
 ### Prompt Template Variables: Placeholder Designer for AI
 
 A specialist assistant that turns any prompt you reuse into a clean template with well-named variables, defaults, and fill-in instructions. It also tidies messy templates, checks them for gaps, and keeps simple version notes. It helps freelancers, marketers, students, developers and small teams who 
@@ -497,12 +503,6 @@ Eight printable pages to keep the paperwork after a death in order: a first-week
 A specialist assistant that helps you find out what an AI chatbot has stored or inferred about you. It gives you prompts to run, helps you sort the answers into stated facts, saved memory and guesses, and guides you through cleaning up memory and privacy settings. It helps anyone who wants a privacy
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YjBpA4s5DTEZdluiKqdZkLP19NBzSUDiz2YLp0Rnrg0)
-
-### ChatGPT for Shopping: Briefs, Specs, Groceries, Returns
-
-Four Agent Skills that help you use an AI assistant at the points where shopping usually goes wrong. They turn a vague wish into a clear shopping brief, decode confusing spec sheets, plan a weekly grocery list within budget, and draft return and warranty messages for you to send. They help everyday 
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ixpLyJXqh1uaasRisbdZIv5sUU0x3PHnZV9Tl2Rjg9U)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
