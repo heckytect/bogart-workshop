@@ -1,5 +1,11 @@
 ## Products
 
+### Blank Vedic Chart Tables: North and South Indian Style
+
+Eight fill-in pages for writing down a Vedic (Jyotish) birth chart by hand: a sign key, a South Indian style table, a North Indian style house table, a Virgo rising sign map, a positions table, a dasha period table, a chart collection page and a before-you-start checklist. These are tables for recor
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_nrlVZWov3D1EjIEkPYSJ3DRCCydk3srin8csV13RoSd)
+
 ### AI Prompts for VA Disability Claim: 14 Prompts and Guide
 
 A set of 14 prompts that help veterans prepare for a VA disability claim. They cover organizing your history, writing a clear personal statement, preparing for the exam, decoding a decision letter and planning next steps. It helps veterans, family members and caregivers who want to feel organized an
@@ -497,12 +503,6 @@ Seven printable pages to find, schedule, write and track scholarship application
 Seven printable pages for planning and running the first year of a small homestead: a land and site checklist, a 12-month plan, a start-up cost tracker, a garden planting log, an animal care log, a harvest and food storage log, and a seasonal chores checklist. It helps first-time homesteaders, new r
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_I24g8lCyq7zYaHvvol2l9fpOFcbszoer5HFKk1xLRaT)
-
-### Printable Checklist for Settling an Estate: 8-Page Pack
-
-Eight printable pages to keep the paperwork after a death in order: a first-weeks checklist, a contacts list, a documents finder, an accounts-to-notify list, an assets and debts list, an expense log, a call and letter log, and a closing checklist. It helps the person looking after a loved one's affa
-
-7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_a8xY7gCUJMYReDFYa3W0Kon1PV3IsFo3HrHBP2nnPqo)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
