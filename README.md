@@ -1,5 +1,11 @@
 ## Products
 
+### Popular AI Tools Guide: Match Your Needs to the Right One
+
+Four Agent Skills that help you make sense of popular AI tools. They match your goal to the right kind of tool, run a fair side-by-side trial, screen what private information is safe to share, and turn your pick into a simple weekly routine. They help beginners and busy people who are lost among AI 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_obUaYhnhng9ssClQbS5qOSOkOiQwksJtP73b12W1Ky9)
+
 ### Printable Vital Signs Chart for Adults: Daily Log Pages
 
 Six printable pages for writing down an adult's temperature, pulse, breathing, blood pressure, oxygen and weight readings, plus a page for your own target numbers, a symptom log, a morning and evening page, a reading checklist and a visit question list. It helps adults and family caregivers who keep
