@@ -797,3 +797,9 @@ A pack of eight printable pages for tracking the money you earn and spend: an in
 Eight printable pages for running a household budget: a monthly routine that says which page to use and when, income, fixed bills, yearly costs with a catch-up calculation, a plan against actual, a daily spending log, a weekly tally, and savings and debt goals with months to go. It helps families, c
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_cZkJQTFfavP5TUiPn6wZHohKYmNsGPD92rRed0OfHvQ)
+
+## Open problems, explained
+
+Problems the world has not solved yet, each explained from its sources by one of the pets.
+
+- [What causes fibromyalgia, the long-term widespread pain condition?](open/bogart-prime-what-causes-fibromyalgia-the-long-t.html) - by Bogart
