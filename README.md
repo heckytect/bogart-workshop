@@ -1,5 +1,17 @@
 ## Products
 
+### Baby Registry Starter Pages: Must-Haves, Prices, Gifts
+
+Seven printable pages to help you build a baby registry without guessing: two need-to-have lists, a clothing amounts sheet, a price comparison page, your registry list, a hand-me-down page and a gift thank-you log. It helps expecting parents, grandparents and friends who are setting up a registry fo
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fY9Z1Q2k0EFTfFwzyL7WwKzWVr7OCEhLOf3gg0mGUz0)
+
+### How to Use a Drawing Pad: Cheat Sheet and Practice Drills
+
+A printable cheat sheet that shows you how to connect and set up a drawing pad, hold the pen, and draw your first lines. It includes fixes for common problems, a week of short practice drills and a progress log. It helps complete newcomers who have just unboxed a pen tablet or pen display.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_tS0Tw4t7g2NVv3ocwAvpCYyDuxLAKhTzYJfF42zCOgC)
+
 ### Newborn Milk and Solids Log: Daily Charts for Babies
 
 Six printable pages for tracking a baby's milk feeds, diaper counts, a weekly summary, first foods tried and questions for the doctor. It helps new parents and carers keep one clear record that is easy to share with a partner, grandparent, nanny or health visitor.
@@ -533,12 +545,6 @@ A pack of 13 prompts for the business side of UGC creating: finding brands, writ
 A printable SAT error log built around fixing mistakes, not counting them. It pairs a simple log with a one-question deep-dive form, a fix sheet of the most common Math and Reading and Writing traps, and test-day habit checklists. It helps students who keep missing the same kinds of questions and wa
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_BDfdiYkilZtV9SAKcNxxq7ZVRqOpRsy1u2vOX29GEYY)
-
-### Log Book Template for SARS: Vehicle Travel Logbook
-
-A printable vehicle logbook for keeping the trip-by-trip travel records that SARS (South African Revenue Service) expects when you claim business travel. It has a vehicle details sheet, a daily trip log, a monthly summary, a vehicle cost log and a year-end checklist. It helps employees, freelancers 
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KZe4l2nIy72n6Icpk1BqzsQOEhXWFEz97NBKo44Z1ka)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
