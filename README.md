@@ -1,5 +1,11 @@
 ## Products
 
+### Newborn Milk and Solids Log: Daily Charts for Babies
+
+Six printable pages for tracking a baby's milk feeds, diaper counts, a weekly summary, first foods tried and questions for the doctor. It helps new parents and carers keep one clear record that is easy to share with a partner, grandparent, nanny or health visitor.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oczflbXlAFQT3SDrjeJytm0AwohPEEAkIc1Gl1KXE1n)
+
 ### ChatGPT Prompts for Women: Life, Money, Health, Confidence
 
 Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help women with everyday life: organising a busy week, handling money, building healthy habits, speaking up with confidence and making time for themselves. It suits anyone who wants practical, friendly AI help without needing to lear
