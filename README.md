@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Women: Life, Money, Health, Confidence
+
+Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help women with everyday life: organising a busy week, handling money, building healthy habits, speaking up with confidence and making time for themselves. It suits anyone who wants practical, friendly AI help without needing to lear
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_AjDgCAOpVTl19VqrOOpZx649S6NfCwu2nU7Kc2XKPIt)
+
 ### April Calendar Pages: Month View, Events, Reminders
 
 Seven printable pages for April: a month-at-a-glance grid you fill in with the dates, an events page, a bills and due dates page, a birthdays and gifts page, a list of April dates to remember, a spring reset checklist and an end-of-month review. It helps anyone who wants one calm place on paper to s
@@ -527,12 +533,6 @@ A printable vehicle logbook for keeping the trip-by-trip travel records that SAR
 Six clean weekly planner pages: a week at a glance, daily time blocks, a priority to-do list, a habit tracker, a deadlines and appointments log, and a Sunday review checklist. Print them on paper, or open the PDF on a Samsung tablet or phone and write on it with a pen or finger. It helps students, w
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iTG5v8EcdbKk7DSHV8mwGsnffJi31xjyZpCty3lKYjF)
-
-### ChatGPT Prompts for Updating Resume: Change Log Editor
-
-An editor that interviews you about what has changed since your resume was last updated, then edits your existing resume directly and shows a before-and-after change log. It keeps a running list of your recent achievements so the next update is easy. It helps working people who have an old resume an
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_EcPV4vwfI0iVWrX7iY1viGnsirtSH9L4sP9mv0Xh76M)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
