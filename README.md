@@ -12,6 +12,12 @@ A specialist assistant that turns any topic you type, the X in 'ChatGPT prompts 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RuZ7bKFF02dGNRCLl9ZSuXoDqfCcJQJsr2Vpm3PnqKD)
 
+### Printable Packing List for a Cruise: Cabin, Outfits, Shore
+
+Seven printable pages for getting ready for a cruise: papers and money, an outfit grid, toiletries, cabin and gadgets, a shore excursion log, a bag-by-bag packing sheet and an onboard spending log. It helps first-time and returning cruisers, couples and families who want to pack once, forget nothing
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_4B5wiqrCWmZam6wldtIkXp2C2hdXiuALRsKje47yKkB)
+
 ### Vybe Points to Miles: Sum, Rank, Goal Tools
 
 Four small awk tools that take a plain points log and turn it into miles. They total points per program, convert them at a rate you choose, rank programs by miles earned, and show how far you are from a goal. Useful for anyone who collects points in several programs and wants a clear answer before m
