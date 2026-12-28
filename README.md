@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT on iPhone X: Install, Dictate, Shortcuts
+
+A specialist helper for people who own an iPhone X and want to use ChatGPT on it. It checks which route works on your iOS version (the app or Safari), fixes install and login problems, and teaches dictation, Back Tap shortcuts and good everyday prompts. It helps beginners, older users and anyone wit
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qcu0ysiwGAJ6NMrmfpPwJxRl5PiDcVmReLy6Q4d3s8Y)
+
 ### ChatGPT Prompts for Any Topic: Prompt Maker Kit
 
 A specialist assistant that turns any topic you type, the X in 'ChatGPT prompts for X', into a set of clear, ready-to-use prompts. It asks a few quick questions, writes prompts with role, context, format and limits, then helps you improve them. It helps anyone who is tired of generic prompt lists an
@@ -509,12 +515,6 @@ Six clean weekly planner pages: a week at a glance, daily time blocks, a priorit
 An editor that interviews you about what has changed since your resume was last updated, then edits your existing resume directly and shows a before-and-after change log. It keeps a running list of your recent achievements so the next update is easy. It helps working people who have an old resume an
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_EcPV4vwfI0iVWrX7iY1viGnsirtSH9L4sP9mv0Xh76M)
-
-### Prompt Template User: Organize and Reuse Your Templates
-
-This assistant is a keeper for your personal collection of prompt templates. It turns each template you use into a short use-card with its purpose, blanks, a filled example, known pitfalls and a version note, so you can find and reuse it quickly. It helps anyone who keeps getting templates from othe
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xndQ8DEoXyjvOLnJ8Vw4v4ujSsFiRDpvrlp7H3cralE)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
