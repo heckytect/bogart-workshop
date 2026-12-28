@@ -1,5 +1,11 @@
 ## Products
 
+### Agenda Template With Times: Hourly Pages for Busy Lives
+
+Seven printable pages for laying out your whole week by the hour: an hourly grid, a half-hour grid for crowded weeks, a single-day page, a fixed commitments list, a task list with start times, an hours budget and a Sunday setup checklist. It helps students, parents, workers and anyone who wants to s
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_NcQkWnJb4iX5e3t3Ac5Z1XxvTHZS6TBIftYkj321aOJ)
+
 ### Baht to Peso Money Kit: Trip Amounts Made Clear
 
 Four small awk tools that turn a plain list of Thai baht amounts into Philippine pesos. They convert line by line, subtract exchange fees, total spending by category, and rank money changers by how many pesos you get. Useful for travellers and remote workers who handle baht and pesos and want a clea
@@ -545,12 +551,6 @@ Four Agent Skills that help teachers, tutors and trainers use an AI agent for ev
 A pack of 14 prompts built around the way the UPSC Civil Services Examination actually works: directive words, GS paper themes, Prelims statement traps, CSAT, ethics case studies, schemes and reports, and DAF-based interview practice. It helps aspirants who already have books or coaching and want a 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6qLWqgazN93HISDydVJ5iKSYOuUHjf0UPX2TL4ZAN9R)
-
-### ChatGPT Prompts for UGC Creators: Pitches, Rates, Clients
-
-A pack of 13 prompts for the business side of UGC creating: finding brands, writing pitch emails, building a portfolio, setting rates, reading briefs, handling revisions and keeping clients. It helps new and growing UGC creators who can already make videos but want to get paid work and run it smooth
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iycOGRDsMpA0DqX9bKLJ9viDrIR5rqcYAuXe33WVuda)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
