@@ -6,6 +6,12 @@ Six printable pages for tracking a baby's milk feeds, diaper counts, a weekly su
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oczflbXlAFQT3SDrjeJytm0AwohPEEAkIc1Gl1KXE1n)
 
+### How to Use ChatGPT in Xcode 26: Swift Prompts and Guide
+
+A specialist assistant that walks you through turning on ChatGPT in Xcode 26 and then using it well: explaining Swift and SwiftUI, reading build errors, drafting unit tests and reviewing changes. It helps beginners, hobbyists and working iOS and Mac developers who want clear steps and better prompts
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_DkVqMQzeu75rOymevMCn9Cud4NRObYcsWUkzB1qRANH)
+
 ### ChatGPT Prompts for Women: Life, Money, Health, Confidence
 
 Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help women with everyday life: organising a busy week, handling money, building healthy habits, speaking up with confidence and making time for themselves. It suits anyone who wants practical, friendly AI help without needing to lear
@@ -533,12 +539,6 @@ A printable SAT error log built around fixing mistakes, not counting them. It pa
 A printable vehicle logbook for keeping the trip-by-trip travel records that SARS (South African Revenue Service) expects when you claim business travel. It has a vehicle details sheet, a daily trip log, a monthly summary, a vehicle cost log and a year-end checklist. It helps employees, freelancers 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KZe4l2nIy72n6Icpk1BqzsQOEhXWFEz97NBKo44Z1ka)
-
-### Weekly Planner Template for Samsung Notes: Printable Pack
-
-Six clean weekly planner pages: a week at a glance, daily time blocks, a priority to-do list, a habit tracker, a deadlines and appointments log, and a Sunday review checklist. Print them on paper, or open the PDF on a Samsung tablet or phone and write on it with a pen or finger. It helps students, w
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iTG5v8EcdbKk7DSHV8mwGsnffJi31xjyZpCty3lKYjF)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
