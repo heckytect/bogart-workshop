@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Any Topic: Prompt Maker Kit
+
+A specialist assistant that turns any topic you type, the X in 'ChatGPT prompts for X', into a set of clear, ready-to-use prompts. It asks a few quick questions, writes prompts with role, context, format and limits, then helps you improve them. It helps anyone who is tired of generic prompt lists an
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RuZ7bKFF02dGNRCLl9ZSuXoDqfCcJQJsr2Vpm3PnqKD)
+
 ### Vybe Points to Miles: Sum, Rank, Goal Tools
 
 Four small awk tools that take a plain points log and turn it into miles. They total points per program, convert them at a rate you choose, rank programs by miles earned, and show how far you are from a goal. Useful for anyone who collects points in several programs and wants a clear answer before m
@@ -509,12 +515,6 @@ An editor that interviews you about what has changed since your resume was last 
 This assistant is a keeper for your personal collection of prompt templates. It turns each template you use into a short use-card with its purpose, blanks, a filled example, known pitfalls and a version note, so you can find and reuse it quickly. It helps anyone who keeps getting templates from othe
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xndQ8DEoXyjvOLnJ8Vw4v4ujSsFiRDpvrlp7H3cralE)
-
-### New Home Setup Checklist: First Night to First 30 Days
-
-Six printable pages for settling into a new home: a first night box checklist, a safety check, a move-in condition report, a utilities call sheet, an unpacking order checklist and a first 30 days plan. It helps renters and buyers who want a clear order of jobs from the day they get the keys.
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oyAmJI2ypADblmv826CtrE4whLodcsopuyTMX4eeUmn)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
