@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Bypass AI Detection False Flags
+
+A set of 12 prompts for people whose own work gets wrongly flagged by AI detectors, or who use AI openly and want the final text to sound like them. It helps you find robotic patterns, add your real details, keep proof of your process, and respond calmly to a false flag. It does not help hide AI use
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oaCrRQCQnaX1gGQ4DQk6hAKFyCDAvUNM3YOUo3EGx5r)
+
 ### How to Use ChatGPT on iPhone X: Install, Dictate, Shortcuts
 
 A specialist helper for people who own an iPhone X and want to use ChatGPT on it. It checks which route works on your iOS version (the app or Safari), fixes install and login problems, and teaches dictation, Back Tap shortcuts and good everyday prompts. It helps beginners, older users and anyone wit
