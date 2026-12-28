@@ -1,5 +1,11 @@
 ## Products
 
+### Food Chart for Weight Loss: Calorie Counts and Diary
+
+Six printable pages: a food calorie chart with common portions, a lighter swaps list, a daily food diary, a two-week meal menu, a 12-week weigh-in sheet and a shopping checklist. It helps anyone who wants to see what they eat, make easier food choices and keep a steady record on paper.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QQCJFSSxIz5HE95pFMuS74NPn4P5zvDsqzFW32W3kK8)
+
 ### Baby Registry Starter Pages: Must-Haves, Prices, Gifts
 
 Seven printable pages to help you build a baby registry without guessing: two need-to-have lists, a clothing amounts sheet, a price comparison page, your registry list, a hand-me-down page and a gift thank-you log. It helps expecting parents, grandparents and friends who are setting up a registry fo
@@ -539,12 +545,6 @@ A pack of 14 prompts built around the way the UPSC Civil Services Examination ac
 A pack of 13 prompts for the business side of UGC creating: finding brands, writing pitch emails, building a portfolio, setting rates, reading briefs, handling revisions and keeping clients. It helps new and growing UGC creators who can already make videos but want to get paid work and run it smooth
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iycOGRDsMpA0DqX9bKLJ9viDrIR5rqcYAuXe33WVuda)
-
-### SAT Error Log Template with Common Mistakes Fix Sheet
-
-A printable SAT error log built around fixing mistakes, not counting them. It pairs a simple log with a one-question deep-dive form, a fix sheet of the most common Math and Reading and Writing traps, and test-day habit checklists. It helps students who keep missing the same kinds of questions and wa
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_BDfdiYkilZtV9SAKcNxxq7ZVRqOpRsy1u2vOX29GEYY)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
