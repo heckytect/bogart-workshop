@@ -1,5 +1,11 @@
 ## Products
 
+### April Calendar Pages: Month View, Events, Reminders
+
+Seven printable pages for April: a month-at-a-glance grid you fill in with the dates, an events page, a bills and due dates page, a birthdays and gifts page, a list of April dates to remember, a spring reset checklist and an end-of-month review. It helps anyone who wants one calm place on paper to s
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QUbbgfi0q5b4kXaDLqlOeruM0q4u1Z4TN4qct3m0UZr)
+
 ### ChatGPT Prompts to Bypass AI Detection False Flags
 
 A set of 12 prompts for people whose own work gets wrongly flagged by AI detectors, or who use AI openly and want the final text to sound like them. It helps you find robotic patterns, add your real details, keep proof of your process, and respond calmly to a false flag. It does not help hide AI use
