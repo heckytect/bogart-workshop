@@ -1,5 +1,11 @@
 ## Products
 
+### Baht to Peso Money Kit: Trip Amounts Made Clear
+
+Four small awk tools that turn a plain list of Thai baht amounts into Philippine pesos. They convert line by line, subtract exchange fees, total spending by category, and rank money changers by how many pesos you get. Useful for travellers and remote workers who handle baht and pesos and want a clea
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VKFMQ2aGGBs67v36v3LfqaRjjbhgMI5YayCMS3PRoyc)
+
 ### Food Chart for Weight Loss: Calorie Counts and Diary
 
 Six printable pages: a food calorie chart with common portions, a lighter swaps list, a daily food diary, a two-week meal menu, a 12-week weigh-in sheet and a shopping checklist. It helps anyone who wants to see what they eat, make easier food choices and keep a steady record on paper.
