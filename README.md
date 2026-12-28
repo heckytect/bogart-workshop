@@ -1,5 +1,11 @@
 ## Products
 
+### IbisPaint X Stabilizer Settings: Smooth Lines Cheat Sheet
+
+A printable cheat sheet that shows how to find and use the stabilizer in ibisPaint X to get smooth, steady lines. It has starting values for different jobs, a quick test routine, fixes for common problems and a log to record your best settings. It helps beginners drawing with a finger or a stylus on
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_q90UL74leTkkj7uBqtY2jPtAAw2ScsrRZ12H608djGF)
+
 ### Agenda Template With Times: Hourly Pages for Busy Lives
 
 Seven printable pages for laying out your whole week by the hour: an hourly grid, a half-hour grid for crowded weeks, a single-day page, a fixed commitments list, a task list with start times, an hours budget and a Sunday setup checklist. It helps students, parents, workers and anyone who wants to s
@@ -545,12 +551,6 @@ Three Agent Skills that help you get far more done within ChatGPT's usage limits
 Four Agent Skills that help teachers, tutors and trainers use an AI agent for everyday education work. They build a clear lesson with aligned activities, write quiz questions with answer keys, create rubrics and feedback comments, and set fair classroom rules for AI use. Each skill asks before it as
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_891lbCl563LQOP0ZyBgPJvUF3iH5mE6UeMaMX3urJRO)
-
-### ChatGPT Prompts for UPSC: Prelims, Mains, DAF and CSAT
-
-A pack of 14 prompts built around the way the UPSC Civil Services Examination actually works: directive words, GS paper themes, Prelims statement traps, CSAT, ethics case studies, schemes and reports, and DAF-based interview practice. It helps aspirants who already have books or coaching and want a 
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6qLWqgazN93HISDydVJ5iKSYOuUHjf0UPX2TL4ZAN9R)
 
 ### SheetScrub: Audit an Excel Workbook for Broken Formulas
 
