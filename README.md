@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template Hub: Draft, Fill-in and Tidy Prompts
+
+Four Agent Skills that help you write reusable prompt templates with clear fill-in fields, handle templates that take a list of related items, keep a growing set of templates tidy in one shared place, and test each template before you rely on it. They help anyone who reuses prompts at work, in a tea
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_CorK9MIeYtm76ckLUF9dHLORRDWaFZWHuHuSZ2DKY3v)
+
 ### IbisPaint X Stabilizer Settings: Smooth Lines Cheat Sheet
 
 A printable cheat sheet that shows how to find and use the stabilizer in ibisPaint X to get smooth, steady lines. It has starting values for different jobs, a quick test routine, fixes for common problems and a log to record your best settings. It helps beginners drawing with a finger or a stylus on
@@ -539,12 +545,6 @@ A risk advisor for people who let ChatGPT or another AI agent operate a browser 
 A specialist assistant that helps you choose which kind of AI tool to use for a coding job (chat, editor helper, terminal tool, review or test tool) and then writes the prompt to use with it. It teaches careful habits like keeping private details out of prompts and always testing generated code. It 
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_rTOdzAGySAizkrFcbK1buM023SDWgHGXlFddB4SqSbu)
-
-### How to Use ChatGPT for Unlimited Chats: Stretch Your Limits
-
-Three Agent Skills that help you get far more done within ChatGPT's usage limits, without any tricks or rule-breaking. One bundles your tasks into fewer messages, one turns a long chat into a short handoff note for a fresh chat, and one reviews how you use ChatGPT and finds wasted messages. They hel
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_D7ZUEcxNROa4xVY0BxtQVGeXd6thddmOSdn2H0FgVLW)
 
 ### AI Tools for Education: Lessons, Quizzes, Rubrics, Feedback
 
