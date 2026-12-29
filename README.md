@@ -6,6 +6,12 @@ A specialist assistant that helps you write, structure and test reusable prompt 
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eWXuKS08jNgDvjwgj75I3Wzy3e0s7wl1zuC3R4ek5im)
 
+### ChatGPT Prompts for Wedding Invitations: 14 Invite Prompts
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you write wedding invitations, save-the-dates, RSVP cards, dress code lines and polite notices for tricky situations. It is for couples, parents and friends who are staring at a blank card and want clear, warm wording in the 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_MnCwvRTIFGKu36ET7DmDjh3b6QpGAw80XeIxy2sgQpA)
+
 ### AI Prompts for Websites: Pages, SEO, Wireframes, Launch
 
 A ready-to-set-up assistant that turns a few answers about your business into tested prompts and drafts for every part of a website: page plans, wording, wireframe outlines, SEO basics, and a launch check. It helps small business owners, freelancers and first-time site builders who do not know what 
@@ -539,12 +545,6 @@ A set of 15 prompts that help you get far more out of ChatGPT, Claude or Gemini 
 Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help you learn more from lectures, understand hard ideas, strengthen your own essays, prepare for exams and handle university life. It is for undergraduates and postgraduates who want an AI tutor and sounding board, not a ghostwriter
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_l3lWgyoaUb3M3v8F1CIKFKVzXYUWyaPm7Fzoa3Dalpu)
-
-### Prompt Template Usage: Fill In, Create and Refine Templates
-
-Four Agent Skills that help you actually use prompt templates: fill in a template with the right details, turn a prompt that worked into a reusable template, refine a template that gives weak results, and keep your templates in a tidy library. They help anyone who collects prompt templates but is un
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GhCfohBZeg5KL0UHd6p8SrXQ18aKd70c5HBvc0aKsYD)
 
 ### Make ChatGPT Talk Like a Human: Personality Setup Prompts
 
