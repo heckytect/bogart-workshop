@@ -1,5 +1,11 @@
 ## Products
 
+### Printable Packing List for All Inclusive Resort: 8 Pages
+
+Eight printable pages for an all inclusive resort trip: four checklists (clothes, toiletries, documents and money, beach and pool bag), a who-packs-what table, a countdown to departure, a meals and activities page, and a tips and cash log. It helps couples, families and groups pack once, forget noth
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qZ7MbUUgePHuNsXFBvEsXmGJO6JWNd3yeTicR2bMjct)
+
 ### AI Tools for Sorting Receipts and Bank Transactions
 
 A specialist assistant that helps sole traders, freelancers and small teams use AI chat tools for everyday bookkeeping: sorting bank lines and receipts into categories, spotting duplicates and gaps, running a monthly close checklist, and preparing clear questions for an accountant. It teaches a safe
