@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for YouTube Script, Title and Thumbnail
+
+Fourteen fill-in-the-blank prompts that take a YouTube video from idea to finished script, title, description and thumbnail concept. It helps new and growing channel owners, small businesses and hobbyists who want clear, spoken-style scripts and eye-catching packaging without staring at a blank page
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_i5OgGdAp3rNatTYhpV5k8NgntI82tHdopuHqS34t9bf)
+
 ### AI Prompts for Young Men: Fitness, Jobs, Confidence
 
 Fourteen ready-to-paste prompts for young men who want practical help with fitness, work, money basics, cooking, friendships and daily focus. Each prompt has blanks to fill in, so the chatbot answers for your situation instead of giving generic advice. A short guide shows how to use them and include
@@ -461,12 +467,6 @@ A specialist assistant that gives you fill-in-the-blank prompt templates for vib
 Seven printable pages with a tall layout where the days run down the page: a seven-row overview, an hour-by-hour sheet, a big task list, meals and shopping, appointments, a Sunday reset checklist and a look-back page. It helps anyone who finds side-to-side calendars cramped and wants to plan a whole
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iM9SqbJ7Ar3K1XQZZvXKz92afY24fwtEcSpng0dTF3c)
-
-### Vertex Form Quadratic Kit: Parabola Algebra Tools
-
-Four small awk tools that convert quadratics between vertex form and standard form, describe each parabola, and print a table of points around the vertex. They help algebra students, tutors and teachers check homework and build worksheets from a plain list of numbers.
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wPnJgiqc8EHSawyyFnLF52ykbbAQr8eGuoPwp1TCj7c)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
