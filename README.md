@@ -6,6 +6,12 @@ Four small awk tools that turn binary into hexadecimal, hexadecimal back into bi
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ukWlzdmny2dgBH4VkmY62zKv45fjzpwrhASuX2DPeao)
 
+### ChatGPT Prompt for XAUUSD Trading: 12 Gold Prompts
+
+Twelve ready-to-paste prompts for ChatGPT, Claude or Gemini that help you understand gold (XAUUSD), prepare for each session, work through scenarios, size positions with simple math, and learn from your own trades. It is for beginner and intermediate traders who want a thinking partner and a structu
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_4i6FG0MObtjWdNXAqWBEkflXgEheD9AeBORJi1unMeO)
+
 ### Best AI Prompts to Swap Your Setting: Remove and Replace
 
 A specialist assistant that writes clear, ready-to-paste prompts for changing, removing or replacing the backdrop of a picture in any AI image tool. It asks what you have and what you want, then gives you a main prompt, an avoid line, and fixes for common problems like rough edges and mismatched lig
@@ -545,12 +551,6 @@ A fill-in utility bill template with a monthly entry table, a 12-month summary g
 Five small awk tools that repair the messy text you get when you copy from a PDF into Word: they strip page numbers and repeated headers, rejoin broken lines and hyphenated words, restore bullet lists, fix stray spacing, and report what is left. They help students, office workers and anyone who need
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ezCSzgSC0lb3Z1fyMK29EXXkAYYmU8lIugx671yLZ5U)
-
-### 50 US States List: Printable Sheets for Learning and Games
-
-Seven printable pages built around the 50 US states: three alphabetical lists with abbreviations and capitals, a capital city quiz sheet, a 20 day practice chart, a record of states you have been to, and a license plate spotting game. It helps students, parents, teachers and road trip families who w
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TkUHATrUArC0uMojuiVXOSPd9ONDkkoat4Y232pFBuU)
 
 ### ChatGPT Prompts to Avoid AI Detection: Own-Voice Guide
 
