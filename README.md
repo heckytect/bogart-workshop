@@ -932,7 +932,7 @@ A pack of 18 ready-to-paste prompts that help you use a chatbot to learn astrolo
 
 ### AI Tools for Architects: 14 ChatGPT Prompts for Practice
 
-A pack of 20 ready-to-paste prompts that turn a chatbot into a practical writing and organizing assistant for architects, designers and architecture students. It covers every project stage: briefs, meetings, site analysis, concept writing, design critique, risk registers, specifications, RFIs, drawi
+A pack of 20 ready-to-paste prompts that turn a chatbot into a writing and organizing assistant for architects, designers and architecture students. It follows the project from first brief to site punch list and portfolio, with tables, checklists and drafts built to save admin time. Professional jud
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ktHCdcLjwGU8VL7ijjUULdP5ySlbV6OUqox9x0BHPxA)
 
