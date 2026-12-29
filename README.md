@@ -1,5 +1,11 @@
 ## Products
 
+### Monthly Bill Template: Due Dates and Payment Pages
+
+Seven printed pages for keeping every household bill in one place: a master bill list, a monthly payment log, a paycheck plan, a yearly overview, a page for once-a-year bills, a price change log and a monthly routine checklist. Each table is also saved as a spreadsheet file you can open in Google Sh
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_cpX7YNqRp7pFSRo9E9ZR5CDszHbmrlYBMkyua0hLU3S)
+
 ### Balance Installment Offer Kit: True Rate Tools
 
 Four small awk tools that take a card balance installment offer and show what it really costs. They work out the monthly payment, print the payoff table, find the true monthly rate behind a flat add-on rate, and compare it with just paying the balance down yourself. Useful for anyone deciding whethe
