@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for X-Ray Interpretation: Learning Prompts
+
+A pack of 14 ready-to-paste prompts that use a chatbot to explain X-ray reports in plain language, prepare questions for your doctor, and teach basic X-ray concepts. It also helps clinics and students judge AI X-ray tools. It does not diagnose anything: it helps patients, caregivers, students and cl
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_1Wv4vU7eHKCo53w0c3EnMApv7N9VHzgjgTpS62k1j30)
+
 ### XCI and NSP Name Audit Kit
 
 Four small awk tools that prepare a plain list of game backup file names before you convert XCI files to NSP with your own conversion software. They count formats, flag bad or duplicate title IDs, list what still needs converting, and check that you have enough disk space. They help anyone who keeps
@@ -461,12 +467,6 @@ Four small awk tools that convert quadratics between vertex form and standard fo
 A specialist assistant that explains why an AI chat service may ask you to confirm your age, what the usual options look like, and how to respond calmly if you are asked or think you were wrongly treated as under 18. It also helps you recognise fake-looking verification messages and helps parents ta
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5v6ANwSDhsR9mR9JNOK5zwQBrKFIOPZkaHwRB3kNAoP)
-
-### JSON Prompt Template for Veo 3: Shots, Scenes, Dialogue
-
-Four Agent Skills that turn a rough video idea into a clean, structured JSON prompt for Veo 3. They write the prompt, split a story into 8-second shots, keep characters and style consistent across clips, and diagnose a prompt that gave a bad result. They help creators, marketers and hobbyists who wa
-
-7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_O8OhH8rdq8MYgWB9MfwDEujwiI2GkBLaNiCvx29TvjQ)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
