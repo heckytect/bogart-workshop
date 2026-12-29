@@ -1,5 +1,11 @@
 ## Products
 
+### XCI and NSP Name Audit Kit
+
+Four small awk tools that prepare a plain list of game backup file names before you convert XCI files to NSP with your own conversion software. They count formats, flag bad or duplicate title IDs, list what still needs converting, and check that you have enough disk space. They help anyone who keeps
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6raIibdnsbWFzyscrLe0u0cZSNDviQGOBDZIR40Df6s)
+
 ### XAPK Sideload Kit: OBB Paths, ADB Steps, Manifest
 
 Four small awk tools that help you turn an XAPK bundle into an installed app. They read the file listing and manifest of the XAPK, then print the exact adb commands for the APK files and the OBB data. Useful for anyone who downloaded an XAPK and does not know what to do with it.
@@ -461,12 +467,6 @@ A specialist assistant that explains why an AI chat service may ask you to confi
 Four Agent Skills that turn a rough video idea into a clean, structured JSON prompt for Veo 3. They write the prompt, split a story into 8-second shots, keep characters and style consistent across clips, and diagnose a prompt that gave a bad result. They help creators, marketers and hobbyists who wa
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_O8OhH8rdq8MYgWB9MfwDEujwiI2GkBLaNiCvx29TvjQ)
-
-### Vegetable Soil pH Chart: Ideal Ranges and Garden Log
-
-Six sheets for home gardeners: a chart of the best soil pH for 24 common vegetables, a soil reading log, a quick guide to materials that raise or lower pH, a bed matching sheet, a results page and a checklist for taking a good reading. It helps anyone who wants to know why a crop struggles and which
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mRV2voNNNLsC2yqlf4PxL0IRTK352aRl9FL4w0QwVkC)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
