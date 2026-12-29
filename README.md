@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Xero: Bank Rec, Invoice and Month-End Prompts
+
+A specialist assistant for people who use Xero to keep their small business books. It helps you work through bank reconciliation questions, chase late invoices, run a month-end routine, read your reports in plain English and tidy spreadsheet exports before import. It helps owners, office managers an
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_beZBkQUH5awI96ZnhTqRenFSSS5on1eVN5BI43xyIpf)
+
 ### Binary to Hex Toolkit: Bits, Nibbles, Bytes
 
 Four small awk tools that turn binary into hexadecimal, hexadecimal back into binary, regroup bits into readable nibbles and bytes, and read hex values as decimal. They help students, hobbyists and anyone who works with bit patterns and wants quick, checkable answers from a plain text list.
@@ -539,12 +545,6 @@ A specialist assistant that reviews your PowerPoint slide text or outline, finds
 A pack of 14 prompts that help you decide what your profile picture should say, write clear prompts for AI image tools, and fix common problems like bad lighting, cluttered backgrounds and wrong cropping. It helps anyone who wants a better picture for work networking, gaming, community or personal a
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_UTdniYEoqtWujUN4XidNvHPSmZXAsgVUdu9J10TdupY)
-
-### Excel Template for Utility Bills: Monthly Bill Sheet
-
-A fill-in utility bill template with a monthly entry table, a 12-month summary grid, account details page, and Excel column setup instructions. It helps renters, homeowners, and roommates see what each utility costs, catch unusual bills, and never miss a due date.
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SyaRoMhSgLh1T2oO1iArNjAPD4LhaLZ5RAz6h0O4qJl)
 
 ### PDF to Word Paste Fixer: Unwrap, Dehyphenate, Tidy
 
