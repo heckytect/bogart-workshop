@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompt XML Tags: Structured Prompt Templates
+
+Twelve fill-in-the-blank prompts that use XML-style tags to keep instructions, background, examples and pasted text clearly separated when you talk to ChatGPT, Claude or Gemini. They help anyone who gets muddled, ignored or inconsistent answers from long prompts, including writers, students, markete
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_T8uxN1rus8EJ85bOzQurbsbDcz63fZQB76zkv3ReQal)
+
 ### How to Use ChatGPT xhigh: Reasoning Effort Guide
 
 Three Agent Skills that help you decide when the highest reasoning effort setting (often shown as xhigh) is worth using, write prompts that suit a slow, deep-thinking model, and check the answers you get back. They help ChatGPT users, Codex users and API users who want better results without wasting
@@ -497,12 +503,6 @@ Eight printable pages for a person who has become the trustee of a loved one's l
 Eight printable pages to gather everything your family would need to find in one place: a first-steps list, a document locator, an asset list, monthly bills and debts, online services, key contacts, personal wishes and household matters, and a yearly review log. It helps adults who are getting their
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_z9i5KCLFn5Efc9VeKQtymxNVfp3grRQ3UX3zF1kDecm)
-
-### Undated Weekly Template Printable Pages for Any Week
-
-Seven printable pages for organising any week on paper, with no dates printed so you can start whenever you like. The pages cover a week overview, goals, hour-by-hour time blocks, a task list, appointments, meals and shopping, and an end-of-week review. It helps students, workers, parents and anyone
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RDcetvwVgla4XhyBXdHInfqJgw328rrQKPXvZ3ukHGM)
 
 ### Newborn Baby Printable Pack: Hospital Bag, Feeding, Diapers
 
