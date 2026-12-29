@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT on Your Phone: Easy Mobile Guide
+
+A patient specialist assistant that teaches you how to use ChatGPT on a phone, from installing the official mobile version and signing in to talking by voice, sharing photos, and fixing common problems. It helps beginners, older adults and busy people get real everyday value from a phone, one small 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_gVkYlQxmj4k5qIcVtB9cLl2Dc2l43Qjdoh6BF3pFboc)
+
 ### How to Use ChatGPT in Your Head: Mental Prompt Method
 
 Four Agent Skills that teach you to borrow the way ChatGPT works (clear roles, context, step-by-step reasoning and self-checks) and run it in your own mind, with no screen needed. They coach you through framing a fuzzy problem, hearing it from several expert viewpoints, reasoning step by step, and t
@@ -527,12 +533,6 @@ CSV Guard is five small awk tools that check a CSV file before you load it anywh
 Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help you gather your year's work, describe your results honestly, set goals and prepare for the review conversation. It also covers the manager's side: turning notes into fair, specific feedback. It helps employees and managers who d
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SSB8Pe2dWzoH0z6Xxtd2byVXtMEGw6bC792zn3Tz7MM)
-
-### Beach Vacation Printables: Gear, Sun, Kids and Leaving Home
-
-Seven printable pages for a beach holiday: a things-to-sort-out list, a bookings and phone numbers sheet, a clothes grid for each person, a beach bag list, a kids and baby list, a locking-up-home list and a spending log. It helps families, couples and friends get ready without forgetting the small t
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_j9GcmpmRi8Jkkw5MzcD1sVL4NU1iMA7YODrpA0nZnqA)
 
 ### AI Assistant for Android Like Siri: Voice Helper Guide
 
