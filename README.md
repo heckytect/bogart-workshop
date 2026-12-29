@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Brainstorming: 15 Prompts
+
+A set of 15 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into a brainstorming partner. They help you generate many ideas, push past obvious ones, compare options and pick a next step. Useful for students, writers, small business owners, teams and anyone stuck on a blank page.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VGYdpMU7fvIOm4FyyoiSMv3ZIv23yVE1AXhkX2sQzdH)
+
 ### ChatGPT Prompts for Book Recaps: Chapters, Takeaways
 
 Four Agent Skills that turn ChatGPT-style book summary prompts into a reliable workflow. They write the right prompt for your book and goal, recap chapters from text or notes you provide, turn nonfiction ideas into an action plan, and check a recap for invented details. They help students, book club
