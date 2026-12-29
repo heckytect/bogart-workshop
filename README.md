@@ -1,5 +1,11 @@
 ## Products
 
+### Wedding Seating Chart Sheets: Guests, Seats and RSVPs
+
+Six printed sheets to plan who sits where at a wedding reception: a guest tracker, a sit-together and keep-apart page, a chart for every table, a seat-by-seat sheet, a meal count for the caterer and a final checklist. It helps couples, parents and planners who want one clear place to sort out seatin
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6wUi3vBhL3HSKEMgEtskyfKYH8oYttG4YCqKY0ndBya)
+
 ### Prompt Templates for Amazon Bedrock: Variables and Tests
 
 A specialist assistant that helps you write, structure and test reusable prompt templates for Amazon Bedrock. It turns a rough task into a template with {{variables}}, a system prompt, output rules and test cases, adapted to Claude, Titan, Llama, Mistral and Nova style models. It helps developers, a
@@ -539,12 +545,6 @@ This assistant runs realistic, timed mock interviews with you, one question at a
 A set of 15 prompts that help you get far more out of ChatGPT, Claude or Gemini by changing how you ask: giving context, setting roles, asking for questions first, testing answers and improving your own prompts. It helps beginners and regular users who feel their chatbot gives generic or shallow ans
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yjuxeE5RpVp5qIGO6VULz6HeIcF4vwOjJlXlm2vZqVO)
-
-### Best AI Prompts for University: 14 Lecture and Exam Prompts
-
-Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help you learn more from lectures, understand hard ideas, strengthen your own essays, prepare for exams and handle university life. It is for undergraduates and postgraduates who want an AI tutor and sounding board, not a ghostwriter
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_l3lWgyoaUb3M3v8F1CIKFKVzXYUWyaPm7Fzoa3Dalpu)
 
 ### Make ChatGPT Talk Like a Human: Personality Setup Prompts
 
