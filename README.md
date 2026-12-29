@@ -1,5 +1,11 @@
 ## Products
 
+### Playlist Doctor: Songs, Lengths, Dupes
+
+Four small awk tools that check a plain-text track list for the music files you own or have rights to, such as MP3s you made on your PC. They total the running time, find duplicate songs, split the list into discs of a set length, and flag tracks that are too short or too long. They help anyone tidy
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_OIChlx09vBIkJWS0C39ahGLVR1EaPU2ecBR9f3H5Wrz)
+
 ### Word to PDF Pre-Flight Kit: Tidy Drafts
 
 Five small awk tools that check a plain-text copy of a Word draft before you save it as a PDF. They squeeze stray blank lines, flag overlong lines, list headings, catch doubled words and estimate the page count. They help students, writers and office workers who want a clean PDF on the first try.
@@ -515,12 +521,6 @@ Four small awk tools that plan an AVI to MP4 batch job from a plain CSV list of 
 Seven printable pages for the month of August: two day-by-day date pages, a birthdays and events list, a school supplies shopping list, a back-to-school checklist, a money due page and a last-weeks-of-summer fun list. It helps parents, students and busy households who want one clear place to write d
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_tz5SMy4wlDbCmQWIPXEL6YJh7WmbdxVAdRNPV1AuSjn)
-
-### Immutable Prompt Template Versions: Freeze and Roll Back
-
-Four Agent Skills for working with prompt templates whose published versions can never be edited. They freeze a draft into a clean version record, turn change requests into a new version, compare two versions on test inputs, and plan safe rollbacks. They help developers, prompt writers and teams who
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_pYSRZp1Q59SOhv9RJhs8H51H17KTOJIzGF0GB0QdOdL)
 
 ### Atome to Maya Wallet Fee Math Desk
 
