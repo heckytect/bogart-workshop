@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT in Your Head: Mental Prompt Method
+
+Four Agent Skills that teach you to borrow the way ChatGPT works (clear roles, context, step-by-step reasoning and self-checks) and run it in your own mind, with no screen needed. They coach you through framing a fuzzy problem, hearing it from several expert viewpoints, reasoning step by step, and t
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KPfukoPtelX4WQb9PimYI5dHNyjccnG0uzX6a1jo4ME)
+
 ### Getting Your Affairs in Order: Contacts, Accounts, Wishes
 
 Seven printable pages to get your personal affairs in order: a master checklist, a key contacts sheet, an accounts and policies list, a monthly bills page, a where-things-are-kept page, a wishes page and a yearly review schedule. It helps anyone who wants a loved one to find everything quickly, whet
@@ -569,12 +575,6 @@ Fourteen ready-to-paste prompts that make ChatGPT, Claude or Gemini more careful
 Seven printable pages to help you get your thoughts and papers together before you meet a lawyer or fill in a will form: decisions, people, gifts, money and property, papers, questions, and final wishes. It helps anyone making a first will or updating an old one, and it saves time because everything
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ESZp9W5ldtExFeBOUNkoa7ynIiq3iD5D6roRV0xUdu5)
-
-### Blank Ukulele Chord Chart Printable: Diagrams and Songs
-
-Six printable pages for ukulele players: a fret chart of 20 common chords with room to add your own, a song chord sheet, a chord change drill, a strumming pattern page, a favorite songs list and a practice log. It helps beginners and hobby players who want to write down chords and keep their playing
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qyIOQQGrLy3ZZBZL1BPE7zlx1W3rABEY6RMFG3bFmO2)
 
 ### Executor of Living Trust: Printable Step-by-Step Pack
 
