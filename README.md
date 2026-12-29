@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Weight Loss Female: 14 Realistic Prompts
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help women set realistic weight loss goals, build simple meals, fit movement into a busy life, handle cravings and stay steady. It is for adult women who want a kind, practical, non-extreme approach and a better conversation with 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_g3xfWr3Qq7h83zFtfBnkQlmr4HJ6SvAVqr16a02mknK)
+
 ### Wedding Seating Chart Sheets: Guests, Seats and RSVPs
 
 Six printed sheets to plan who sits where at a wedding reception: a guest tracker, a sit-together and keep-apart page, a chart for every table, a seat-by-seat sheet, a meal count for the caterer and a final checklist. It helps couples, parents and planners who want one clear place to sort out seatin
@@ -539,12 +545,6 @@ A specialist assistant that helps you use AI as a thinking and feedback partner 
 This assistant runs realistic, timed mock interviews with you, one question at a time, the way a live interviewer would, in text or in voice mode. It scores each answer, shows you how to tighten it, and builds your personal story bank so you sound clear and natural when the real interview happens. I
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_i3jxNlUfvz6RBMknOeIst4ujmdnQH0J1SHn7b0WRUlB)
-
-### ChatGPT Prompts to Unlock Full Potential: 15 Prompts
-
-A set of 15 prompts that help you get far more out of ChatGPT, Claude or Gemini by changing how you ask: giving context, setting roles, asking for questions first, testing answers and improving your own prompts. It helps beginners and regular users who feel their chatbot gives generic or shallow ans
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yjuxeE5RpVp5qIGO6VULz6HeIcF4vwOjJlXlm2vZqVO)
 
 ### Make ChatGPT Talk Like a Human: Personality Setup Prompts
 
