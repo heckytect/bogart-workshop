@@ -776,7 +776,7 @@ Eight printable pages for keeping medicines organized: a medicine list, a weekly
 
 ### Children's Day Chart Pack: Wishes, Timetable, Memories
 
-Six printable pages for a family or small-group Children's Day built around the child: a wish chart, a timetable, a game score chart, a memory log, a gifts and thank-you tracker, and a morning checklist. It helps parents, grandparents and carers make the day special and keep a record of it.
+Eight printable pages for planning a happy Children's Day built around the child: a wish chart, a getting-ready countdown, a guest and helper list, an hour-by-hour timetable, a game score chart, a memory log, a gifts and thank-you tracker, and a morning checklist. It helps parents, grandparents, car
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RpkDVKuu8HuDvGYPUqgbAdephXdC0AsmffEYo3dOK05)
 
