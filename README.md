@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use an X Pen: Grip, Pressure and Stroke Drills
+
+A printable guide to using a new X pen, whether it is a drawing-tablet pen or a writing pen. It covers identifying your pen, setting it up, the right grip, pressure and button settings, daily stroke drills and fixes for common problems. It helps first-time owners get comfortable in a week.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6LpLvDNiR6mo3dtqW12Ym6x2fa72fPxhJULYr13fhxo)
+
 ### ChatGPT Prompt XML Tags: Structured Prompt Templates
 
 Twelve fill-in-the-blank prompts that use XML-style tags to keep instructions, background, examples and pasted text clearly separated when you talk to ChatGPT, Claude or Gemini. They help anyone who gets muddled, ignored or inconsistent answers from long prompts, including writers, students, markete
@@ -17,6 +23,12 @@ Three Agent Skills that help you decide when the highest reasoning effort settin
 A specialist assistant for people who use Xero to keep their small business books. It helps you work through bank reconciliation questions, chase late invoices, run a month-end routine, read your reports in plain English and tidy spreadsheet exports before import. It helps owners, office managers an
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_beZBkQUH5awI96ZnhTqRenFSSS5on1eVN5BI43xyIpf)
+
+### ChatGPT Prompt to Blur Behind a Subject: Portrait, Product
+
+Four Agent Skills that help you get a clean, natural blur behind a person, pet or product using ChatGPT's picture editing. They write the prompt, fix rough edges and halos with follow-up prompts, pick the right blur look for the subject, and plan privacy blurs for bystanders and private details. The
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hJ5lPxikb7Wcy7pJjFxok5AYdU2yxbhGXUjh43amySA)
 
 ### Binary to Hex Toolkit: Bits, Nibbles, Bytes
 
@@ -485,12 +497,6 @@ Four small awk tools that turn a list of USD payments into what you actually rec
 Five small awk tools that turn a plain list of PayPal dollar payments into peso amounts you can trust. They check your list, take off PayPal's fee, apply your rate and bank spread, compare rates, and total by month. Built for freelancers and online sellers in the Philippines who get paid in USD.
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_USGYDavBf6baV6mX7u9jD77sATTPK4BulYQUp0RnDFr)
-
-### UnitShift: Metric and Imperial Text Toolkit
-
-UnitShift is four small awk tools that find, clean up, convert and total quantities such as 10mi, 5kg or 100F inside plain text files. It helps anyone with trip logs, recipes, shipping notes or workout diaries who needs to switch between metric and imperial without retyping numbers.
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_E4Kq02HNUo8Fdq3sT2paMsyOgSQRnhN0Mv7hy2vy48W)
 
 ### Trustee After Death Printable Pack: Steps and Records
 
