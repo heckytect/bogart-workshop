@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Templates for Amazon Bedrock: Variables and Tests
+
+A specialist assistant that helps you write, structure and test reusable prompt templates for Amazon Bedrock. It turns a rough task into a template with {{variables}}, a system prompt, output rules and test cases, adapted to Claude, Titan, Llama, Mistral and Nova style models. It helps developers, a
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eWXuKS08jNgDvjwgj75I3Wzy3e0s7wl1zuC3R4ek5im)
+
 ### AI Prompts for Websites: Pages, SEO, Wireframes, Launch
 
 A ready-to-set-up assistant that turns a few answers about your business into tested prompts and drafts for every part of a website: page plans, wording, wireframe outlines, SEO basics, and a launch check. It helps small business owners, freelancers and first-time site builders who do not know what 
