@@ -1,5 +1,11 @@
 ## Products
 
+### World Cup Wall Chart: Groups, Bracket and Score Pages
+
+Eight printable pages for following a World Cup: group standings tables for up to 12 groups, a knockout bracket sheet, a last-16-to-final sheet, a match score log, a friends prediction contest, a top scorers log and a watch party checklist. It helps fans, friends and households who want one clear pa
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0iKInie9n0ALkUs1ZHQcaNGS7apxCypjFi87P0vNqny)
+
 ### ChatGPT Prompts for Weight Loss Female: 14 Realistic Prompts
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help women set realistic weight loss goals, build simple meals, fit movement into a busy life, handle cravings and stay steady. It is for adult women who want a kind, practical, non-extreme approach and a better conversation with 
@@ -527,12 +533,6 @@ Seven printable pages built around the 50 US states: three alphabetical lists wi
 Eight printable pages for shopping for a used travel trailer: a side-by-side shortlist, questions for the seller, three inspection lists (outside and roof, inside and water, tires and hitch), a problems and repair estimate log, a paperwork and towing match list, and a true cost and offer worksheet. 
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_uFIznXDY45p8EResGut68rWYdnDVrqH5krfnf0YmfQu)
-
-### Used Car Buying Printable: Inspection and Test Drive Pages
-
-Seven printable pages for buying a used car: a shortlist, questions for the seller, a walk-around inspection list, test drive notes, a problems and repair quote sheet, a side-by-side comparison and a paperwork and payment checklist. It helps first-time and nervous buyers stay calm, spot problems and
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0fHDC3c7H2ss9nUB0wAYOLizUR2jCza9ynBv121uPvZ)
 
 ### ChatGPT Prompts to Avoid AI Detection: Own-Voice Guide
 
