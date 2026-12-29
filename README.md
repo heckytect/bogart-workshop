@@ -1,5 +1,11 @@
 ## Products
 
+### Wall Height Chart in CM: Growth Log and Wall Marks
+
+Six pages for measuring and recording height in centimetres: a growth log, a birthday-by-birthday record, a centimetres to feet and inches table, a wall marks key, a checklist for hanging a height chart on the wall, and a checklist for measuring day. It helps parents, grandparents, teachers and anyo
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xbdbwRR00AYcutkLXAhmkXkrGuEd3gJXJCKUv0gmuXJ)
+
 ### ChatGPT Prompt X10 Think: Deeper Thinking Prompts
 
 Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that push the chatbot, and you, to think ten times bigger and more carefully about a goal, problem or decision. They help you generate more options, question your assumptions, spot risks early and choose with confidence. Useful for stude
@@ -533,12 +539,6 @@ Seven printable pages for making a paper agenda you print yourself: a year overv
 Four Agent Skills that set up an AI assistant so it talks like a thoughtful person from the first message, instead of fixing stiff drafts afterwards. They write your personality instructions, tune conversation rhythm, build a personal stop-list of robotic habits, and test the setup with realistic sc
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Xx9bHVVu3EziLH2YvYzf6vO6KM7siTirUvhnM4U6UeR)
-
-### How to Use ChatGPT Grown-Up Mode: Adult Settings Guide
-
-A ready-to-set-up assistant that explains what people mean by ChatGPT's grown-up (adult) mode and helps you get a direct, mature-toned experience. It covers settings, privacy, tone and serious-themed writing feedback. It helps adults who want straight answers while following each service's rules.
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RvhQOge9H8j6LmTyZ1fjcQbgdMwDfAQQc0Hyr3Q5Zfu)
 
 ### Best AI Prompts for Exam Revision: Quizzes and Mock Tests
 
