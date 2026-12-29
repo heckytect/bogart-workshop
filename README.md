@@ -1,5 +1,11 @@
 ## Products
 
+### Best AI Prompts to Swap Your Setting: Remove and Replace
+
+A specialist assistant that writes clear, ready-to-paste prompts for changing, removing or replacing the backdrop of a picture in any AI image tool. It asks what you have and what you want, then gives you a main prompt, an avoid line, and fixes for common problems like rough edges and mismatched lig
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_lnJ7vssvHlZ1qgG8AQkeXx2tLSTCo9jSB2BV13z7qTM)
+
 ### WPS to PDF: Rename, Route and Verify Kit
 
 Four small awk tools that organise a pile of WPS Office files before and after you export them to PDF. They count what kinds of files you have, make safe PDF names, tell you which app to open for each file, and check which files still have no PDF. Useful for anyone who has received a folder of .wps,
