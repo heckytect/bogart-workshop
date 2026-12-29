@@ -1,5 +1,11 @@
 ## Products
 
+### Bullet Journal Template Pages for Habits and Daily Life
+
+Seven printable pages for a bullet journal style routine: a symbol key, a weekly habit grid, month-by-week totals, a daily body basics page, a spending notes page, a finished books and shows page, and a monthly setup checklist. It helps anyone who likes the bullet journal method but does not want to
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_izbYL54rcNIgfy8hchA2AlFJBbdOd4ZbjIDHZ1i7cZO)
+
 ### ChatGPT Prompts to Be Brutally Honest: 12 Critique Prompts
 
 A set of 12 prompts that get a chatbot to stop flattering you and give direct, specific, useful criticism of your writing, plans, ideas, decisions and messages. It helps anyone who wants a straight assessment and a clear list of fixes instead of polite praise. Each prompt keeps the honesty fair and 
