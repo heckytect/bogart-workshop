@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompt to Be a Therapist: Reflective Support Kit
+
+Four Agent Skills that turn your AI agent into a warm, careful listening partner with clear limits. They run a reflective-listening session, walk you through reframing a stuck thought, help you prepare for and recap real therapy appointments, and build a short coping menu. They help anyone who wants
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Zo2OeSTHglKy7jx8fbBLERSPddqKzhIcXv9gJ0NeKWL)
+
 ### How to Keep Track of Subscriptions: Printable Tracker
 
 A printable pack that shows you how to find every subscription you pay for, list them in one place, and note renewal dates so nothing surprises you. It includes a hunt checklist, a main tracker table, a renewal calendar, a cancel-or-keep review, and a chatbot prompt. It helps anyone whose streaming,
