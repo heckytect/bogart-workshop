@@ -1,5 +1,11 @@
 ## Products
 
+### XAPK Sideload Kit: OBB Paths, ADB Steps, Manifest
+
+Four small awk tools that help you turn an XAPK bundle into an installed app. They read the file listing and manifest of the XAPK, then print the exact adb commands for the APK files and the OBB data. Useful for anyone who downloaded an XAPK and does not know what to do with it.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yDTQZadKzvGT6BH4ixCASnwCy5xf2z0w8DTGE2Qtq58)
+
 ### Best AI Prompts for a Baby Boy, 2 Years: Toddler Ideas
 
 A specialist assistant for parents and carers of a 2-year-old boy. It writes activity ideas, meal ideas, tantrum and sleep strategies, simple songs and stories, and questions for the doctor, all fitted to your child's current stage. It asks a few quick questions first so the answers fit your child a
@@ -461,12 +467,6 @@ Four Agent Skills that turn a rough video idea into a clean, structured JSON pro
 Six sheets for home gardeners: a chart of the best soil pH for 24 common vegetables, a soil reading log, a quick guide to materials that raise or lower pH, a bed matching sheet, a results page and a checklist for taking a good reading. It helps anyone who wants to know why a crop struggles and which
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mRV2voNNNLsC2yqlf4PxL0IRTK352aRl9FL4w0QwVkC)
-
-### Blank Vedic Chart Tables: North and South Indian Style
-
-Eight fill-in pages for writing down a Vedic (Jyotish) birth chart by hand: a sign key, a South Indian style table, a North Indian style house table, a Virgo rising sign map, a positions table, a dasha period table, a chart collection page and a before-you-start checklist. These are tables for recor
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_nrlVZWov3D1EjIEkPYSJ3DRCCydk3srin8csV13RoSd)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
