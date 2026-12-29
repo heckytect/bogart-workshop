@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompt to Be Unbiased: 12 Fair, Balanced Prompts
+
+Twelve ready-to-paste prompts that push a chatbot toward fairer, more balanced replies on contested topics, decisions, and your own assumptions. A short guide explains what these prompts can and cannot do. It helps students, writers, managers, and anyone who wants a wider view before forming an opin
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_63NEqkLlSVZnc5N5WDfSwgrjhEuHuMKNIrUNZ3qcLjs)
+
 ### ChatGPT Prompt to Be a Therapist: Reflective Support Kit
 
 Four Agent Skills that turn your AI agent into a warm, careful listening partner with clear limits. They run a reflective-listening session, walk you through reframing a stuck thought, help you prepare for and recap real therapy appointments, and build a short coping menu. They help anyone who wants
