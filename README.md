@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Book Recaps: Chapters, Takeaways
+
+Four Agent Skills that turn ChatGPT-style book summary prompts into a reliable workflow. They write the right prompt for your book and goal, recap chapters from text or notes you provide, turn nonfiction ideas into an action plan, and check a recap for invented details. They help students, book club
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mCd4Fw7fhK0VBWUfHkYmhDiOX6VLhBy6Q5T4W3UnDXJ)
+
 ### Body Measurements Chart: Waist, Hips, Weight and More
 
 Six pages for writing down and following your body measurements over time: a monthly chart, a how-to-measure checklist, a starting point and goal chart, a weekly weight and waist page, a clothes fit page and a monthly check-in list. It helps anyone who wants a simple paper record of changes for fitn
