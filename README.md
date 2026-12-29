@@ -84,6 +84,12 @@ Seven printable pages to get your personal affairs in order: a master checklist,
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2TqCGT8ifRcnf0aFmoBULx4S9lrmP6Q2cxaaa2fZuvC)
 
+### AI Tools for Clipping Streams and Podcasts: Prompts
+
+Twelve ready-to-paste prompts that help you choose and use AI clipping tools to turn long streams, podcasts, lectures and webinars into short clips. They cover finding the best moments, setting cut points, cleaning captions, writing titles and checking quality before you post. Made for creators, pod
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_DLfyBlt1Jx3I4lzavZOjJT6Zaf17VeFDH4B0j3zAYrC)
+
 ### AI Tools for Xray: 14 Prompts for Techs and Patients
 
 Fourteen ready-to-paste chatbot prompts for people who deal with xrays: patients who want a report explained in plain words, students and technologists who want to learn and teach, and clinic staff weighing AI software. It supports learning, communication and planning. It does not diagnose or replac
