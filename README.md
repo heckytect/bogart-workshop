@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Young Men: Fitness, Jobs, Confidence
+
+Fourteen ready-to-paste prompts for young men who want practical help with fitness, work, money basics, cooking, friendships and daily focus. Each prompt has blanks to fill in, so the chatbot answers for your situation instead of giving generic advice. A short guide shows how to use them and include
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wTy2HXOE0u50NQzGFIFQPZSmVbGxp7J9BqGTY0abhzK)
+
 ### AI Tools for X-Ray Interpretation: Learning Prompts
 
 A pack of 14 ready-to-paste prompts that use a chatbot to explain X-ray reports in plain language, prepare questions for your doctor, and teach basic X-ray concepts. It also helps clinics and students judge AI X-ray tools. It does not diagnose anything: it helps patients, caregivers, students and cl
@@ -461,12 +467,6 @@ Seven printable pages with a tall layout where the days run down the page: a sev
 Four small awk tools that convert quadratics between vertex form and standard form, describe each parabola, and print a table of points around the vertex. They help algebra students, tutors and teachers check homework and build worksheets from a plain list of numbers.
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wPnJgiqc8EHSawyyFnLF52ykbbAQr8eGuoPwp1TCj7c)
-
-### ChatGPT Asking to Verify Age: Guide for Adults and Parents
-
-A specialist assistant that explains why an AI chat service may ask you to confirm your age, what the usual options look like, and how to respond calmly if you are asked or think you were wrongly treated as under 18. It also helps you recognise fake-looking verification messages and helps parents ta
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5v6ANwSDhsR9mR9JNOK5zwQBrKFIOPZkaHwRB3kNAoP)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
