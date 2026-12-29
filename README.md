@@ -6,6 +6,12 @@ Four Agent Skills that help you write reusable prompt templates with clear fill-
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_CorK9MIeYtm76ckLUF9dHLORRDWaFZWHuHuSZ2DKY3v)
 
+### How to Use ChatGPT for Bathroom Remodel: Scope and Quotes
+
+Four Agent Skills that help you plan a bathroom remodel with an AI agent. They turn your wishes into a clear scope of work, line up contractor quotes so you can compare them fairly, map out the order and timeline of the job, and keep a decision log for tile, fixtures and finishes. They help homeowne
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_knT9JdSRffywj3T76QCKSh4fIcXzxX4mRsywJ0HYhid)
+
 ### IbisPaint X Stabilizer Settings: Smooth Lines Cheat Sheet
 
 A printable cheat sheet that shows how to find and use the stabilizer in ibisPaint X to get smooth, steady lines. It has starting values for different jobs, a quick test routine, fixes for common problems and a log to record your best settings. It helps beginners drawing with a finger or a stylus on
