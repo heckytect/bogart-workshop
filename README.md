@@ -1,5 +1,11 @@
 ## Products
 
+### Number Base Tools: Binary, Octal, Hex, Decimal
+
+Five small command-line tools that convert whole numbers between binary, decimal, octal and hexadecimal, check a list of binary values for mistakes, and add binary numbers together. They help students, hobby programmers and anyone who has a plain list of numbers and wants clear answers without a web
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_bBh8rCX4qRmgLgR3xLF3E95W5RSZ6zBMYbFsN2gQhCX)
+
 ### Nano Banana Prompt Templates: 12 Fill-In Scene Prompts
 
 Twelve fill-in-the-blank prompt templates for Nano Banana (Gemini image generation), covering product shots, characters, posters with text, stickers, background swaps, old-picture restoration and more. It helps creators, small shop owners and hobbyists get consistent, usable images without rewriting
