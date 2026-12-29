@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Make You Cry: 14 Tearjerker Prompts
+
+Fourteen ready-to-paste prompts that help a chatbot write or guide moving, bittersweet and happy-cry pieces: letters, tributes, poems, short fiction and reflective interviews. It is for anyone who wants a healthy emotional release, a heartfelt gift, or help writing something that really lands.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_n5RYNmDJWYL2HqbKW9Pc2FWjHQ8V8uVCcmz804Evdeq)
+
 ### Sheet to Page Pipeline: Pick, Trim, Align, Paginate
 
 Five small awk tools that take a spreadsheet saved as plain comma, semicolon or tab separated text and get it ready to print or save as PDF. They drop empty rows, pick the columns you want, measure widths, align the columns, and split the result into numbered pages with a repeated header. Useful for
@@ -461,12 +467,6 @@ Eight fill-in pages for writing down a Vedic (Jyotish) birth chart by hand: a si
 A set of 14 prompts that help veterans prepare for a VA disability claim. They cover organizing your history, writing a clear personal statement, preparing for the exam, decoding a decision letter and planning next steps. It helps veterans, family members and caregivers who want to feel organized an
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_z5QPc28NlbHCvhTg2v1SdXbaldHbvvkAHE67G1Jup76)
-
-### Printable Urdu Alphabet Chart: Letters, Sounds, Steps
-
-Seven printable pages for anyone starting Urdu: two full alphabet charts with names and sound hints, a look-alike letters sheet, an eight-step letter schedule, a tracing and saying log, a short terms list and a milestones checklist. It helps adult beginners, parents and children who want one clear c
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eW1LgTwXRYZS91x8dmIqr21BSxuul3Ya3xD7h0mKZtx)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
