@@ -1,5 +1,11 @@
 ## Products
 
+### How to Keep Track of Subscriptions: Printable Tracker
+
+A printable pack that shows you how to find every subscription you pay for, list them in one place, and note renewal dates so nothing surprises you. It includes a hunt checklist, a main tracker table, a renewal calendar, a cancel-or-keep review, and a chatbot prompt. It helps anyone whose streaming,
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_3Dz8IxbUVV9zgUbePvFSlDYnIGBDyQw8L5oUV44cpa1)
+
 ### Printable Packing List for All Inclusive Resort: 8 Pages
 
 Eight printable pages for an all inclusive resort trip: four checklists (clothes, toiletries, documents and money, beach and pool bag), a who-packs-what table, a countdown to departure, a meals and activities page, and a tips and cash log. It helps couples, families and groups pack once, forget noth
