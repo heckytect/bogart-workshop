@@ -1,10 +1,22 @@
 ## Products
 
+### AI Prompts for Websites: Pages, SEO, Wireframes, Launch
+
+A ready-to-set-up assistant that turns a few answers about your business into tested prompts and drafts for every part of a website: page plans, wording, wireframe outlines, SEO basics, and a launch check. It helps small business owners, freelancers and first-time site builders who do not know what 
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_9Xouv30wcQ7PAA0D4ciBCW0ZXT9DZCAuJIJwh3oLVmZ)
+
 ### Wall Height Chart in CM: Growth Log and Wall Marks
 
 Six pages for measuring and recording height in centimetres: a growth log, a birthday-by-birthday record, a centimetres to feet and inches table, a wall marks key, a checklist for hanging a height chart on the wall, and a checklist for measuring day. It helps parents, grandparents, teachers and anyo
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xbdbwRR00AYcutkLXAhmkXkrGuEd3gJXJCKUv0gmuXJ)
+
+### Best AI Prompts for Beautiful Women: Looks, Heroines, Glow
+
+Four Agent Skills that turn a vague wish into tasteful, well-built AI prompts about women. They write elegant picture prompts for fictional women, design memorable heroine characters for stories and games, plan a personal glow-up look, and write sincere tributes to women you care about. They help ho
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fJgQdHss8wgbfKrhvO5MBIUcVaf95tPL40rxI3Q7SYk)
 
 ### ChatGPT Prompt X10 Think: Deeper Thinking Prompts
 
@@ -527,12 +539,6 @@ Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help you lear
 Four Agent Skills that help you actually use prompt templates: fill in a template with the right details, turn a prompt that worked into a reusable template, refine a template that gives weak results, and keep your templates in a tidy library. They help anyone who collects prompt templates but is un
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GhCfohBZeg5KL0UHd6p8SrXQ18aKd70c5HBvc0aKsYD)
-
-### Print Your Own Weekly and Monthly Agenda Pages
-
-Seven printable pages for making a paper agenda you print yourself: a year overview, monthly dates, a weekly spread, a to-do list, a where-to-print comparison, a print cost log and a print setup checklist. It helps anyone who wants a paper agenda without buying a ready-made book, and who is unsure w
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TIfyrOlnTll7BJqW7MWHaTUMDfmXHimnmxCVr070dCs)
 
 ### Make ChatGPT Talk Like a Human: Personality Setup Prompts
 
