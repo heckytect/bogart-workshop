@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tool for XLS: Clean Data, Formulas and Sheet Merges
+
+Four Agent Skills that help your AI agent work with old XLS files: clean messy data, write and explain formulas that work in legacy files, merge and compare sheets, and check an XLS before converting it to a newer format. They help office workers, students and small business owners who still receive
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_bXnODJ1sQ8sKjnZch19uOCBvC6O8y0schs5IK2s4Ce2)
+
 ### ChatGPT Prompt to Be Unbiased: 12 Fair, Balanced Prompts
 
 Twelve ready-to-paste prompts that push a chatbot toward fairer, more balanced replies on contested topics, decisions, and your own assumptions. A short guide explains what these prompts can and cannot do. It helps students, writers, managers, and anyone who wants a wider view before forming an opin
@@ -581,12 +587,6 @@ Seven printable pages for keeping simple trackers on paper: goals, mood and ener
 Five small awk tools that keep a plain-text rewards ledger clean, total it by source, warn about points that are about to expire, convert points into miles for any ratio and transfer block, and show how many more points you need for a miles goal. It helps anyone who is saving bank card points for an
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_IoA1mYqVusGqog9Srp0FAS7PAltFqKu2OaEXn0lEJKE)
-
-### USDT to PHP Payout Desk: Quote, Compare, Ledger
-
-Four small awk tools for anyone who sells USDT for Philippine pesos. They quote the peso payout after fees, compare offers from different apps, work out how much USDT you must sell for a peso goal, and total your past conversions. Helpful for freelancers and remote workers paid in stablecoins.
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hxy6TglITEDQ0nrDooHIFLjqZANJ7YjhGdbeg1kHdLI)
 
 ### Trustee After Death Printable Pack: Steps and Records
 
