@@ -1,5 +1,11 @@
 ## Products
 
+### Word to PDF Pre-Flight Kit: Tidy Drafts
+
+Five small awk tools that check a plain-text copy of a Word draft before you save it as a PDF. They squeeze stray blank lines, flag overlong lines, list headings, catch doubled words and estimate the page count. They help students, writers and office workers who want a clean PDF on the first try.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7xLP4F6nsxC848U7lgiHpG0P4pOLzWHi9OcPH2QH0cE)
+
 ### Chore Chart for 5 Year Old: Daily Tasks and Stickers
 
 Seven printable pages for a five year old: a weekly chore chart, a list of chores that suit this age, morning and bedtime routine checklists, a star sticker log, a treat menu, and a grown-up notes page. It helps parents, grandparents and carers set up simple jobs a young child can really do, and kee
@@ -515,12 +521,6 @@ Seven printable pages for the month of August: two day-by-day date pages, a birt
 Four Agent Skills for working with prompt templates whose published versions can never be edited. They freeze a draft into a clean version record, turn change requests into a new version, compare two versions on test inputs, and plan safe rollbacks. They help developers, prompt writers and teams who
 
 6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_pYSRZp1Q59SOhv9RJhs8H51H17KTOJIzGF0GB0QdOdL)
-
-### CSV Utility Van: Peek, Filter, Sum, Dedupe
-
-CSV Utility Van is a set of five small awk tools for everyday CSV files: list the columns, pick columns, filter rows, drop duplicates and total a column by group. It helps anyone who gets a CSV export and wants quick answers in the terminal without opening a spreadsheet.
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_vyn34U6Iwj56QbeOBI4KVZkpX0LwmjDjRDK7p3C4h4h)
 
 ### Atome to Maya Wallet Fee Math Desk
 
