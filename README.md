@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Xray: 14 Prompts for Techs and Patients
+
+Fourteen ready-to-paste chatbot prompts for people who deal with xrays: patients who want a report explained in plain words, students and technologists who want to learn and teach, and clinic staff weighing AI software. It supports learning, communication and planning. It does not diagnose or replac
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5iWCzqOKpW6vnkO7ChiPgppbLx1e31tLY6J8J4YuV5V)
+
 ### AI Tool for XLS: Clean Data, Formulas and Sheet Merges
 
 Four Agent Skills that help your AI agent work with old XLS files: clean messy data, write and explain formulas that work in legacy files, merge and compare sheets, and check an XLS before converting it to a newer format. They help office workers, students and small business owners who still receive
@@ -581,12 +587,6 @@ Seven printable pages for children in upper kindergarten: two charts with 48 com
 Seven printable pages for keeping simple trackers on paper: goals, mood and energy, sleep, books, subscriptions, project steps and a monthly reset list. It is a paper version of the trackers many people build in note apps, and it helps anyone who wants to see their progress without a screen.
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hTREgWegQtXXV2rVrBXoD30qEYYc8Ofl7BdeX3hdRPa)
-
-### Points to Miles Ratio Kit for Bank Rewards
-
-Five small awk tools that keep a plain-text rewards ledger clean, total it by source, warn about points that are about to expire, convert points into miles for any ratio and transfer block, and show how many more points you need for a miles goal. It helps anyone who is saving bank card points for an
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_IoA1mYqVusGqog9Srp0FAS7PAltFqKu2OaEXn0lEJKE)
 
 ### Trustee After Death Printable Pack: Steps and Records
 
