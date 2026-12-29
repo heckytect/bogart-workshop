@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT xhigh: Reasoning Effort Guide
+
+Three Agent Skills that help you decide when the highest reasoning effort setting (often shown as xhigh) is worth using, write prompts that suit a slow, deep-thinking model, and check the answers you get back. They help ChatGPT users, Codex users and API users who want better results without wasting
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_HyZiqJPAAzME7gWvCFC23bQ4uGZeujNm1mAaq0ZDWEI)
+
 ### AI Tools for Xero: Bank Rec, Invoice and Month-End Prompts
 
 A specialist assistant for people who use Xero to keep their small business books. It helps you work through bank reconciliation questions, chase late invoices, run a month-end routine, read your reports in plain English and tidy spreadsheet exports before import. It helps owners, office managers an
@@ -497,12 +503,6 @@ Eight printable pages to gather everything your family would need to find in one
 Seven printable pages for organising any week on paper, with no dates printed so you can start whenever you like. The pages cover a week overview, goals, hour-by-hour time blocks, a task list, appointments, meals and shopping, and an end-of-week review. It helps students, workers, parents and anyone
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RDcetvwVgla4XhyBXdHInfqJgw328rrQKPXvZ3ukHGM)
-
-### After a Death UK: Printable To-Do List and Who to Tell
-
-Seven printable pages to help you keep track of what needs doing after someone has died in the UK: a first days to-do list, a list of people to tell, an organisations list, a papers page, a money page, funeral choices and a call notes page. It is written for ordinary people coping with a loss, wheth
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oiezMYWGURajO3OMEMIRJ3tEgya5eTQG15kiW27nuDs)
 
 ### Newborn Baby Printable Pack: Hospital Bag, Feeding, Diapers
 
