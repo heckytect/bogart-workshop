@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompt X10 Think: Deeper Thinking Prompts
+
+Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that push the chatbot, and you, to think ten times bigger and more carefully about a goal, problem or decision. They help you generate more options, question your assumptions, spot risks early and choose with confidence. Useful for stude
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GfiHAuzAPhWcBDXaGRPjEPq4GeZTOwTPYt2dZ0uFxO1)
+
 ### Prompt Template with a Related List: Fill-In Prompt Kit
 
 This assistant turns any task you describe into a fill-in-the-blank prompt template. It also gives you a matching list of ready options for each blank, such as tones, audiences, formats and lengths, so you pick instead of invent. It helps anyone who writes the same kind of prompt again and again: ma
@@ -539,12 +545,6 @@ A ready-to-set-up assistant that explains what people mean by ChatGPT's grown-up
 A pack of 15 ready-to-use prompts that turn any chatbot into a revision partner: it breaks down your syllabus, quizzes you, builds flashcards, sets mock exams, marks your answers and tracks your mistakes. It helps school, college and professional exam candidates who already have notes or textbooks a
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VvmSSnYGfsfbo2XJDzkkHp5gl5ihkKsMJ4AnA1xgBv4)
-
-### Best AI Prompts for Everyday Use: 15 Prompts for Daily Life
-
-Fifteen copy-and-paste prompts for ChatGPT, Claude or Gemini that handle common daily jobs: deciding between options, rewriting messages, cooking with what you have, making sense of long text, and getting through a busy week. It helps anyone who wants practical, repeatable ways to use an AI chatbot 
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_PCwCYY8KQaQwi6Kt2angkogbgNalKEcimmmPB2jJTtY)
 
 ### AI Tools for Coding: Pick the Right Tool and Prompt It
 
