@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template with a Related List: Fill-In Prompt Kit
+
+This assistant turns any task you describe into a fill-in-the-blank prompt template. It also gives you a matching list of ready options for each blank, such as tones, audiences, formats and lengths, so you pick instead of invent. It helps anyone who writes the same kind of prompt again and again: ma
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wFF4JawqJ9fPKLouukCxEKTF1b63V4oOhugNC3kGsU5)
+
 ### Prompt Template Hub: Draft, Fill-in and Tidy Prompts
 
 Four Agent Skills that help you write reusable prompt templates with clear fill-in fields, handle templates that take a list of related items, keep a growing set of templates tidy in one shared place, and test each template before you rely on it. They help anyone who reuses prompts at work, in a tea
@@ -539,12 +545,6 @@ A pack of 15 ready-to-use prompts that turn any chatbot into a revision partner:
 Fifteen copy-and-paste prompts for ChatGPT, Claude or Gemini that handle common daily jobs: deciding between options, rewriting messages, cooking with what you have, making sense of long text, and getting through a busy week. It helps anyone who wants practical, repeatable ways to use an AI chatbot 
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_PCwCYY8KQaQwi6Kt2angkogbgNalKEcimmmPB2jJTtY)
-
-### How to Use ChatGPT for Computer Use: Risk Advisor
-
-A risk advisor for people who let ChatGPT or another AI agent operate a browser or computer. It rates how risky a job is, decides what access the agent should get, spots tricks hidden in web pages, and guides you through what to do if something goes wrong. It helps beginners and cautious workers kee
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_bm1gWiK2AnbmbBikq1nnADYdCgY1b9t6qjsXV0sxvMB)
 
 ### AI Tools for Coding: Pick the Right Tool and Prompt It
 
