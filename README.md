@@ -1,5 +1,11 @@
 ## Products
 
+### Bills Due Chart: Pay Dates, Amounts and Paid Marks
+
+Seven printable pages for keeping every bill in one place: a master list, a due date chart by day, a pay day split, a payment log, a yearly bills page, a call log and a bill day routine. It helps anyone who is tired of late payments and wants one clear paper system.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KulBQj0ervDFZu0eSqDOFt3SwvIAOvALKkJq71mtJ0b)
+
 ### ChatGPT Prompts for YouTube Script, Title and Thumbnail
 
 Fourteen fill-in-the-blank prompts that take a YouTube video from idea to finished script, title, description and thumbnail concept. It helps new and growing channel owners, small businesses and hobbyists who want clear, spoken-style scripts and eye-catching packaging without staring at a blank page
