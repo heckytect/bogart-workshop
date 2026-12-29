@@ -794,7 +794,7 @@ A plain-language guide to what you can and cannot do when you want cash in GCash
 
 ### AI Tools for Answering Questions: 12 Reply Prompts
 
-A pack of 12 ready-to-paste prompts that turn a chatbot into a question-answering assistant for the questions other people ask you: customers, coworkers, students, clients and your own FAQ inbox. It helps small business owners, support staff, teachers, freelancers and team leads write clear, accurat
+A pack of 17 ready-to-paste prompts that turn a chatbot into a careful question-answering assistant for the questions people send you: customers, coworkers, students, clients and your own help inbox. It adds a facts-sheet builder, a message splitter, a polite-no writer, reusable templates and built-
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_lqSewyjut8SCwjq9FUOVYxp46LkMPGTnlGBhQ0VChSI)
 
