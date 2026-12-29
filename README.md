@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Be Brutally Honest: 12 Critique Prompts
+
+A set of 12 prompts that get a chatbot to stop flattering you and give direct, specific, useful criticism of your writing, plans, ideas, decisions and messages. It helps anyone who wants a straight assessment and a clear list of fixes instead of polite praise. Each prompt keeps the honesty fair and 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_04UA4tKh40N0xUXU1106r5Onj3SvJa28lGHZX28EPSs)
+
 ### How to Use ChatGPT for Brainstorming: 15 Prompts
 
 A set of 15 ready-to-paste prompts that turn ChatGPT, Claude or Gemini into a brainstorming partner. They help you generate many ideas, push past obvious ones, compare options and pick a next step. Useful for students, writers, small business owners, teams and anyone stuck on a blank page.
