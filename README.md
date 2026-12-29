@@ -1,5 +1,11 @@
 ## Products
 
+### Project Template Printable: Milestones, Risks, Meetings
+
+Seven printable pages to run one project from start to finish on paper: an overview, a milestone schedule, an action list, a meeting log, a risk log, a spending log and a closing checklist. It helps anyone managing a home move, event, work task, club project or renovation who wants everything in one
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2ABKCvikU4wG8jVSeqhdZMI0wg1pjBfL5giLm0kjSBe)
+
 ### Number Base Tools: Binary, Octal, Hex, Decimal
 
 Five small command-line tools that convert whole numbers between binary, decimal, octal and hexadecimal, check a list of binary values for mistakes, and add binary numbers together. They help students, hobby programmers and anyone who has a plain list of numbers and wants clear answers without a web
