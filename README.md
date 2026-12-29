@@ -1,5 +1,11 @@
 ## Products
 
+### Binary to Hex Toolkit: Bits, Nibbles, Bytes
+
+Four small awk tools that turn binary into hexadecimal, hexadecimal back into binary, regroup bits into readable nibbles and bytes, and read hex values as decimal. They help students, hobbyists and anyone who works with bit patterns and wants quick, checkable answers from a plain text list.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ukWlzdmny2dgBH4VkmY62zKv45fjzpwrhASuX2DPeao)
+
 ### Best AI Prompts to Swap Your Setting: Remove and Replace
 
 A specialist assistant that writes clear, ready-to-paste prompts for changing, removing or replacing the backdrop of a picture in any AI image tool. It asks what you have and what you want, then gives you a main prompt, an avoid line, and fixes for common problems like rough edges and mismatched lig
