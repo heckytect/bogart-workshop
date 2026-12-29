@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT for Canva: Prompts for Posts, Slides and Posters
+
+A ready-to-set-up assistant that turns a few answers about your project into everything you need to build it in Canva: page-by-page text, on-slide wording, colour and font choices, a Bulk Create spreadsheet and a final polish check. It helps small business owners, teachers, students and volunteers w
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_vFR8IuMRkPtFznX3DAaUKxatasoa6Q6lw2igM4BA4LK)
+
 ### Bills Due Chart: Pay Dates, Amounts and Paid Marks
 
 Seven printable pages for keeping every bill in one place: a master list, a due date chart by day, a pay day split, a payment log, a yearly bills page, a call log and a bill day routine. It helps anyone who is tired of late payments and wants one clear paper system.
