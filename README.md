@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Sorting Receipts and Bank Transactions
+
+A specialist assistant that helps sole traders, freelancers and small teams use AI chat tools for everyday bookkeeping: sorting bank lines and receipts into categories, spotting duplicates and gaps, running a monthly close checklist, and preparing clear questions for an accountant. It teaches a safe
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_jpfIkksp3KHPa1V5EsIfw553AF7hbZQjoVJuC4OsaQW)
+
 ### Project Template Printable: Milestones, Risks, Meetings
 
 Seven printable pages to run one project from start to finish on paper: an overview, a milestone schedule, an action list, a meeting log, a risk log, a spending log and a closing checklist. It helps anyone managing a home move, event, work task, club project or renovation who wants everything in one
