@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for XSIAM: Alert Triage, XQL Queries, Case Handoffs
+
+Four Agent Skills that turn your AI agent into a careful helper for Cortex XSIAM work: triage an alert or incident, draft and tune XQL queries, write clean case handoffs and closure notes, and plan automation playbooks. They help SOC staff, incident responders and security engineers who want consist
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eecBTqP6FIY3QyUztNEI66tHpz3Tki4d5z93C19yl2X)
+
 ### Claude for X-Ray Basics: Plain-English Terms and Questions
 
 Four Agent Skills that help an AI agent support people around X-rays, including skull and head X-rays. They cover questions to ask before an X-ray, plain-English explanations of report wording, organizing images and paperwork, and flashcards for radiography terms and views. They help patients, careg
@@ -491,12 +497,6 @@ Five small awk tools that keep a plain-text rewards ledger clean, total it by so
 Four small awk tools for anyone who sells USDT for Philippine pesos. They quote the peso payout after fees, compare offers from different apps, work out how much USDT you must sell for a peso goal, and total your past conversions. Helpful for freelancers and remote workers paid in stablecoins.
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hxy6TglITEDQ0nrDooHIFLjqZANJ7YjhGdbeg1kHdLI)
-
-### USD to PHP Payout Math: Net, Rates, Monthly Totals
-
-Four small awk tools that turn a list of USD payments into what you actually receive in pesos. They work out the PayPal-style fee, apply an exchange rate with a bank spread, compare providers, and total your pesos by month. They help freelancers and families in the Philippines who get paid in dollar
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mP5lUIIfB9ZSey75A9YmzBY6ANP6xww5VGFxO4Zf7PB)
 
 ### Trustee After Death Printable Pack: Steps and Records
 
