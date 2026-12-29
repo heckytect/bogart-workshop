@@ -1,5 +1,11 @@
 ## Products
 
+### Getting Your Affairs in Order: Contacts, Accounts, Wishes
+
+Seven printable pages to get your personal affairs in order: a master checklist, a key contacts sheet, an accounts and policies list, a monthly bills page, a where-things-are-kept page, a wishes page and a yearly review schedule. It helps anyone who wants a loved one to find everything quickly, whet
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2TqCGT8ifRcnf0aFmoBULx4S9lrmP6Q2cxaaa2fZuvC)
+
 ### AI Tools for Xray: 14 Prompts for Techs and Patients
 
 Fourteen ready-to-paste chatbot prompts for people who deal with xrays: patients who want a report explained in plain words, students and technologists who want to learn and teach, and clinic staff weighing AI software. It supports learning, communication and planning. It does not diagnose or replac
@@ -575,12 +581,6 @@ Six printable pages for ukulele players: a fret chart of 20 common chords with r
 Seven printable pages for the person who has to carry out a living trust after its owner has died: a first steps list, a papers finder, a property inventory, a contacts sheet, a notice tracker, a bills paid log and a beneficiary handout record. It helps first-time trustees, often called executors, k
 
 8.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_SiazOz9aQMUH84hQOiDCHzzoHTTqhVeJhgA9p3fcrgu)
-
-### Printable Sight Words Chart for UKG: Word Lists and Games
-
-Seven printable pages for children in upper kindergarten: two charts with 48 common sight words and a sentence for each, a trace-and-spell page, a sentence page, a home games list, a weekly progress log and a list of goals for Grade 1. It helps parents and teachers who want a simple, steady way to p
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_a4vcLOrwlkxrAmkI5DmECLyMlUHA2oQ4DSncV1O2nwB)
 
 ### Printable Tracker Template Pack: Goals, Mood, Sleep, Books
 
