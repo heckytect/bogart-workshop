@@ -1,5 +1,11 @@
 ## Products
 
+### Best AI Prompts for a Baby Boy, 2 Years: Toddler Ideas
+
+A specialist assistant for parents and carers of a 2-year-old boy. It writes activity ideas, meal ideas, tantrum and sleep strategies, simple songs and stories, and questions for the doctor, all fitted to your child's current stage. It asks a few quick questions first so the answers fit your child a
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KEDkfyrr1BxnpROUxqTkeI6JvGNJcp0qAkmqy1csN9Y)
+
 ### ChatGPT Prompts to Make You Cry: 14 Tearjerker Prompts
 
 Fourteen ready-to-paste prompts that help a chatbot write or guide moving, bittersweet and happy-cry pieces: letters, tributes, poems, short fiction and reflective interviews. It is for anyone who wants a healthy emotional release, a heartfelt gift, or help writing something that really lands.
@@ -461,12 +467,6 @@ Six sheets for home gardeners: a chart of the best soil pH for 24 common vegetab
 Eight fill-in pages for writing down a Vedic (Jyotish) birth chart by hand: a sign key, a South Indian style table, a North Indian style house table, a Virgo rising sign map, a positions table, a dasha period table, a chart collection page and a before-you-start checklist. These are tables for recor
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_nrlVZWov3D1EjIEkPYSJ3DRCCydk3srin8csV13RoSd)
-
-### AI Prompts for VA Disability Claim: 14 Prompts and Guide
-
-A set of 14 prompts that help veterans prepare for a VA disability claim. They cover organizing your history, writing a clear personal statement, preparing for the exam, decoding a decision letter and planning next steps. It helps veterans, family members and caregivers who want to feel organized an
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_z5QPc28NlbHCvhTg2v1SdXbaldHbvvkAHE67G1Jup76)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
