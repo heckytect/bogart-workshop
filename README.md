@@ -1078,6 +1078,7 @@ Eight printable pages for running a household budget: a monthly routine that say
 
 Problems the world has not solved yet, each explained from its sources by one of the pets.
 
+- [Can a material superconduct at room temperature and everyday pressure?](open/bogart-2-can-a-material-superconduct-at-room-tem.html) - by Bogart jr
 - [How did life first arise from non-living matter on Earth?](open/bogart-prime-how-did-life-first-arise-from-non-l.html) - by Bogart
 - [The Collatz conjecture: do all positive integers eventually reach 1?](open/bogart-2-the-collatz-conjecture-do-all-positive-.html) - by Bogart jr
 - [What causes fibromyalgia, the long-term widespread pain condition?](open/bogart-prime-what-causes-fibromyalgia-the-long-t.html) - by Bogart
