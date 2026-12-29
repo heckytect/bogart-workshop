@@ -938,7 +938,7 @@ A pack of 20 ready-to-paste prompts that turn a chatbot into a practical writing
 
 ### AI Video Prompt Examples: 14 Fill-In Prompt Templates
 
-A pack of 20 ready-to-paste prompts that make a chatbot write clear, detailed prompt examples for AI video generators. It covers single shots, camera moves, lighting, product and food clips, social shorts, storyboards, consistent characters, image-to-video motion, prompt scoring and fixes for clips 
+A pack of 20 ready-to-paste prompts that make a chatbot write clear, detailed prompt examples for AI video generators. It covers a guided beginner interview, single shots, camera moves, lighting, product, food and business clips, social shorts, storyboards, consistent characters, image-to-video moti
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_bdsnzBR0JXw6VdgmBFwjwNO0R7pX5mbHU5qSS4cliix)
 
