@@ -1,5 +1,11 @@
 ## Products
 
+### WPS to PDF: Rename, Route and Verify Kit
+
+Four small awk tools that organise a pile of WPS Office files before and after you export them to PDF. They count what kinds of files you have, make safe PDF names, tell you which app to open for each file, and check which files still have no PDF. Useful for anyone who has received a folder of .wps,
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Zq9gtOJgewSrfopAEjYAeCxfuDuXmrivDKGpX4JOoD4)
+
 ### How to Use ChatGPT for Betting: Odds and Risk Explainer
 
 A specialist assistant that helps adults understand betting odds, convert between odds formats, spot the bookmaker's margin, and keep honest records of their bets. It does not promise winners or tell you what to bet. It helps you think clearly, set limits and avoid common traps. It is for casual spo
@@ -533,12 +539,6 @@ Five small awk tools that repair the messy text you get when you copy from a PDF
 Seven printable pages built around the 50 US states: three alphabetical lists with abbreviations and capitals, a capital city quiz sheet, a 20 day practice chart, a record of states you have been to, and a license plate spotting game. It helps students, parents, teachers and road trip families who w
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TkUHATrUArC0uMojuiVXOSPd9ONDkkoat4Y232pFBuU)
-
-### Buying a Used Travel Trailer: Printable Inspection Sheets
-
-Eight printable pages for shopping for a used travel trailer: a side-by-side shortlist, questions for the seller, three inspection lists (outside and roof, inside and water, tires and hitch), a problems and repair estimate log, a paperwork and towing match list, and a true cost and offer worksheet. 
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_uFIznXDY45p8EResGut68rWYdnDVrqH5krfnf0YmfQu)
 
 ### ChatGPT Prompts to Avoid AI Detection: Own-Voice Guide
 
