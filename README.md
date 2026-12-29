@@ -1,5 +1,11 @@
 ## Products
 
+### Sheet to Page Pipeline: Pick, Trim, Align, Paginate
+
+Five small awk tools that take a spreadsheet saved as plain comma, semicolon or tab separated text and get it ready to print or save as PDF. They drop empty rows, pick the columns you want, measure widths, align the columns, and split the result into numbered pages with a repeated header. Useful for
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6YvuwmXnzHZ8xgqissP0fWwwbkHRigNDHNO7S1YBCrY)
+
 ### Playlist Doctor: Songs, Lengths, Dupes
 
 Four small awk tools that check a plain-text track list for the music files you own or have rights to, such as MP3s you made on your PC. They total the running time, find duplicate songs, split the list into discs of a set length, and flag tracks that are too short or too long. They help anyone tidy
@@ -467,12 +473,6 @@ Seven printable pages for anyone starting Urdu: two full alphabet charts with na
 Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help boys learn things their way, get unstuck on homework, build hobby projects, practise sports skills, handle nerves and have fun with stories and ideas. It is for boys roughly 10 to 17 and for parents who want a safe, useful way t
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yc3m5i5A33BTlNUQEj1oboSRCf166gW8MBfbn19NBQ3)
-
-### Prompt Template Variables: Placeholder Designer for AI
-
-A specialist assistant that turns any prompt you reuse into a clean template with well-named variables, defaults, and fill-in instructions. It also tidies messy templates, checks them for gaps, and keeps simple version notes. It helps freelancers, marketers, students, developers and small teams who 
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_MECsicoFMei5zexdw5xXvZZtWE9skSky9j6aJ0jsc9V)
 
 ### Custom GPT for Branding: Brand Strategy Coach Kit
 
