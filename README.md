@@ -1,5 +1,11 @@
 ## Products
 
+### Chore Chart for 5 Year Old: Daily Tasks and Stickers
+
+Seven printable pages for a five year old: a weekly chore chart, a list of chores that suit this age, morning and bedtime routine checklists, a star sticker log, a treat menu, and a grown-up notes page. It helps parents, grandparents and carers set up simple jobs a young child can really do, and kee
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Lb9hjlfWMsg2FoIjGf6R2K4YgZ8GXTQZMJTok35XKYF)
+
 ### How to Use ChatGPT on Your Phone: Easy Mobile Guide
 
 A patient specialist assistant that teaches you how to use ChatGPT on a phone, from installing the official mobile version and signing in to talking by voice, sharing photos, and fixing common problems. It helps beginners, older adults and busy people get real everyday value from a phone, one small 
@@ -521,12 +527,6 @@ CSV Utility Van is a set of five small awk tools for everyday CSV files: list th
 Four small awk tools that do the arithmetic when you are weighing a cash-out offer that moves Atome credit into a Maya wallet. They quote the net amount after fees, rank competing offers, work out how much credit you must use to net a goal, and total your past cash-outs by method. Useful for anyone 
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_zyC9SKaVEIz4nZ6bJ6fiX7rOheftabU88PdCk1xZJQN)
-
-### CSV Guard: Validate and Profile Tabular Data
-
-CSV Guard is five small awk tools that check a CSV file before you load it anywhere: they tidy the separators, find rows with the wrong number of fields, count empty cells, catch duplicate keys and profile the type of each column. It helps analysts, small business owners and anyone who receives mess
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_disE2NoqsTrq0E4wxo73VtFzZxlrzEOoHyJE748NCvg)
 
 ### AI Prompts for Annual Performance Review: 14 Prompts
 
