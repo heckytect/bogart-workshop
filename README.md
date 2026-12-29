@@ -1,5 +1,11 @@
 ## Products
 
+### Nano Banana Prompt Templates: 12 Fill-In Scene Prompts
+
+Twelve fill-in-the-blank prompt templates for Nano Banana (Gemini image generation), covering product shots, characters, posters with text, stickers, background swaps, old-picture restoration and more. It helps creators, small shop owners and hobbyists get consistent, usable images without rewriting
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_NZppFmjrs9E8mVWbE9tzOxkE6e9n3F3CDSqAf4ZZyAW)
+
 ### Monthly Bill Template: Due Dates and Payment Pages
 
 Seven printed pages for keeping every household bill in one place: a master bill list, a monthly payment log, a paycheck plan, a yearly overview, a page for once-a-year bills, a price change log and a monthly routine checklist. Each table is also saved as a spreadsheet file you can open in Google Sh
