@@ -1,5 +1,11 @@
 ## Products
 
+### Claude for X-Ray Basics: Plain-English Terms and Questions
+
+Four Agent Skills that help an AI agent support people around X-rays, including skull and head X-rays. They cover questions to ask before an X-ray, plain-English explanations of report wording, organizing images and paperwork, and flashcards for radiography terms and views. They help patients, careg
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_FEvn3JORrubpReBAS5s7a9ArtXY02ZAihaGbG2jN3n2)
+
 ### How to Use an X Pen: Grip, Pressure and Stroke Drills
 
 A printable guide to using a new X pen, whether it is a drawing-tablet pen or a writing pen. It covers identifying your pen, setting it up, the right grip, pressure and button settings, daily stroke drills and fixes for common problems. It helps first-time owners get comfortable in a week.
@@ -491,12 +497,6 @@ Four small awk tools for anyone who sells USDT for Philippine pesos. They quote 
 Four small awk tools that turn a list of USD payments into what you actually receive in pesos. They work out the PayPal-style fee, apply an exchange rate with a bank spread, compare providers, and total your pesos by month. They help freelancers and families in the Philippines who get paid in dollar
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mP5lUIIfB9ZSey75A9YmzBY6ANP6xww5VGFxO4Zf7PB)
-
-### PayPal Dollar-to-Peso Receipts Ledger
-
-Five small awk tools that turn a plain list of PayPal dollar payments into peso amounts you can trust. They check your list, take off PayPal's fee, apply your rate and bank spread, compare rates, and total by month. Built for freelancers and online sellers in the Philippines who get paid in USD.
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_USGYDavBf6baV6mX7u9jD77sATTPK4BulYQUp0RnDFr)
 
 ### Trustee After Death Printable Pack: Steps and Records
 
