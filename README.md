@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Create a Travel Itinerary: 14 Prompts
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that turn a rough trip idea into a realistic day-by-day itinerary. They cover the trip brief, pacing, grouping places by area, rainy-day backups, food, transport, family trips, road trips and a final check. Useful for first-time and fr
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qiN3QuuUoWn0LkUnqMTVYr9OCqH28ZMLmqhVL0Ov8jZ)
+
 ### ChatGPT Prompts to Create Reels: 14 Scripts and Ideas
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that take you from reel ideas to hooks, scripts, shot lists, captions and a posting plan. It helps creators, small business owners and anyone who wants to make short vertical videos without staring at a blank screen.
