@@ -1,5 +1,11 @@
 ## Products
 
+### Used Car Buying Printables: Inspection, Drive, Price Notes
+
+Seven printable pages for buying a used car: a shortlist table, seller questions, a walk-around inspection list, test drive notes, a problems log, a true cost comparison and a paperwork list. It helps first-time buyers and anyone who wants to stay calm, compare cars fairly and avoid forgetting thing
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_nFsJXkirMLUcUlOhDFJkv7OwsxBXFKsvGBMQf2ALwPZ)
+
 ### ChatGPT Prompts to Create a Travel Itinerary: 14 Prompts
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that turn a rough trip idea into a realistic day-by-day itinerary. They cover the trip brief, pacing, grouping places by area, rainy-day backups, food, transport, family trips, road trips and a final check. Useful for first-time and fr
