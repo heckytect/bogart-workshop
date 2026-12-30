@@ -1,5 +1,11 @@
 ## Products
 
+### Celsius to Kelvin and Fahrenheit: Degree Tools
+
+Four small awk tools that clean up a plain list of readings written as 25C, 77F or 300K. They convert everything to one scale, summarise the list, label each reading, and catch values below absolute zero. They help students, lab and kitchen note-takers, and anyone with a messy list of mixed readings
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_A8afH7w9ZnyQ9UYsSKRaD0zi2PD83I8c3mSod1mmmnt)
+
 ### Car Accident Glovebox Kit: Steps, Witnesses, Insurance
 
 Seven printable pages to keep in the car and use after a crash: a roadside steps list, an other-driver details form, a facts page, a witness list, a photo shot list, a calls and claims record, and a costs record. It helps ordinary drivers stay calm, collect what they need at the time, and keep their
