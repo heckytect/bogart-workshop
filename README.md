@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts zum Lernen: Lernplan, Karten, Quiz
+
+Ein fertiger KI-Assistent, der dir Schritt für Schritt beim Lernen hilft: Er erklärt Stoff einfach, erstellt Karteikarten und Quizfragen und baut einen realistischen Lernplan für deine Prüfung. Er hilft Schülern, Azubis und Studierenden, die aktiv lernen wollen, statt nur Texte zu lesen.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_51hI7R1LOhyaiiBHDCJR29JUIXtmSkltEdasu0rqhX1)
+
 ### How to Use ChatGPT in a Zoom Meeting: Before, During, After
 
 Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you get more from Zoom calls. They cover preparing before the call, quick help during it, and turning a transcript or your own jottings into recaps, follow-ups and task lists afterward. Good for remote workers, managers, studen
@@ -575,12 +581,6 @@ A specialist assistant that turns any topic you type, the X in 'ChatGPT prompts 
 Seven printable pages for getting ready for a cruise: papers and money, an outfit grid, toiletries, cabin and gadgets, a shore excursion log, a bag-by-bag packing sheet and an onboard spending log. It helps first-time and returning cruisers, couples and families who want to pack once, forget nothing
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_4B5wiqrCWmZam6wldtIkXp2C2hdXiuALRsKje47yKkB)
-
-### Vybe Points to Miles: Sum, Rank, Goal Tools
-
-Four small awk tools that take a plain points log and turn it into miles. They total points per program, convert them at a rate you choose, rank programs by miles earned, and show how far you are from a goal. Useful for anyone who collects points in several programs and wants a clear answer before m
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7OV9ecPOEnXlNCbDO1pyyYuT0mzwdMtPq91lX2hlsQ7)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
