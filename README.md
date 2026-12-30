@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts to Create Reels: 14 Scripts and Ideas
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that take you from reel ideas to hooks, scripts, shot lists, captions and a posting plan. It helps creators, small business owners and anyone who wants to make short vertical videos without staring at a blank screen.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GEJRBnxhnK6ibaR6i7iA5tNhPtmLfzcNYpWjh1iHIOl)
+
 ### How to Use ChatGPT for Competitive Exams: AI Toolkit
 
 Four Agent Skills that turn your AI agent into a careful exam-prep partner: it builds a realistic study roadmap from your syllabus, explains hard concepts and checks you understood them, drills you with practice questions, and turns your mistakes into a revision plan. They help students preparing fo
