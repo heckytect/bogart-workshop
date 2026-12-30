@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT with Zillow: Listings, Rentals, Offers
+
+A specialist AI assistant that helps you make sense of Zillow listings you paste in. It decodes listing wording, compares properties side by side, spots rental red flags, and prepares questions for showings and agents. It suits first-time renters, shoppers and sellers who want clear thinking before 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_LUfCUvTpaG5b8vFiMWULJX1Q6EZH0EDQ4NwHy2244Cv)
+
 ### Behavior Chart for Classroom: Daily, Weekly, Parent Page
 
 Eight printable pages for a classroom: shared expectations, a daily chart for one student, a weekly chart for the whole class, a class points chart, an incident log, good news notes for home, calm reset steps and a start of term setup list. It helps teachers, teaching assistants and substitute teach
@@ -593,12 +599,6 @@ Six printable pages: a food calorie chart with common portions, a lighter swaps 
 Seven printable pages to help you build a baby registry without guessing: two need-to-have lists, a clothing amounts sheet, a price comparison page, your registry list, a hand-me-down page and a gift thank-you log. It helps expecting parents, grandparents and friends who are setting up a registry fo
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fY9Z1Q2k0EFTfFwzyL7WwKzWVr7OCEhLOf3gg0mGUz0)
-
-### How to Use a Drawing Pad: Cheat Sheet and Practice Drills
-
-A printable cheat sheet that shows you how to connect and set up a drawing pad, hold the pen, and draw your first lines. It includes fixes for common problems, a week of short practice drills and a progress log. It helps complete newcomers who have just unboxed a pen tablet or pen display.
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_tS0Tw4t7g2NVv3ocwAvpCYyDuxLAKhTzYJfF42zCOgC)
 
 ### Newborn Milk and Solids Log: Daily Charts for Babies
 
