@@ -1,5 +1,11 @@
 ## Products
 
+### Debt Payoff Pages: Snowball Order and Payment Diary
+
+Seven printable pages for paying off debt: a list of every debt, a snowball order page, a payment diary, a month-end totals page, milestones with rewards, a monthly routine checklist and a calls and letters record. It helps anyone with credit balances, loans or bills owed who wants to see the full p
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VNk4Rk143atjoFaEh20kPWBGTIures80V79et48DtCB)
+
 ### Metric Units Lab Kit: cm to m for Physics Homework
 
 Four small awk tools that turn a plain list of lengths such as 250 cm or 42 mm into metres, a mixed-unit total, or scientific notation with the sig figs you choose. A checker finds bad lines before you convert. Made for physics students and parents who want the cm to m step done the same way every t
