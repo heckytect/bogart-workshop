@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Couples: 14 Prompts for Closer Talks
+
+Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help partners talk more kindly, plan time together, share the load fairly, and show appreciation. It is for dating, engaged, married or long-distance couples who want practical, warm help with everyday relationship moments. It is not
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5nUs4Po0svLSelrT9qPZ2Pc80cw6R2cfWQ4Bg45MG46)
+
 ### ChatGPT for Construction Estimating: Takeoffs, Scope, Bids
 
 Four Agent Skills that help your AI agent support construction estimating: organize quantity takeoffs, find scope gaps before pricing, level subcontractor bids side by side, and write clear bid proposals with clarifications and RFIs. They help estimators, small contractors and project managers work 
