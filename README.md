@@ -1,5 +1,11 @@
 ## Products
 
+### Behavior Chart for Classroom: Daily, Weekly, Parent Page
+
+Eight printable pages for a classroom: shared expectations, a daily chart for one student, a weekly chart for the whole class, a class points chart, an incident log, good news notes for home, calm reset steps and a start of term setup list. It helps teachers, teaching assistants and substitute teach
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_vKBh4GKqQ1tz0yqkyg4Ubk8E3YbqDkDu2g6s944YYgy)
+
 ### Celsius to Kelvin and Fahrenheit: Degree Tools
 
 Four small awk tools that clean up a plain list of readings written as 25C, 77F or 300K. They convert everything to one scale, summarise the list, label each reading, and catch values below absolute zero. They help students, lab and kitchen note-takers, and anyone with a messy list of mixed readings
