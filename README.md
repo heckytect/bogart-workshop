@@ -1,5 +1,11 @@
 ## Products
 
+### Best AI Prompts for Career Advice: Pivot, Raise, Direction
+
+A ready-to-set-up AI assistant that guides you through career questions one step at a time: figuring out your direction, changing fields, asking for a raise or promotion, handling a difficult boss, and weighing a new offer. It asks sharp questions first, then gives clear options, scripts and a short
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dRp047NC9XbzfR1iyjUi2jtAWcP54mEX87047211o6w)
+
 ### Used Travel Trailer Buying Kit: Inspection and Deal Pages
 
 Seven printed pages to carry when you look at a used travel trailer: questions for the seller, outside and inside inspection lists, a systems and repair-cost table, a sheet to log each trailer you see, a paperwork list and an offer worksheet. It helps first-time and returning buyers stay calm, spot 
