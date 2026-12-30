@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT in a Zoom Meeting: Before, During, After
+
+Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you get more from Zoom calls. They cover preparing before the call, quick help during it, and turning a transcript or your own jottings into recaps, follow-ups and task lists afterward. Good for remote workers, managers, studen
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_AarUt11uwKn23DYOlE5GBrOgOCFMfh8vvyAUF0Sbvfi)
+
 ### AI Zone Tuner: Sharpen Vague Requests Fast
 
 A specialist assistant that takes a rough, vague request and turns it into a clear, ready-to-send AI prompt using a simple four-zone method: Goal, Material, Shape and Check. It asks a few short questions, rewrites your request, and explains what changed so you improve over time. It helps students, w
@@ -575,12 +581,6 @@ Seven printable pages for getting ready for a cruise: papers and money, an outfi
 Four small awk tools that take a plain points log and turn it into miles. They total points per program, convert them at a rate you choose, rank programs by miles earned, and show how far you are from a goal. Useful for anyone who collects points in several programs and wants a clear answer before m
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7OV9ecPOEnXlNCbDO1pyyYuT0mzwdMtPq91lX2hlsQ7)
-
-### How to Use ChatGPT for Voice Translation: Spoken Phrases
-
-A specialist assistant that turns your AI chat app into a spoken-language helper. It translates short phrases, shows how to pronounce them, adjusts politeness, and can run a back-and-forth interpreter mode between two people. It helps people who talk with relatives, hosts, coworkers, neighbours or h
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_acvBLiNHSh53JUvXtafOYS6mhVcoIGuQZqsQ23C5iY1)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
