@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts Zusammenfassung: 12 Vorlagen auf Deutsch
+
+Zwölf einsetzbare Prompts für ChatGPT, Claude oder Gemini, mit denen du Artikel, Protokolle, E-Mails, Lernstoff und lange Dokumente schnell und zuverlässig zusammenfasst. Sie helfen Studierenden, Berufstätigen und allen, die viel lesen müssen und nichts Wichtiges übersehen wollen. Dazu gibt es eine 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5VS2OyBvcoqRlGb3z6LrJWV2JUI2LWSCx2k3V3pUvrx)
+
 ### AI Tool for XRD Analysis: Peaks, Phases, Lattice Fit
 
 Four Agent Skills that help your AI agent work through powder X-ray diffraction data carefully. They check the pattern and its settings, build a peak table with d-spacings, shortlist candidate phases against reference lists you provide, and estimate crystallite size and lattice parameters with the w
@@ -569,12 +575,6 @@ Four Agent Skills that help you use ChatGPT honestly and well before, during and
 Seven printable pages for anyone with a Virgo rising sign who wants to fill in a blank chart and write down their own predictions. It includes a Virgo rising house map, a placements sheet, an aspect list, prediction entries, a transit watch page, a step-by-step walk-through and a yearly scorecard. I
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GgQCWmCnze6m7Uny6wyg950egq07R6weeOEdq2Zow0Y)
-
-### ChatGPT Prompts to Go Viral: Hooks, Scripts, Captions
-
-A set of 12 prompts that help you turn an idea into short videos, posts and captions that people are more likely to watch, share and save. It covers hooks, scripts, captions, topic angles, trend adaptation and review of results. It helps creators, small business owners and anyone growing an audience
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Ectcpsr5VcVU88pHXHMW9rXdX0ESjkpfb5BdK0ftKYh)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
