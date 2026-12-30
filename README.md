@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Competitive Exams: AI Toolkit
+
+Four Agent Skills that turn your AI agent into a careful exam-prep partner: it builds a realistic study roadmap from your syllabus, explains hard concepts and checks you understood them, drills you with practice questions, and turns your mistakes into a revision plan. They help students preparing fo
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ccmy7ZXRLo5y7mAHu8bvDvf98bmV1lACUqL1i0mH3cI)
+
 ### AI Prompts for CV Matching: Fit Your CV to Any Role
 
 Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you adapt one master CV to each vacancy without inventing anything. They cover keyword gaps, summary rewrites, stronger bullet points, cover letter alignment and a final honesty check. They are for anyone sending several applic
