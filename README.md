@@ -1,5 +1,11 @@
 ## Products
 
+### Car Accident Glovebox Kit: Steps, Witnesses, Insurance
+
+Seven printable pages to keep in the car and use after a crash: a roadside steps list, an other-driver details form, a facts page, a witness list, a photo shot list, a calls and claims record, and a costs record. It helps ordinary drivers stay calm, collect what they need at the time, and keep their
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_XbOlJjYTmCK5rfX71Gkspx3dYfLnsmPQ2HLfT0gtmWA)
+
 ### Camping Gear List: Food, Tent, Campsite and Leaving Camp
 
 Seven printable pages for a camping trip: a master gear list, a clothes list, a meal menu with shopping notes, a trip details page, an arrival checklist, a leave-no-trace checklist and an after-trip repair log. It helps families, friends and first-time campers get ready without forgetting the small 
