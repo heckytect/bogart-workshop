@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT with Zapier: Zap Ideas, Formatter, Error Help
+
+A specialist assistant that helps you connect ChatGPT and Zapier. It turns a task you repeat into a clear Zap with a trigger, steps and a written AI instruction, and it helps you clean up data and read error messages. It suits beginners, freelancers and small teams who want to automate without writi
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_8UirGT7QqxYIIojgqsHk1muesevXEclcEOJxG3X8wtd)
+
 ### ChatGPT Prompts for Zalo Style Messages: Casual Vietnamese
 
 Four Agent Skills that help your AI agent draft messages the way people really talk on Zalo: natural casual Vietnamese with the right pronouns, short chat bubbles, and a fitting tone. They reply to incoming messages, loosen stiff text into chat style, write group announcements, and prepare friendly 
@@ -569,12 +575,6 @@ Seven printable pages for April: a month-at-a-glance grid you fill in with the d
 A set of 12 prompts for people whose own work gets wrongly flagged by AI detectors, or who use AI openly and want the final text to sound like them. It helps you find robotic patterns, add your real details, keep proof of your process, and respond calmly to a false flag. It does not help hide AI use
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oaCrRQCQnaX1gGQ4DQk6hAKFyCDAvUNM3YOUo3EGx5r)
-
-### How to Use ChatGPT on iPhone X: Install, Dictate, Shortcuts
-
-A specialist helper for people who own an iPhone X and want to use ChatGPT on it. It checks which route works on your iOS version (the app or Safari), fixes install and login problems, and teaches dictation, Back Tap shortcuts and good everyday prompts. It helps beginners, older users and anyone wit
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qcu0ysiwGAJ6NMrmfpPwJxRl5PiDcVmReLy6Q4d3s8Y)
 
 ### Printable Packing List for a Cruise: Cabin, Outfits, Shore
 
