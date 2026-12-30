@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Zalo Style Messages: Casual Vietnamese
+
+Four Agent Skills that help your AI agent draft messages the way people really talk on Zalo: natural casual Vietnamese with the right pronouns, short chat bubbles, and a fitting tone. They reply to incoming messages, loosen stiff text into chat style, write group announcements, and prepare friendly 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_esgqxLIbDYeOENFvLfkTIUr85phBRpA89lq6B148joL)
+
 ### ChatGPT Prompts zum Lernen: Lernplan, Karten, Quiz
 
 Ein fertiger KI-Assistent, der dir Schritt für Schritt beim Lernen hilft: Er erklärt Stoff einfach, erstellt Karteikarten und Quizfragen und baut einen realistischen Lernplan für deine Prüfung. Er hilft Schülern, Azubis und Studierenden, die aktiv lernen wollen, statt nur Texte zu lesen.
@@ -569,12 +575,6 @@ A set of 12 prompts for people whose own work gets wrongly flagged by AI detecto
 A specialist helper for people who own an iPhone X and want to use ChatGPT on it. It checks which route works on your iOS version (the app or Safari), fixes install and login problems, and teaches dictation, Back Tap shortcuts and good everyday prompts. It helps beginners, older users and anyone wit
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_qcu0ysiwGAJ6NMrmfpPwJxRl5PiDcVmReLy6Q4d3s8Y)
-
-### ChatGPT Prompts for Any Topic: Prompt Maker Kit
-
-A specialist assistant that turns any topic you type, the X in 'ChatGPT prompts for X', into a set of clear, ready-to-use prompts. It asks a few quick questions, writes prompts with role, context, format and limits, then helps you improve them. It helps anyone who is tired of generic prompt lists an
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RuZ7bKFF02dGNRCLl9ZSuXoDqfCcJQJsr2Vpm3PnqKD)
 
 ### Printable Packing List for a Cruise: Cabin, Outfits, Shore
 
