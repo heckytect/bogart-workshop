@@ -24,6 +24,12 @@ Ein fertiger KI-Assistent, der dir Schritt für Schritt beim Lernen hilft: Er er
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_51hI7R1LOhyaiiBHDCJR29JUIXtmSkltEdasu0rqhX1)
 
+### Change of Address Notification Kit: Who to Tell and When
+
+Six printable pages for telling everyone about your new address: a countdown checklist, a sheet for official and money updates, a sheet for home services, a friends and family sheet, a missed mail catch-up page and a page of old and new address details. It helps anyone who is moving house and wants 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_G0OcSbwbo9o4QBOhvI4S3Yz6oOj8cfOm7CUq41z8O67)
+
 ### How to Use ChatGPT in a Zoom Meeting: Before, During, After
 
 Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you get more from Zoom calls. They cover preparing before the call, quick help during it, and turning a transcript or your own jottings into recaps, follow-ups and task lists afterward. Good for remote workers, managers, studen
