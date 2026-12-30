@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tools for Different Purposes: Which One to Use
+
+A specialist assistant that listens to what you want to get done, then points you to the right type of AI tool for that job, explains why, and gives you a ready-to-paste first prompt. It helps beginners, students, small business owners, and busy professionals who are confused by the long list of AI 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5d9MHGMpHzxduVGW08HVx8vqyGcLJhcNEajxK3FhuZr)
+
 ### AI Prompts for Dummies: 12 Easy Fill-in-the-Blank Prompts
 
 Twelve ready-to-paste prompts for ChatGPT, Claude or Gemini that you can use even if you have never typed a prompt before. Just swap the [SQUARE BRACKET] parts for your own details. It helps complete beginners get clear, useful answers for everyday things like emails, explanations, plans, decisions 
