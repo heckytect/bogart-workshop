@@ -6,6 +6,12 @@ Twelve ready-to-paste prompts for ChatGPT, Claude or Gemini that you can use eve
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_06TnavTBu0g6UYEDLQzpO9yf4hG3xB5slgvSK05t3HP)
 
+### AI Zero Shot Prompts: 12 Clear Instructions, No Examples
+
+Twelve fill-in-the-blank zero shot prompts for ChatGPT, Claude or Gemini. Each one gets a useful result from a single clear instruction, with no sample answers needed. It helps beginners, students, and busy workers who want reliable results on the first try.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YyU9tSlZ20ngyGzbgYutq2lWpmLS5lsVJAo252ks8Ad)
+
 ### Zephyr 7B Templates: Chat Format, System Messages, Few-Shot
 
 Four Agent Skills that help your AI agent write correct Zephyr chat templates, design strong system messages, add few-shot examples as real conversation turns, and diagnose bad outputs caused by template mistakes. They help developers, hobbyists and prompt writers who run Zephyr models locally or th
@@ -569,12 +575,6 @@ A printable cheat sheet that shows you how to connect and set up a drawing pad, 
 Six printable pages for tracking a baby's milk feeds, diaper counts, a weekly summary, first foods tried and questions for the doctor. It helps new parents and carers keep one clear record that is easy to share with a partner, grandparent, nanny or health visitor.
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oczflbXlAFQT3SDrjeJytm0AwohPEEAkIc1Gl1KXE1n)
-
-### How to Use ChatGPT in Xcode 26: Swift Prompts and Guide
-
-A specialist assistant that walks you through turning on ChatGPT in Xcode 26 and then using it well: explaining Swift and SwiftUI, reading build errors, drafting unit tests and reviewing changes. It helps beginners, hobbyists and working iOS and Mac developers who want clear steps and better prompts
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_DkVqMQzeu75rOymevMCn9Cud4NRObYcsWUkzB1qRANH)
 
 ### April Calendar Pages: Month View, Events, Reminders
 
