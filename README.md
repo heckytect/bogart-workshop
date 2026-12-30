@@ -1,5 +1,11 @@
 ## Products
 
+### Camping Gear List: Food, Tent, Campsite and Leaving Camp
+
+Seven printable pages for a camping trip: a master gear list, a clothes list, a meal menu with shopping notes, a trip details page, an arrival checklist, a leave-no-trace checklist and an after-trip repair log. It helps families, friends and first-time campers get ready without forgetting the small 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_PWVuaqdg9dpm8GjDE7DWPI6pkOPD62nnSHaHo36GEL4)
+
 ### AI Tools for Different Purposes: Which One to Use
 
 A specialist assistant that listens to what you want to get done, then points you to the right type of AI tool for that job, explains why, and gives you a ready-to-paste first prompt. It helps beginners, students, small business owners, and busy professionals who are confused by the long list of AI 
