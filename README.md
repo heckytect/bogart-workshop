@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for CV Matching: Fit Your CV to Any Role
+
+Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you adapt one master CV to each vacancy without inventing anything. They cover keyword gaps, summary rewrites, stronger bullet points, cover letter alignment and a final honesty check. They are for anyone sending several applic
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mPQsayUWpKk4eZ11qyobhtI6V7DeP8kljw8572a88eD)
+
 ### Prompt Template for Cursor: Rules, Bugs, Refactors, Specs
 
 A specialist assistant that turns a rough idea into a clear, fill-in-the-blanks prompt for the Cursor editor. It helps you write prompts for new features, bug fixes, refactors and project rules files, so Cursor makes smaller, safer changes. It suits beginners, hobby makers and working developers who
