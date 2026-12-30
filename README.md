@@ -1,5 +1,17 @@
 ## Products
 
+### Prompt Template Kit for OpenAI Programming Helper
+
+A specialist assistant that interviews you about a programming job and turns your answers into a complete, fill-in prompt for OpenAI's Codex coding agent: goal, context, limits, checks and the format you want back. It includes ready templates for bug fixes, features, refactors, tests, reviews and pr
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_uFLheRKtTRA4yD1g4AIkMIbmgeC3Jyw75OamA48eBDs)
+
+### How to Use ChatGPT for Clinicians: Privacy-First Prompt Guide
+
+Four Agent Skills that help clinicians use an AI assistant carefully: remove patient identifiers before pasting text, turn your own bullet points into a structured note, write plain-language patient handouts, and appraise a study or answer a clinical question without invented citations. They help do
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_omsNBU9plLog8ExiEoSZLAh9a0T3bbDDjDKbF04YX50)
+
 ### Claude Prompt Templates: Bugs, Refactors, Reviews, Features
 
 Four Agent Skills that interview you briefly and then write a ready-to-paste prompt for Claude Code: one each for fixing a bug, refactoring safely, reviewing changes, and planning a new feature. Each prompt states the goal, scope, limits and how to check the result. They help developers, students an
