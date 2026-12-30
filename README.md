@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Cover Letter: 14 Fill-In Prompts
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that take you from reading a job posting to a finished, honest cover letter. They help job seekers, career changers and first-time applicants write clear, specific letters that sound like themselves, and check the result before sending
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TzZURDBHGf3iSY9hhjxEfHRHrviSSpj7K8wDL1eIqbK)
+
 ### ChatGPT Prompts for Couples: 14 Prompts for Closer Talks
 
 Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help partners talk more kindly, plan time together, share the load fairly, and show appreciation. It is for dating, engaged, married or long-distance couples who want practical, warm help with everyday relationship moments. It is not
