@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Dummies: 12 Easy Fill-in-the-Blank Prompts
+
+Twelve ready-to-paste prompts for ChatGPT, Claude or Gemini that you can use even if you have never typed a prompt before. Just swap the [SQUARE BRACKET] parts for your own details. It helps complete beginners get clear, useful answers for everyday things like emails, explanations, plans, decisions 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_06TnavTBu0g6UYEDLQzpO9yf4hG3xB5slgvSK05t3HP)
+
 ### Zephyr 7B Templates: Chat Format, System Messages, Few-Shot
 
 Four Agent Skills that help your AI agent write correct Zephyr chat templates, design strong system messages, add few-shot examples as real conversation turns, and diagnose bad outputs caused by template mistakes. They help developers, hobbyists and prompt writers who run Zephyr models locally or th
