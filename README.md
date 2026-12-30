@@ -1,5 +1,23 @@
 ## Products
 
+### AI Tool for XRD Analysis: Peaks, Phases, Lattice Fit
+
+Four Agent Skills that help your AI agent work through powder X-ray diffraction data carefully. They check the pattern and its settings, build a peak table with d-spacings, shortlist candidate phases against reference lists you provide, and estimate crystallite size and lattice parameters with the w
+
+9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_4HBdAjHtCjKG4fV0rAaw5khLg1ayzDECY8fdL2Y0oWl)
+
+### ChatGPT Prompts zum Geld verdienen: 14 Ideen und Angebote
+
+14 Fertige Prompts für ChatGPT, Claude oder Gemini, die dir helfen, ein realistisches Nebeneinkommen aufzubauen: von der Fähigkeiten-Inventur über Angebot, Preis und erste Kundennachricht bis zur Seriositätsprüfung. Für Einsteiger, Studierende, Berufstätige und Eltern, die ehrlich und Schritt für Sc
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VC78GB8vvqIlAkOcarGNDtnjctePcMWmaw4As4No0Ho)
+
+### ChatGPT Prompts zur Bilderstellung: 10 Vorlagen für KI-Bilder
+
+Zehn Vorlagen zum Ausfüllen für ChatGPT, Claude oder Gemini, die aus einer vagen Bildidee einen präzisen Prompt für KI-Bildgeneratoren machen. Sie helfen Einsteigern, Selbstständigen und Hobby-Kreativen, Motiv, Stil, Licht und Format klar zu beschreiben und Ergebnisse Schritt für Schritt zu verbesse
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_oavHaWYjIaBF2GGmOtDjgobPA65XjSp9kj94q15SmNv)
+
 ### Best AI Prompts for Career Advice: Pivot, Raise, Direction
 
 A ready-to-set-up AI assistant that guides you through career questions one step at a time: figuring out your direction, changing fields, asking for a raise or promotion, handling a difficult boss, and weighing a new offer. It asks sharp questions first, then gives clear options, scripts and a short
@@ -558,24 +576,6 @@ A set of 12 prompts that help you turn an idea into short videos, posts and capt
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Ectcpsr5VcVU88pHXHMW9rXdX0ESjkpfb5BdK0ftKYh)
 
-### ChatGPT Prompts for Vinted Sellers: 15 Listing Prompts
-
-Fifteen prompts that help you write clear, honest Vinted listings, set sensible prices, answer buyers politely and handle bundles, offers and problems. It helps anyone clearing out a wardrobe or running a small second-hand side business who wants to save time and sell more steadily.
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_DxXQmfRP3tUIFEOiDCJzactgh7f91IbZ43KQf0xgT6Y)
-
-### Prompt Templates for Vibe Coding: AI App Prompt Kit
-
-A specialist assistant that gives you fill-in-the-blank prompt templates for vibe coding, where you describe an app in plain English and an AI tool writes the code. It helps you turn a rough idea into clear prompts, ask for small safe steps, report bugs properly and keep numbered, unchanging version
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_C86NMQz8qqxfB4OBW27Mp9PMMna3gc0X51m4e1CtpmN)
-
-### Vertical Template Sheets: Tall Mon-to-Sun Page Layouts
-
-Seven printable pages with a tall layout where the days run down the page: a seven-row overview, an hour-by-hour sheet, a big task list, meals and shopping, appointments, a Sunday reset checklist and a look-back page. It helps anyone who finds side-to-side calendars cramped and wants to plan a whole
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_iM9SqbJ7Ar3K1XQZZvXKz92afY24fwtEcSpng0dTF3c)
-
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
 Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help boys learn things their way, get unstuck on homework, build hobby projects, practise sports skills, handle nerves and have fun with stories and ideas. It is for boys roughly 10 to 17 and for parents who want a safe, useful way t
@@ -878,7 +878,7 @@ A set of 14 sample prompts for ChatGPT, Claude or Gemini, each written the way a
 
 ### Printable Medication Chart Pack: Schedule, Log, Refills
 
-Eight printable pages for keeping medicines organized: a medicine list, a weekly schedule, a daily check-off, a two-week dose chart, a refill tracker, an appointment notes page, a side effects log and a weekly routine checklist. It helps anyone who takes medicine every day, and family members who he
+Eight printable pages for keeping medicines organized: a medicine list, a weekly schedule, a daily check-off, a two-week dose chart, a refill tracker, an appointment page, a side effects log and a weekly routine checklist. Each page starts with a worked example line so you can see how to fill it in.
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mpean3QZkULCXgq1Vst8itYbwCqhKCugWeHJM0d9Cle)
 
