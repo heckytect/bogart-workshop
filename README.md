@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT for Construction Estimating: Takeoffs, Scope, Bids
+
+Four Agent Skills that help your AI agent support construction estimating: organize quantity takeoffs, find scope gaps before pricing, level subcontractor bids side by side, and write clear bid proposals with clarifications and RFIs. They help estimators, small contractors and project managers work 
+
+8.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_soLIiR9HPCyPKxEsIak7qAaWJu26f1JJjELlZ0oVnPA)
+
 ### ChatGPT for Confidential Information: Redaction Guide
 
 A specialist assistant that helps you decide what should and should not go into ChatGPT or any AI tool, then turns sensitive text into a safe version by removing or replacing names, numbers and identifying details. It helps employees, freelancers, clinicians, managers and small business owners get A
