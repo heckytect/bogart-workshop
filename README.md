@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template for Cursor: Rules, Bugs, Refactors, Specs
+
+A specialist assistant that turns a rough idea into a clear, fill-in-the-blanks prompt for the Cursor editor. It helps you write prompts for new features, bug fixes, refactors and project rules files, so Cursor makes smaller, safer changes. It suits beginners, hobby makers and working developers who
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7qAkxrGzR7OKKsuRhWUhKtC5ZO0krddTumoaB4gDWqo)
+
 ### ChatGPT Prompts for Cover Letter: 14 Fill-In Prompts
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that take you from reading a job posting to a finished, honest cover letter. They help job seekers, career changers and first-time applicants write clear, specific letters that sound like themselves, and check the result before sending
