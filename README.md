@@ -1,5 +1,11 @@
 ## Products
 
+### Metric Units Lab Kit: cm to m for Physics Homework
+
+Four small awk tools that turn a plain list of lengths such as 250 cm or 42 mm into metres, a mixed-unit total, or scientific notation with the sig figs you choose. A checker finds bad lines before you convert. Made for physics students and parents who want the cm to m step done the same way every t
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RnrjzEYnRGQsswsWBT8yVePWhaJZHVDEn0RXO4VctOz)
+
 ### Centimeter to Meter Kit: Metric Shift
 
 Four small awk tools that turn lists of centimeter values into meters, split them into meters plus centimeters, total them, and clean up mixed units like mm, cm and m. They help students, DIY makers, tailors and anyone who has a column of cm numbers and needs meters without a calculator.
