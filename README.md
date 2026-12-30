@@ -1,5 +1,11 @@
 ## Products
 
+### Claude Prompt Templates: Bugs, Refactors, Reviews, Features
+
+Four Agent Skills that interview you briefly and then write a ready-to-paste prompt for Claude Code: one each for fixing a bug, refactoring safely, reviewing changes, and planning a new feature. Each prompt states the goal, scope, limits and how to check the result. They help developers, students an
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_sSKtL47t07ncGq6kjNVrVNT4ngVGLNJShgc9f3Jwaiu)
+
 ### ChatGPT for Canva: Prompts for Posts, Slides and Posters
 
 A ready-to-set-up assistant that turns a few answers about your project into everything you need to build it in Canva: page-by-page text, on-slide wording, colour and font choices, a Bulk Create spreadsheet and a final polish check. It helps small business owners, teachers, students and volunteers w
