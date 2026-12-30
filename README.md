@@ -1,5 +1,11 @@
 ## Products
 
+### Zephyr 7B Templates: Chat Format, System Messages, Few-Shot
+
+Four Agent Skills that help your AI agent write correct Zephyr chat templates, design strong system messages, add few-shot examples as real conversation turns, and diagnose bad outputs caused by template mistakes. They help developers, hobbyists and prompt writers who run Zephyr models locally or th
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_auEDuqF9ZKkGP2XKJzu2Vn49nVtistCpYgOm60UA9MO)
+
 ### ChatGPT with Zapier: Zap Ideas, Formatter, Error Help
 
 A specialist assistant that helps you connect ChatGPT and Zapier. It turns a task you repeat into a clear Zap with a trigger, steps and a written AI instruction, and it helps you clean up data and read error messages. It suits beginners, freelancers and small teams who want to automate without writi
@@ -557,12 +563,6 @@ Six printable pages for tracking a baby's milk feeds, diaper counts, a weekly su
 A specialist assistant that walks you through turning on ChatGPT in Xcode 26 and then using it well: explaining Swift and SwiftUI, reading build errors, drafting unit tests and reviewing changes. It helps beginners, hobbyists and working iOS and Mac developers who want clear steps and better prompts
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_DkVqMQzeu75rOymevMCn9Cud4NRObYcsWUkzB1qRANH)
-
-### ChatGPT Prompts for Women: Life, Money, Health, Confidence
-
-Fourteen ready-to-paste prompts for ChatGPT, Claude or Gemini that help women with everyday life: organising a busy week, handling money, building healthy habits, speaking up with confidence and making time for themselves. It suits anyone who wants practical, friendly AI help without needing to lear
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_AjDgCAOpVTl19VqrOOpZx649S6NfCwu2nU7Kc2XKPIt)
 
 ### April Calendar Pages: Month View, Events, Reminders
 
