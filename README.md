@@ -1,5 +1,11 @@
 ## Products
 
+### AI Zone Tuner: Sharpen Vague Requests Fast
+
+A specialist assistant that takes a rough, vague request and turns it into a clear, ready-to-send AI prompt using a simple four-zone method: Goal, Material, Shape and Check. It asks a few short questions, rewrites your request, and explains what changed so you improve over time. It helps students, w
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_HQPqf0b7t336gExee9bB5dshC7y0XSW0hA8UK39zvFq)
+
 ### ChatGPT Prompts zur Bildbearbeitung: Licht, Farbe, Retusche
 
 Ein Spezial-Assistent, der aus deinem Wunsch einen klaren, sofort nutzbaren Prompt für die Bildbearbeitung mit KI macht: Licht und Farbe verbessern, Hintergründe ändern, Störendes entfernen, Porträts und Produktbilder aufwerten. Er fragt zuerst nach Bild, Ziel und Einsatz und liefert dann Schritt-fü
@@ -575,12 +581,6 @@ Four small awk tools that take a plain points log and turn it into miles. They t
 A specialist assistant that turns your AI chat app into a spoken-language helper. It translates short phrases, shows how to pronounce them, adjusts politeness, and can run a back-and-forth interpreter mode between two people. It helps people who talk with relatives, hosts, coworkers, neighbours or h
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_acvBLiNHSh53JUvXtafOYS6mhVcoIGuQZqsQ23C5iY1)
-
-### ChatGPT Prompts for Vision Board: 14 Dream-to-Goal Prompts
-
-A set of 14 prompts that help you work out what you really want, turn vague wishes into clear goals, choose images and words for your vision board, and keep it useful all year. It helps anyone making a paper, digital or Pinterest-style board who wants it to lead to real action instead of just lookin
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_XMLute9oATe4sOdIkuAQlfpbfQLBYJ9PwPyJF201F8u)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
