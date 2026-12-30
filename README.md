@@ -1,5 +1,11 @@
 ## Products
 
+### Centimeter to Meter Kit: Metric Shift
+
+Four small awk tools that turn lists of centimeter values into meters, split them into meters plus centimeters, total them, and clean up mixed units like mm, cm and m. They help students, DIY makers, tailors and anyone who has a column of cm numbers and needs meters without a calculator.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Vg1Kaw03yODLyXYx3x92pFm8KbLKEDR3fg3UE3uoHNI)
+
 ### How to Use ChatGPT with Zillow: Listings, Rentals, Offers
 
 A specialist AI assistant that helps you make sense of Zillow listings you paste in. It decodes listing wording, compares properties side by side, spots rental red flags, and prepares questions for showings and agents. It suits first-time renters, shoppers and sellers who want clear thinking before 
