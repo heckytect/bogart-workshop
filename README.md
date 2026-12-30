@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts zur Bildbearbeitung: Licht, Farbe, Retusche
+
+Ein Spezial-Assistent, der aus deinem Wunsch einen klaren, sofort nutzbaren Prompt für die Bildbearbeitung mit KI macht: Licht und Farbe verbessern, Hintergründe ändern, Störendes entfernen, Porträts und Produktbilder aufwerten. Er fragt zuerst nach Bild, Ziel und Einsatz und liefert dann Schritt-fü
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_M0U9RYN82EQ4WfkyQAYq5PGGeEjoC4kGc1LUa4ce87V)
+
 ### Beach Vacation Printable Set: Bags, Gear, Fun
 
 Seven printable pages for a beach holiday: a before-you-leave list, a clothing table, a beach bag list, a gear sharing table, sun and first aid items, a food and drinks table, and a spending log. It helps families, couples and friends get everything into the car without last-minute shop trips.
@@ -575,12 +581,6 @@ A specialist assistant that turns your AI chat app into a spoken-language helper
 A set of 14 prompts that help you work out what you really want, turn vague wishes into clear goals, choose images and words for your vision board, and keep it useful all year. It helps anyone making a paper, digital or Pinterest-style board who wants it to lead to real action instead of just lookin
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_XMLute9oATe4sOdIkuAQlfpbfQLBYJ9PwPyJF201F8u)
-
-### ChatGPT for Virtual Interviews: Stories, Camera, Thank-You
-
-Four Agent Skills that help you use ChatGPT honestly and well before, during and after a video interview. They decode the job and likely questions, turn your real experience into short spoken stories, plan your camera, sound and room, and write the thank-you note and debrief. They help job seekers a
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QIkDfFFiFahUnGOxY6fed6QshAjtVKIv9PWEI4FX5at)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
