@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT for Confidential Information: Redaction Guide
+
+A specialist assistant that helps you decide what should and should not go into ChatGPT or any AI tool, then turns sensitive text into a safe version by removing or replacing names, numbers and identifying details. It helps employees, freelancers, clinicians, managers and small business owners get A
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KRokfGda30JHNFKS0TLf4H677zr9VeCjVRwiq1SaK3Y)
+
 ### Prompt Template Kit for OpenAI Programming Helper
 
 A specialist assistant that interviews you about a programming job and turns your answers into a complete, fill-in prompt for OpenAI's Codex coding agent: goal, context, limits, checks and the format you want back. It includes ready templates for bug fixes, features, refactors, tests, reviews and pr
