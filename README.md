@@ -6,6 +6,12 @@ Seven printable pages for a beach holiday: a before-you-leave list, a clothing t
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TB9LJGxnBQX19lk5NqhQFpYhOR2JK6wDzRxdi0ney7k)
 
+### ChatGPT Prompt for Gen Z: Slang, Tone and Voice Rewrites
+
+Four Agent Skills that help your AI agent write for and talk with Gen Z: profile the audience, rewrite text in a natural younger voice, translate slang both ways, and catch try-hard or cringe wording before you post. They help creators, small business owners, teachers, parents and students who want 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ZNyT68yjnHTtO6ZBejo00qsuI7vhRV44CftMp2oB18Q)
+
 ### ChatGPT Prompts Zusammenfassung: 12 Vorlagen auf Deutsch
 
 Zwölf einsetzbare Prompts für ChatGPT, Claude oder Gemini, mit denen du Artikel, Protokolle, E-Mails, Lernstoff und lange Dokumente schnell und zuverlässig zusammenfasst. Sie helfen Studierenden, Berufstätigen und allen, die viel lesen müssen und nichts Wichtiges übersehen wollen. Dazu gibt es eine 
@@ -575,12 +581,6 @@ A set of 14 prompts that help you work out what you really want, turn vague wish
 Four Agent Skills that help you use ChatGPT honestly and well before, during and after a video interview. They decode the job and likely questions, turn your real experience into short spoken stories, plan your camera, sound and room, and write the thank-you note and debrief. They help job seekers a
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QIkDfFFiFahUnGOxY6fed6QshAjtVKIv9PWEI4FX5at)
-
-### Blank Chart Prediction for Virgo Ascendant: Fill-In Pages
-
-Seven printable pages for anyone with a Virgo rising sign who wants to fill in a blank chart and write down their own predictions. It includes a Virgo rising house map, a placements sheet, an aspect list, prediction entries, a transit watch page, a step-by-step walk-through and a yearly scorecard. I
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GgQCWmCnze6m7Uny6wyg950egq07R6weeOEdq2Zow0Y)
 
 ### ChatGPT Prompts for Boys: 14 Fun, Smart Prompts for Teens
 
