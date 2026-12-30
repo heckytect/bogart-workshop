@@ -1,5 +1,11 @@
 ## Products
 
+### Beach Vacation Printable Set: Bags, Gear, Fun
+
+Seven printable pages for a beach holiday: a before-you-leave list, a clothing table, a beach bag list, a gear sharing table, sun and first aid items, a food and drinks table, and a spending log. It helps families, couples and friends get everything into the car without last-minute shop trips.
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TB9LJGxnBQX19lk5NqhQFpYhOR2JK6wDzRxdi0ney7k)
+
 ### ChatGPT Prompts Zusammenfassung: 12 Vorlagen auf Deutsch
 
 Zwölf einsetzbare Prompts für ChatGPT, Claude oder Gemini, mit denen du Artikel, Protokolle, E-Mails, Lernstoff und lange Dokumente schnell und zuverlässig zusammenfasst. Sie helfen Studierenden, Berufstätigen und allen, die viel lesen müssen und nichts Wichtiges übersehen wollen. Dazu gibt es eine 
