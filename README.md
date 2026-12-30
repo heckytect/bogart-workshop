@@ -1,5 +1,11 @@
 ## Products
 
+### Used Travel Trailer Buying Kit: Inspection and Deal Pages
+
+Seven printed pages to carry when you look at a used travel trailer: questions for the seller, outside and inside inspection lists, a systems and repair-cost table, a sheet to log each trailer you see, a paperwork list and an offer worksheet. It helps first-time and returning buyers stay calm, spot 
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_uU9ENqBqZSbs3FJJHq6Pm6yEi3RWqNxCSQClo1ABttB)
+
 ### Used Car Buying Printables: Inspection, Drive, Price Notes
 
 Seven printable pages for buying a used car: a shortlist table, seller questions, a walk-around inspection list, test drive notes, a problems log, a true cost comparison and a paperwork list. It helps first-time buyers and anyone who wants to stay calm, compare cars fairly and avoid forgetting thing
