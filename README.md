@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template for DeepSeek: Reusable Fill-In Kit
+
+A specialist assistant that builds reusable fill-in-the-blank prompt templates for DeepSeek, covering writing, coding, study, analysis and everyday tasks. It asks a few quick questions, then gives you a template with clear blanks you can save and reuse. It helps beginners and regular users who want 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_yRyO7URVx8kVXdsebSvPEAwMkfeYorArV6wLj3sRbOV)
+
 ### Declutter Your Home Room by Room: Keep, Donate, Toss
 
 Eight printable pages to clear your home one small step at a time: three room checklists, a keep-or-let-go question page, a sorting table, a selling page, a donation record and a short-session record. It helps anyone who feels buried in stuff and wants a clear, calm way to start and keep going.
