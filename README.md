@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompt Zoom Out: Step Back and See the Bigger View
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you zoom out: step back from a stuck problem, a big decision, a conflict or a pile of text and see the wider picture. Twelve are for thinking and planning, and two help you write a zoom-out shot for an AI image or video tool.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KhcB0wgLRDDDOwiqBQG3NAQfxdp1BIrxQN5jg4G28US)
+
 ### AI Prompt for Zombie Stories: Characters, Worlds, Survival
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you develop zombie fiction. They cover premises, outbreak rules, survivors, settlements, chase tension, outlines, tabletop sessions, comedy and feedback on your draft. Good for novelists, hobby storytellers, tabletop game mas
@@ -611,12 +617,6 @@ Four Agent Skills that help you write reusable prompt templates with clear fill-
 Four Agent Skills that help you plan a bathroom remodel with an AI agent. They turn your wishes into a clear scope of work, line up contractor quotes so you can compare them fairly, map out the order and timeline of the job, and keep a decision log for tile, fixtures and finishes. They help homeowne
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_knT9JdSRffywj3T76QCKSh4fIcXzxX4mRsywJ0HYhid)
-
-### IbisPaint X Stabilizer Settings: Smooth Lines Cheat Sheet
-
-A printable cheat sheet that shows how to find and use the stabilizer in ibisPaint X to get smooth, steady lines. It has starting values for different jobs, a quick test routine, fixes for common problems and a log to record your best settings. It helps beginners drawing with a finger or a stylus on
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_q90UL74leTkkj7uBqtY2jPtAAw2ScsrRZ12H608djGF)
 
 ### Baht to Peso Money Kit: Trip Amounts Made Clear
 
