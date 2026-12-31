@@ -24,6 +24,12 @@ Four small awk tools that turn lists of centimeter values into meters, split the
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Vg1Kaw03yODLyXYx3x92pFm8KbLKEDR3fg3UE3uoHNI)
 
+### AI Prompting for Ziplines: Tour Prompts and Questions
+
+A specialist assistant that helps you choose a zipline tour, prepare for it, and ask the operator the right questions before you book. It turns a vague idea like 'we want a zipline on holiday' into a clear shortlist, a question list, and a day plan. It suits first-time riders, nervous riders, famili
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_HTxmuFfwhx00zfGC7AsM2osnonTcIZ2FFkLP44CMIG5)
+
 ### How to Use ChatGPT with Zillow: Listings, Rentals, Offers
 
 A specialist AI assistant that helps you make sense of Zillow listings you paste in. It decodes listing wording, compares properties side by side, spots rental red flags, and prepares questions for showings and agents. It suits first-time renters, shoppers and sellers who want clear thinking before 
@@ -611,12 +617,6 @@ Seven printable pages for laying out your whole week by the hour: an hourly grid
 Four small awk tools that turn a plain list of Thai baht amounts into Philippine pesos. They convert line by line, subtract exchange fees, total spending by category, and rank money changers by how many pesos you get. Useful for travellers and remote workers who handle baht and pesos and want a clea
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VKFMQ2aGGBs67v36v3LfqaRjjbhgMI5YayCMS3PRoyc)
-
-### Food Chart for Weight Loss: Calorie Counts and Diary
-
-Six printable pages: a food calorie chart with common portions, a lighter swaps list, a daily food diary, a two-week meal menu, a 12-week weigh-in sheet and a shopping checklist. It helps anyone who wants to see what they eat, make easier food choices and keep a steady record on paper.
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_QQCJFSSxIz5HE95pFMuS74NPn4P5zvDsqzFW32W3kK8)
 
 ### Baby Registry Starter Pages: Must-Haves, Prices, Gifts
 
