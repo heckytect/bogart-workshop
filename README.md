@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Dogs: Puppy, Behavior, Vet, Grooming
+
+14 ready-to-use prompts for ChatGPT, Claude or Gemini that help dog lovers plan a puppy's first weeks, train good habits, prepare for vet visits, set up routines, and brief a sitter. It helps new and experienced dog people who want clear, practical, kind answers and a short guide on how to use them 
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_lBnclhLJbQKGKcwWubrEWPxB21uKDPApgNY4A1Wfrt5)
+
 ### ChatGPT Prompts for Diwali: Greetings, Menus, Party Ideas
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you plan Diwali: the timeline, home preparation, greetings, menus, gifts, decor, hosting and thank-you notes. They are for busy families, first-time hosts, people celebrating far from home, and colleagues or neighbours who wa
