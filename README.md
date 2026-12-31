@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Diwali: Greetings, Menus, Party Ideas
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you plan Diwali: the timeline, home preparation, greetings, menus, gifts, decor, hosting and thank-you notes. They are for busy families, first-time hosts, people celebrating far from home, and colleagues or neighbours who wa
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_8PUVvMLtNMH48PYMk4lroP8Jg8db0dq2m0uS52NmpcO)
+
 ### How to Use ChatGPT for Discount Codes: Coupon Finder Guide
 
 A specialist assistant that shows you how to use ChatGPT to save money online without falling for fake codes. It builds a checklist of legitimate places to look for a store's offers, helps you compare real deals, spots coupon scams, and writes polite messages asking for a discount. It helps everyday
