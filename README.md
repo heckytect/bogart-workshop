@@ -1,5 +1,11 @@
 ## Products
 
+### Salesforce Prompt Template Deployment: Sandbox Release Kit
+
+Three Agent Skills that help your AI agent write Salesforce prompt templates with clean merge fields, map every dependency before a release, and verify the template after it lands in the target org. They help admins, developers and consultants who move prompt templates from sandbox to a live org and
+
+9.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0aFKJNpi9LusJSrVzI5wU1mBgNybCw5m0gJV20FQAyO)
+
 ### How to Use ChatGPT for Decorating a Room: Prompts & Guide
 
 Four Agent Skills that turn your AI agent into a patient room-decorating helper. They gather a clear brief about your room, propose three distinct looks, build a prioritized shopping list that fits your money, and give a step-by-step order of work plus a fixes check for a room that feels off. They h
