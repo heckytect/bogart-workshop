@@ -12,6 +12,12 @@ Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you z
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KhcB0wgLRDDDOwiqBQG3NAQfxdp1BIrxQN5jg4G28US)
 
+### AI Tools for DevOps: Incident Triage, Runbooks, Postmortems
+
+Four Agent Skills that help your AI agent with everyday DevOps and on-call work: triage an incident from alerts and logs, diagnose failing CI pipelines, review infrastructure changes for risk, and write runbooks and blameless postmortems. They help DevOps engineers, SREs, developers on call and smal
+
+7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ns8SbPkEeBtvsYITW7ASUuXzABfXO2jMIUurp28LXMt)
+
 ### AI Prompt for Zombie Stories: Characters, Worlds, Survival
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you develop zombie fiction. They cover premises, outbreak rules, survivors, settlements, chase tension, outlines, tabletop sessions, comedy and feedback on your draft. Good for novelists, hobby storytellers, tabletop game mas
