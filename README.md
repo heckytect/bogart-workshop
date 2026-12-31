@@ -1,5 +1,11 @@
 ## Products
 
+### Declutter Your Home Room by Room: Keep, Donate, Toss
+
+Eight printable pages to clear your home one small step at a time: three room checklists, a keep-or-let-go question page, a sorting table, a selling page, a donation record and a short-session record. It helps anyone who feels buried in stuff and wants a clear, calm way to start and keep going.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_OdukNbktR7fj6RTNuvJssI1HfeJeIRx1BPf5Z3IHATF)
+
 ### Debt Payoff Pages: Snowball Order and Payment Diary
 
 Seven printable pages for paying off debt: a list of every debt, a snowball order page, a payment diary, a month-end totals page, milestones with rewards, a monthly routine checklist and a calls and letters record. It helps anyone with credit balances, loans or bills owed who wants to see the full p
