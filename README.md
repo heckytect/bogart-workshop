@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompt for Zombie Stories: Characters, Worlds, Survival
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you develop zombie fiction. They cover premises, outbreak rules, survivors, settlements, chase tension, outlines, tabletop sessions, comedy and feedback on your draft. Good for novelists, hobby storytellers, tabletop game mas
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wu8eVaauUfN5nSacPbuQZC4Eu8OXIYDzbtlSC22KKKA)
+
 ### Prompt Template for DeepSeek: Reusable Fill-In Kit
 
 A specialist assistant that builds reusable fill-in-the-blank prompt templates for DeepSeek, covering writing, coding, study, analysis and everyday tasks. It asks a few quick questions, then gives you a template with clear blanks you can save and reuse. It helps beginners and regular users who want 
@@ -611,12 +617,6 @@ Four Agent Skills that help you plan a bathroom remodel with an AI agent. They t
 A printable cheat sheet that shows how to find and use the stabilizer in ibisPaint X to get smooth, steady lines. It has starting values for different jobs, a quick test routine, fixes for common problems and a log to record your best settings. It helps beginners drawing with a finger or a stylus on
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_q90UL74leTkkj7uBqtY2jPtAAw2ScsrRZ12H608djGF)
-
-### Agenda Template With Times: Hourly Pages for Busy Lives
-
-Seven printable pages for laying out your whole week by the hour: an hourly grid, a half-hour grid for crowded weeks, a single-day page, a fixed commitments list, a task list with start times, an hours budget and a Sunday setup checklist. It helps students, parents, workers and anyone who wants to s
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_NcQkWnJb4iX5e3t3Ac5Z1XxvTHZS6TBIftYkj321aOJ)
 
 ### Baht to Peso Money Kit: Trip Amounts Made Clear
 
