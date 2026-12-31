@@ -1,5 +1,11 @@
 ## Products
 
+### Print Your Own Organizer Book: Year, Week and Daily Pages
+
+Eight printable pages you can put together into your own paper organizer book: a year overview, a birthdays page, weekly and daily pages, an errands page, a bills page, a weekly meal page and a setup checklist. It helps anyone who likes writing things down by hand and wants a simple book they can pr
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_YEQ6nYjV6KDiG95x1GtilWb1FmnY268li4eDe12v90o)
+
 ### ChatGPT Prompts for Dogs: Puppy, Behavior, Vet, Grooming
 
 14 ready-to-use prompts for ChatGPT, Claude or Gemini that help dog lovers plan a puppy's first weeks, train good habits, prepare for vet visits, set up routines, and brief a sitter. It helps new and experienced dog people who want clear, practical, kind answers and a short guide on how to use them 
