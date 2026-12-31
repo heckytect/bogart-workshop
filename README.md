@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template Definition and Download: Fill-In Kit
+
+A specialist assistant that explains what a prompt template is in plain words and gives you ready-to-copy fill-in templates. It also builds custom templates for your own tasks and tidies the ones you already have. It helps beginners, students, workers and small business owners get better AI answers 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_uDMtLubcnlrYzSbXKTp8FBo0DEQm2qzWNwUAb4YU0Qn)
+
 ### Print Your Own Organizer Book: Year, Week and Daily Pages
 
 Eight printable pages you can put together into your own paper organizer book: a year overview, a birthdays page, weekly and daily pages, an errands page, a bills page, a weekly meal page and a setup checklist. It helps anyone who likes writing things down by hand and wants a simple book they can pr
