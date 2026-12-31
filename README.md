@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Discount Codes: Coupon Finder Guide
+
+A specialist assistant that shows you how to use ChatGPT to save money online without falling for fake codes. It builds a checklist of legitimate places to look for a store's offers, helps you compare real deals, spots coupon scams, and writes polite messages asking for a discount. It helps everyday
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_laNTktDoZURn4YnFes6hjuhwupkeN5ve3ECGS3S10Tm)
+
 ### Zsh Themes: Terminal Look, Colors, Git Status
 
 Four Agent Skills that help your AI agent design a custom zsh look, add git branch and status info, choose between Oh My Zsh, Powerlevel10k, Starship and plain zsh, and fix slow or broken terminals. They help developers, students and Mac or Linux users who want a clean, readable terminal without tri
