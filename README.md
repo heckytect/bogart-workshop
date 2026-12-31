@@ -1,5 +1,11 @@
 ## Products
 
+### Zsh Themes: Terminal Look, Colors, Git Status
+
+Four Agent Skills that help your AI agent design a custom zsh look, add git branch and status info, choose between Oh My Zsh, Powerlevel10k, Starship and plain zsh, and fix slow or broken terminals. They help developers, students and Mac or Linux users who want a clean, readable terminal without tri
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ZoU1jbFDcK6G5uVm9LXVMUJ0F71qsUOi7ECTB3WibAc)
+
 ### AI Prompt Zoom Out: Step Back and See the Bigger View
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you zoom out: step back from a stuck problem, a big decision, a conflict or a pile of text and see the wider picture. Twelve are for thinking and planning, and two help you write a zoom-out shot for an AI image or video tool.
@@ -605,12 +611,6 @@ Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that push the cha
 This assistant turns any task you describe into a fill-in-the-blank prompt template. It also gives you a matching list of ready options for each blank, such as tones, audiences, formats and lengths, so you pick instead of invent. It helps anyone who writes the same kind of prompt again and again: ma
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wFF4JawqJ9fPKLouukCxEKTF1b63V4oOhugNC3kGsU5)
-
-### Prompt Template Hub: Draft, Fill-in and Tidy Prompts
-
-Four Agent Skills that help you write reusable prompt templates with clear fill-in fields, handle templates that take a list of related items, keep a growing set of templates tidy in one shared place, and test each template before you rely on it. They help anyone who reuses prompts at work, in a tea
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_CorK9MIeYtm76ckLUF9dHLORRDWaFZWHuHuSZ2DKY3v)
 
 ### How to Use ChatGPT for Bathroom Remodel: Scope and Quotes
 
