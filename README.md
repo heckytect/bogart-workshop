@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Decorating a Room: Prompts & Guide
+
+Four Agent Skills that turn your AI agent into a patient room-decorating helper. They gather a clear brief about your room, propose three distinct looks, build a prioritized shopping list that fits your money, and give a step-by-step order of work plus a fixes check for a room that feels off. They h
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Y1sQEX2acdV3uuaTrlqVtrqKUVlHapC4AYIQm2Jk671)
+
 ### Prompt Template Definition and Download: Fill-In Kit
 
 A specialist assistant that explains what a prompt template is in plain words and gives you ready-to-copy fill-in templates. It also builds custom templates for your own tasks and tidies the ones you already have. It helps beginners, students, workers and small business owners get better AI answers 
