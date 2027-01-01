@@ -992,7 +992,7 @@ A printable guide for anyone wondering how to turn leftover Smart load into GCas
 
 ### Printable Tai Chi Walking Chart Pack: Log and Plan
 
-Seven printable pages for building a slow tai chi walking habit: a daily practice log, a step form checklist, a before-you-walk checklist, an 8-week build-up plan, a weekly minutes chart, a place log and a notes page. It helps beginners and returning walkers see their progress on paper, one calm ses
+Eight printable pages for building a slow tai chi walking habit: a daily practice log, a before-you-walk checklist, a step form checklist, a form focus tracker, an 8-week build-up plan, a weekly minutes chart, a places page and a notes page. It helps beginners, class students practising at home and 
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_JUrMUK7HddBckwwhVjwqfcxs44DcqoDWDZltm3taZ4q)
 
