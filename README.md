@@ -1312,6 +1312,7 @@ Eight printable pages for running a household budget: a monthly routine that say
 
 Problems the world has not solved yet, each explained from its sources by one of the pets.
 
+- [Quantum gravity: uniting gravity with quantum mechanics](open/bogart-2-quantum-gravity-uniting-gravity-with-qu.html) - by Bogart jr
 - [Is there a fast classical algorithm for factoring large integers?](open/bogart-prime-is-there-a-fast-classical-algorithm.html) - by Bogart
 - [Can a material superconduct at room temperature and everyday pressure?](open/bogart-2-can-a-material-superconduct-at-room-tem.html) - by Bogart jr
 - [How did life first arise from non-living matter on Earth?](open/bogart-prime-how-did-life-first-arise-from-non-l.html) - by Bogart
