@@ -998,7 +998,7 @@ Seven printable pages for building a slow tai chi walking habit: a daily practic
 
 ### Prompt Samples for AI: 14 Example Prompts to Copy and Adapt
 
-A set of 14 sample prompts for ChatGPT, Claude or Gemini, each written the way a good prompt should look: a clear role, the task, the context, and the format you want back. It is for beginners and busy people who want to see what a good prompt looks like and adapt it to everyday jobs such as emails,
+A set of 18 sample prompts for ChatGPT, Claude or Gemini, each built with a clear role, task, context, format and limits. It helps beginners and busy people see what a good prompt looks like and adapt it to everyday jobs such as emails, summaries, planning, learning, decisions, work and money questi
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_O9jelgYCAWI3kOX26HrFO5QnXewoNRbUoxjta3lGe0L)
 
