@@ -962,7 +962,7 @@ Eight printable pages for families with children aged about 4 to 12: a weekly ch
 
 ### Printable Blood Pressure Log: Chart for Daily Readings
 
-Eight printable pages for writing down home blood pressure readings: a daily log, a morning and evening weekly chart, a weekly average sheet, a lifestyle notes page, a medicine log, a before-you-measure checklist, an appointment prep checklist and a visit notes page. It helps anyone who checks their
+Eight printable pages for recording home blood pressure readings: a daily log, a morning and evening weekly chart, a weekly average sheet with the sums worked out step by step, a lifestyle notes log, a medicine log, a measuring checklist, an appointment prep checklist and a visit notes page. It help
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_T6lDPHTEtNKsbIt3FlR8rT0qnrLDFQCd2q8ab17HCQC)
 
