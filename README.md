@@ -1160,7 +1160,7 @@ A pack of 18 fill-in-the-blank prompts for AI image generators and chatbots that
 
 ### How to Use ChatGPT for Astrology: 12 Prompt Pack
 
-A pack of 18 ready-to-paste prompts that help you use a chatbot to learn astrology, understand your birth chart, plan a calm week, explore compatibility and write astrology content. It is for curious beginners, hobbyists, journal-keepers and creators who want clear, honest and thoughtful astrology h
+A pack of 20 ready-to-paste prompts that show you how to use ChatGPT, Claude or Gemini for astrology: set up a careful tutor, understand your birth chart, spot patterns, plan a calm week, explore compatibility and write astrology content. It is for curious beginners, hobbyists, journal-keepers and c
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_VeNx3oDKNIn6OnV7m122CfI9935PgHa2m2M4C2IWlg1)
 
