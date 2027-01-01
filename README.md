@@ -1154,7 +1154,7 @@ Eight printable pages for changing millimeters to inches and back: a 1 to 24 mm 
 
 ### Prompt Examples for AI Image Generator: 12 Templates
 
-A pack of 18 fill-in-the-blank prompts for AI image generators and chatbots that can make pictures. It covers product shots, portraits, landscapes, logos, illustrations, interiors, food, social graphics, and more, plus helpers that turn a rough idea into a prompt, fix a disappointing result, build a
+A pack of 20 fill-in-the-blank prompts for AI image generators and chatbots that can make pictures. It covers product shots, portraits, landscapes, logos, illustrations, interiors, food, social graphics, and more, plus helpers that turn a rough idea into a prompt, fix a disappointing result, build a
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Her0JzmT3JZNbpl2YPPLDfi0JApUQQmDKzffq3xc7kt)
 
