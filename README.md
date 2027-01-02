@@ -1,5 +1,11 @@
 ## Products
 
+### Cruise Ship Essentials: Bags, Cabin, Shore Trips, Tips
+
+Eight printable pages for getting ready for a cruise: a countdown list, a documents log, a bag and clothing list, a cabin items list, a port stop planner, a daily schedule, a spending log and a going-home list. It helps first-time and returning cruisers keep everything in one place on paper.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_7kgn2kn0aCURMjf8BXRmeNPI9iHHdcQ3BYWLL4GCSOs)
+
 ### ChatGPT for Boys: Hobbies, Sports, Gaming, Friends
 
 A set of 14 fill-in prompts that boys (about 9 to 17) can use with ChatGPT, Claude or Gemini to find hobbies, improve at sports, design games, build projects, handle nerves and talk to friends and family. It also helps parents who want to set their son up with safe, useful ways to use an AI chatbot.
@@ -665,12 +671,6 @@ A specialist assistant that helps adults understand betting odds, convert betwee
 Eight printable pages for following a World Cup: group standings tables for up to 12 groups, a knockout bracket sheet, a last-16-to-final sheet, a match score log, a friends prediction contest, a top scorers log and a watch party checklist. It helps fans, friends and households who want one clear pa
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0iKInie9n0ALkUs1ZHQcaNGS7apxCypjFi87P0vNqny)
-
-### ChatGPT Prompts for Weight Loss Female: 14 Realistic Prompts
-
-Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help women set realistic weight loss goals, build simple meals, fit movement into a busy life, handle cravings and stay steady. It is for adult women who want a kind, practical, non-extreme approach and a better conversation with 
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_g3xfWr3Qq7h83zFtfBnkQlmr4HJ6SvAVqr16a02mknK)
 
 ### Prompt Templates for Amazon Bedrock: Variables and Tests
 
