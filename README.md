@@ -1,5 +1,11 @@
 ## Products
 
+### DOCX to PDF: Queue, Names and Verify Tools
+
+Five small awk tools that prepare and verify a batch DOCX to PDF conversion from a plain file listing. They pick out the real Word files, flag risky file names, find name collisions, print ready-to-run LibreOffice commands, and afterwards show which files still have no PDF. They help anyone converti
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_H0Y5PKaANwPNhbmrCvBJ0Dihlh2BfQLQiBNq32o0BEw)
+
 ### Diaper Chart for Infants and Toddlers: Daily Diaper Log
 
 Seven printable pages for recording diaper changes in a home or small group setting: a daily log, a weekly count, a supply tracker, a parent report slip, a station cleaning checklist, a potty training log and a rash watch log. It helps home providers, nannies, small centre staff and parents who shar
