@@ -12,6 +12,12 @@ A specialist assistant that explains the main kinds of popular AI tools in plain
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_OSmoOZsjkELsDm0QpZ1ctzMzf6QazQdcOo2LX3giKL1)
 
+### AI Prompts for Email Management: Inbox Sorting and Drafts
+
+A specialist assistant that helps you sort a crowded inbox, decide what needs action, draft clear replies, and build simple email habits. You paste in emails or describe your inbox, and it gives you priorities, ready-to-send drafts, and a repeatable routine. It suits busy employees, freelancers, sma
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mG7zv9Xwv7cARMaNgbTlLIO8keWDuJNsoWrHI227IZL)
+
 ### ChatGPT Prompts for Ecommerce Website: 15 Store Prompts
 
 Fifteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you plan, write and improve an online store website. They cover store positioning, site structure, homepage, product and category pages, policies, FAQs, emails, checkout review and a launch checklist. Good for new store owners
