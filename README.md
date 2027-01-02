@@ -1,5 +1,11 @@
 ## Products
 
+### Bedrock Templates: Fill-In Kits for Amazon AI Models
+
+Twelve ready-to-use prompts that help you draft, tidy and test the prompt templates you put into Amazon Bedrock: system instructions, variable slots, RAG answers, extraction, classification, agent instructions and guardrail wording. It helps developers, analysts and product teams who are new to Bedr
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_35uQEofSJpBWOcKnu3PhyHB2xV35D3AwImHJR3aoHli)
+
 ### Daily Task Template: Priorities, Hours and Wrap-Up
 
 Seven printable pages for running your day on paper: a daily task page with priorities, an hour by hour schedule, a brain dump sorter, a waiting-on and carry-over page, a weekly repeat grid, a start and finish routine, and a weekly wrap-up. It helps students, workers, parents and anyone who wants on
@@ -659,12 +665,6 @@ A specialist assistant that helps you write, structure and test reusable prompt 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you write wedding invitations, save-the-dates, RSVP cards, dress code lines and polite notices for tricky situations. It is for couples, parents and friends who are staring at a blank card and want clear, warm wording in the 
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_MnCwvRTIFGKu36ET7DmDjh3b6QpGAw80XeIxy2sgQpA)
-
-### AI Prompts for Websites: Pages, SEO, Wireframes, Launch
-
-A ready-to-set-up assistant that turns a few answers about your business into tested prompts and drafts for every part of a website: page plans, wording, wireframe outlines, SEO basics, and a launch check. It helps small business owners, freelancers and first-time site builders who do not know what 
-
-7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_9Xouv30wcQ7PAA0D4ciBCW0ZXT9DZCAuJIJwh3oLVmZ)
 
 ### Best AI Prompts for Beautiful Women: Looks, Heroines, Glow
 
