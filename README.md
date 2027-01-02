@@ -18,6 +18,12 @@ Seven printable pages for recording diaper changes in a home or small group sett
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hEE7lBNDg9xD5NR4jEJN1jUeqKcDPbEcY6INl0LVncp)
 
+### Avoid AI Detection and Plagiarism Flags with ChatGPT
+
+Four Agent Skills that help you keep your writing your own, catch accidental plagiarism, paraphrase and cite sources properly, and respond calmly if an AI detector wrongly flags your work. They do not disguise AI text. They help students, writers and professionals follow the rules and show honest wo
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_W0Jt18MRLQO0HkLurmArhDpAA5ohRFOv20aU83YN0gF)
+
 ### How to Use Mesh Stabilizer in Embroidery: Cheat Sheet
 
 A printable cheat sheet for machine embroidery beginners who bought no-show or cut-away mesh stabilizer and are not sure how to use it. It covers when to choose mesh, how to hoop and fuse it, how to trim it, what goes wrong, and a log to record your results.
@@ -683,12 +689,6 @@ Twelve ready-to-paste prompts for ChatGPT, Claude or Gemini that help you unders
 A specialist assistant that writes clear, ready-to-paste prompts for changing, removing or replacing the backdrop of a picture in any AI image tool. It asks what you have and what you want, then gives you a main prompt, an avoid line, and fixes for common problems like rough edges and mismatched lig
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_lnJ7vssvHlZ1qgG8AQkeXx2tLSTCo9jSB2BV13z7qTM)
-
-### WPS to PDF: Rename, Route and Verify Kit
-
-Four small awk tools that organise a pile of WPS Office files before and after you export them to PDF. They count what kinds of files you have, make safe PDF names, tell you which app to open for each file, and check which files still have no PDF. Useful for anyone who has received a folder of .wps,
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Zq9gtOJgewSrfopAEjYAeCxfuDuXmrivDKGpX4JOoD4)
 
 ### How to Use ChatGPT for Betting: Odds and Risk Explainer
 
