@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Explaining Topics: 14 Simple Prompts
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you get clear explanations of any topic, or explain one to someone else. They suit curious learners, parents, teachers, and anyone who has to make a complex idea understandable.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_C48t0QlceJ2exJcWhiryigTu5Zt7D0YGiNBuf4XGSVz)
+
 ### Prompt Templates for Execute Permission Sets: 12 Prompts
 
 Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you plan, write, explain, test and document permission sets that include execute rights. They suit admins, developers, team leads and support staff who must decide who may run a script, function, flow, job or program, and who w
