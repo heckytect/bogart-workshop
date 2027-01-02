@@ -1,5 +1,11 @@
 ## Products
 
+### Mediterranean Diet Chart: Weekly Servings, Menus, Shopping
+
+Seven printable pages for eating the Mediterranean way: a food group chart, a weekly servings tally, a weekly menu, a shopping list, a swap chart, a pantry checklist and a new recipe page. It helps beginners and busy families turn a general idea into a simple routine they can stick on the fridge.
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_sdIXcjfDQQkbUFKGRAtsid3U01iZeUYXPSitQ19TRNM)
+
 ### Kidney Diet Chart: Daily Intake, Labs and Meal Pages
 
 Eight printable pages for a kidney diet: your daily limits, a daily food and drink chart, a two-week salt and fluid chart, food lists, meal ideas, a lab record, a label checklist and appointment questions. It helps people with kidney problems and the family who cook for them. You fill in the numbers
