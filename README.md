@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use Mesh Stabilizer in Embroidery: Cheat Sheet
+
+A printable cheat sheet for machine embroidery beginners who bought no-show or cut-away mesh stabilizer and are not sure how to use it. It covers when to choose mesh, how to hoop and fuse it, how to trim it, what goes wrong, and a log to record your results.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_XenKPnZlWGB4Vo9pZvnk9rWgq65p14Ssz6M3d2y8zPb)
+
 ### Cruise Ship Essentials: Bags, Cabin, Shore Trips, Tips
 
 Eight printable pages for getting ready for a cruise: a countdown list, a documents log, a bag and clothing list, a cabin items list, a port stop planner, a daily schedule, a spending log and a going-home list. It helps first-time and returning cruisers keep everything in one place on paper.
@@ -665,12 +671,6 @@ Four small awk tools that organise a pile of WPS Office files before and after y
 A specialist assistant that helps adults understand betting odds, convert between odds formats, spot the bookmaker's margin, and keep honest records of their bets. It does not promise winners or tell you what to bet. It helps you think clearly, set limits and avoid common traps. It is for casual spo
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GvKYJ1tuC6sFOCspZVHLPxZn5AjgbjP0Yn2JO3yHulv)
-
-### World Cup Wall Chart: Groups, Bracket and Score Pages
-
-Eight printable pages for following a World Cup: group standings tables for up to 12 groups, a knockout bracket sheet, a last-16-to-final sheet, a match score log, a friends prediction contest, a top scorers log and a watch party checklist. It helps fans, friends and households who want one clear pa
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_0iKInie9n0ALkUs1ZHQcaNGS7apxCypjFi87P0vNqny)
 
 ### Prompt Templates for Amazon Bedrock: Variables and Tests
 
