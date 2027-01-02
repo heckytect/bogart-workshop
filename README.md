@@ -1,5 +1,11 @@
 ## Products
 
+### Degrees to Radians: Angle Math Pocket Tools
+
+Five small command-line tools that convert angles between degrees and radians, write common angles as fractions of pi, wrap angles into a standard range, and turn decimal degrees into degrees, minutes and seconds. They help students, programmers and makers who work with angles and want quick, checka
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_KF3NNUPDlriTXrk9sIF1baM7Xw07UOFI76EcB3Ekvd4)
+
 ### Bedrock Templates: Fill-In Kits for Amazon AI Models
 
 Twelve ready-to-use prompts that help you draft, tidy and test the prompt templates you put into Amazon Bedrock: system instructions, variable slots, RAG answers, extraction, classification, agent instructions and guardrail wording. It helps developers, analysts and product teams who are new to Bedr
