@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Templates for Execute Permission Sets: 12 Prompts
+
+Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you plan, write, explain, test and document permission sets that include execute rights. They suit admins, developers, team leads and support staff who must decide who may run a script, function, flow, job or program, and who w
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_egZyLvNU5ncmPgIFjOEMIrjFEQNDppuwMyNjf4PYbjU)
+
 ### Prompt Template for Software Engineer: Debug, Commit, Incident
 
 Four Agent Skills that give your AI agent reliable prompt templates for everyday engineering work: debugging a failing bug, writing commit messages and pull request descriptions, running incident notes and postmortems, and turning any repeated task into your own fill-in template. They help software 
