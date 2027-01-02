@@ -1,5 +1,11 @@
 ## Products
 
+### Popular AI Tools Explained: Which One Suits You
+
+A specialist assistant that explains the main kinds of popular AI tools in plain words, such as chat assistants, AI search, image makers, writing aids, coding aids, transcription and translation. It asks what you want to get done, suggests the kind of tool that fits, and helps you try it safely. It 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_OSmoOZsjkELsDm0QpZ1ctzMzf6QazQdcOo2LX3giKL1)
+
 ### ChatGPT Prompts for Ecommerce Website: 15 Store Prompts
 
 Fifteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you plan, write and improve an online store website. They cover store positioning, site structure, homepage, product and category pages, policies, FAQs, emails, checkout review and a launch checklist. Good for new store owners
@@ -677,12 +683,6 @@ Four Agent Skills that help you get a clean, natural blur behind a person, pet o
 Four small awk tools that turn binary into hexadecimal, hexadecimal back into binary, regroup bits into readable nibbles and bytes, and read hex values as decimal. They help students, hobbyists and anyone who works with bit patterns and wants quick, checkable answers from a plain text list.
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_ukWlzdmny2dgBH4VkmY62zKv45fjzpwrhASuX2DPeao)
-
-### ChatGPT Prompt for XAUUSD Trading: 12 Gold Prompts
-
-Twelve ready-to-paste prompts for ChatGPT, Claude or Gemini that help you understand gold (XAUUSD), prepare for each session, work through scenarios, size positions with simple math, and learn from your own trades. It is for beginner and intermediate traders who want a thinking partner and a structu
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_4i6FG0MObtjWdNXAqWBEkflXgEheD9AeBORJi1unMeO)
 
 ### Best AI Prompts to Swap Your Setting: Remove and Replace
 
