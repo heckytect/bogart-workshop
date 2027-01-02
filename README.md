@@ -1,10 +1,22 @@
 ## Products
 
+### AI Tools for Zoology: Species Profiles, Fieldwork, Exams
+
+Four Agent Skills that help an AI agent with everyday zoology work: writing careful species profiles, turning messy field notes into clean observation records, designing and checking animal studies, and building exam revision sets. They help zoology students, field assistants, teachers and keen natu
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_x9agicaoIiAGkWXhVCxisTrXVHmzv2bUVLGxo3jpz94)
+
 ### Zip Manifest Kit: Peek Inside Before Repacking
 
 Five small awk tools that turn an unzip -l listing into a clean manifest, then check it for the files an APK or mcpack needs, total it by folder and extension, and flag unsafe paths. They help anyone who has a zip and wants to rename, repack or burn it into another format without guessing what is in
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_HHIhQogE25LoIjMT6zyWDfzDJOJg5DSJDll1j2gla9Y)
+
+### Engagement Email Prompt Template: Nurture, Invite, Reconnect
+
+A specialist assistant that turns a few facts about your audience and goal into a ready-to-send engagement email, with subject line options, a clear call to action and a short follow-up. It covers nurture, event invitation, reconnect, onboarding, feedback and thank-you emails. It helps small busines
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dSyEC8D4DRaOOh4avtPbdGifQO2XxpJQ9365v2MYe15)
 
 ### AI Tool for Zerodha: Kite, Coin and Holdings Templates
 
@@ -671,12 +683,6 @@ Four Agent Skills that turn your AI agent into a careful helper for Cortex XSIAM
 Four Agent Skills that help an AI agent support people around X-rays, including skull and head X-rays. They cover questions to ask before an X-ray, plain-English explanations of report wording, organizing images and paperwork, and flashcards for radiography terms and views. They help patients, careg
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_FEvn3JORrubpReBAS5s7a9ArtXY02ZAihaGbG2jN3n2)
-
-### How to Use an X Pen: Grip, Pressure and Stroke Drills
-
-A printable guide to using a new X pen, whether it is a drawing-tablet pen or a writing pen. It covers identifying your pen, setting it up, the right grip, pressure and button settings, daily stroke drills and fixes for common problems. It helps first-time owners get comfortable in a week.
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6LpLvDNiR6mo3dtqW12Ym6x2fa72fPxhJULYr13fhxo)
 
 ### ChatGPT Prompt to Blur Behind a Subject: Portrait, Product
 
