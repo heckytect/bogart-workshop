@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Bathroom Remodel: Quotes and Scope
+
+A specialist assistant that helps you think through a bathroom remodel: define what you want, write a clear scope of work, compare contractor quotes, sequence the jobs in the right order, and prepare questions before you hire or buy. It helps homeowners and renters-with-permission who want to feel p
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_O82ND5XDCrT2EsPCCVo1ULk9aOXAxbUf8x2C41BxqFq)
+
 ### AI Prompts for Eyes: Realistic, Fantasy and Close-Up Looks
 
 Four Agent Skills that help your AI agent write detailed image prompts for eyes, repair common eye flaws in AI images, direct expression and gaze, and design eye makeup or fantasy eye looks. They help artists, designers, character creators, game masters and anyone who wants AI-generated eyes that lo
@@ -665,12 +671,6 @@ Six pages for measuring and recording height in centimetres: a growth log, a bir
 Four Agent Skills that turn a vague wish into tasteful, well-built AI prompts about women. They write elegant picture prompts for fictional women, design memorable heroine characters for stories and games, plan a personal glow-up look, and write sincere tributes to women you care about. They help ho
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_fJgQdHss8wgbfKrhvO5MBIUcVaf95tPL40rxI3Q7SYk)
-
-### ChatGPT Prompt X10 Think: Deeper Thinking Prompts
-
-Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that push the chatbot, and you, to think ten times bigger and more carefully about a goal, problem or decision. They help you generate more options, question your assumptions, spot risks early and choose with confidence. Useful for stude
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GfiHAuzAPhWcBDXaGRPjEPq4GeZTOwTPYt2dZ0uFxO1)
 
 ### How to Use ChatGPT for Bathroom Remodel: Scope and Quotes
 
