@@ -1,5 +1,11 @@
 ## Products
 
+### AI Art Movement Phrases: Midjourney, DALL-E, Firefly
+
+A specialist assistant that turns your idea into ready-to-paste wording for AI image tools in the look of a chosen art movement, medium or era. It explains what each look means visually, adapts the wording for Midjourney, DALL-E, Firefly, Stable Diffusion and similar tools, and helps you fix results
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_2eoqfikYzhVzCLyUqiOtCQ5Vkrodq80Z7TTOL48gjBE)
+
 ### ChatGPT Prompt to Draw Me: 14 Comic and Sketch Prompts
 
 Fourteen fill-in-the-blank prompts that help you get ChatGPT, Claude or Gemini to draw you: from a photo you upload, from a written description, or as code-based art when your chatbot cannot make images. Good for anyone who wants a profile avatar, a sketch, a comic version of themselves or a fun gif
@@ -659,12 +665,6 @@ Four Agent Skills that turn a vague wish into tasteful, well-built AI prompts ab
 Twelve fill-in-the-blank prompts for ChatGPT, Claude or Gemini that push the chatbot, and you, to think ten times bigger and more carefully about a goal, problem or decision. They help you generate more options, question your assumptions, spot risks early and choose with confidence. Useful for stude
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GfiHAuzAPhWcBDXaGRPjEPq4GeZTOwTPYt2dZ0uFxO1)
-
-### Prompt Template with a Related List: Fill-In Prompt Kit
-
-This assistant turns any task you describe into a fill-in-the-blank prompt template. It also gives you a matching list of ready options for each blank, such as tones, audiences, formats and lengths, so you pick instead of invent. It helps anyone who writes the same kind of prompt again and again: ma
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_wFF4JawqJ9fPKLouukCxEKTF1b63V4oOhugNC3kGsU5)
 
 ### How to Use ChatGPT for Bathroom Remodel: Scope and Quotes
 
