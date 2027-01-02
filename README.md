@@ -1,5 +1,11 @@
 ## Products
 
+### AI Prompts for Eyes: Realistic, Fantasy and Close-Up Looks
+
+Four Agent Skills that help your AI agent write detailed image prompts for eyes, repair common eye flaws in AI images, direct expression and gaze, and design eye makeup or fantasy eye looks. They help artists, designers, character creators, game masters and anyone who wants AI-generated eyes that lo
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_b9iAk3vG4vjYOihjMz6a4wS9o6nINyqzkXVjw2g5P6c)
+
 ### AI Art Movement Phrases: Midjourney, DALL-E, Firefly
 
 A specialist assistant that turns your idea into ready-to-paste wording for AI image tools in the look of a chosen art movement, medium or era. It explains what each look means visually, adapts the wording for Midjourney, DALL-E, Firefly, Stable Diffusion and similar tools, and helps you fix results
