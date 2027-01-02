@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT for Boys: Hobbies, Sports, Gaming, Friends
+
+A set of 14 fill-in prompts that boys (about 9 to 17) can use with ChatGPT, Claude or Gemini to find hobbies, improve at sports, design games, build projects, handle nerves and talk to friends and family. It also helps parents who want to set their son up with safe, useful ways to use an AI chatbot.
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TAEf6fK4WgM4prATlr6qXtL5eukQJobQVW8uO2BAWD0)
+
 ### How to Use ChatGPT for Blender: Modeling, Nodes, Python
 
 Four Agent Skills that turn your AI agent into a patient Blender helper. They give step-by-step instructions with menu paths, diagnose common problems like missing objects, pink textures and slow renders, write and review small Blender Python scripts, and plan a whole project from reference to final
@@ -659,12 +665,6 @@ Eight printable pages for following a World Cup: group standings tables for up t
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help women set realistic weight loss goals, build simple meals, fit movement into a busy life, handle cravings and stay steady. It is for adult women who want a kind, practical, non-extreme approach and a better conversation with 
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_g3xfWr3Qq7h83zFtfBnkQlmr4HJ6SvAVqr16a02mknK)
-
-### Wedding Seating Chart Sheets: Guests, Seats and RSVPs
-
-Six printed sheets to plan who sits where at a wedding reception: a guest tracker, a sit-together and keep-apart page, a chart for every table, a seat-by-seat sheet, a meal count for the caterer and a final checklist. It helps couples, parents and planners who want one clear place to sort out seatin
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6wUi3vBhL3HSKEMgEtskyfKYH8oYttG4YCqKY0ndBya)
 
 ### Prompt Templates for Amazon Bedrock: Variables and Tests
 
