@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for English Speaking: 14 Talk Prompts
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that turn a chatbot into a patient English speaking partner. They cover role-plays, gentle corrections, pronunciation help, vocabulary, interview rehearsal and a weekly plan. Made for English learners who want more speaking practice be
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_UFx83A8sEGpDPE0MDhcC8GMxuGpNjNAzefgJu4EWS8q)
+
 ### AI Tools for Zoology: Species Profiles, Fieldwork, Exams
 
 Four Agent Skills that help an AI agent with everyday zoology work: writing careful species profiles, turning messy field notes into clean observation records, designing and checking animal studies, and building exam revision sets. They help zoology students, field assistants, teachers and keen natu
