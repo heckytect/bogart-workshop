@@ -6,6 +6,12 @@ Seven printable pages for eating the Mediterranean way: a food group chart, a we
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_sdIXcjfDQQkbUFKGRAtsid3U01iZeUYXPSitQ19TRNM)
 
+### Best AI Tools for Zotero: Tags, Citations, Library Help
+
+Four Agent Skills that make your AI agent a careful helper for your Zotero library. They audit item metadata, design a tag and collection system, turn highlights into structured reading notes, and help you choose AI tools and plugins for Zotero with privacy in mind. They help students, researchers a
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_dGrNRV3LgnwP65SOn53hH1wPlRD3OvIATaekB4TXwsK)
+
 ### Kidney Diet Chart: Daily Intake, Labs and Meal Pages
 
 Eight printable pages for a kidney diet: your daily limits, a daily food and drink chart, a two-week salt and fluid chart, food lists, meal ideas, a lab record, a label checklist and appointment questions. It helps people with kidney problems and the family who cook for them. You fill in the numbers
@@ -713,12 +719,6 @@ Six pages for writing down and following your body measurements over time: a mon
 Four Agent Skills that turn your AI agent into a careful helper for Cortex XSIAM work: triage an alert or incident, draft and tune XQL queries, write clean case handoffs and closure notes, and plan automation playbooks. They help SOC staff, incident responders and security engineers who want consist
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eecBTqP6FIY3QyUztNEI66tHpz3Tki4d5z93C19yl2X)
-
-### Claude for X-Ray Basics: Plain-English Terms and Questions
-
-Four Agent Skills that help an AI agent support people around X-rays, including skull and head X-rays. They cover questions to ask before an X-ray, plain-English explanations of report wording, organizing images and paperwork, and flashcards for radiography terms and views. They help patients, careg
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_FEvn3JORrubpReBAS5s7a9ArtXY02ZAihaGbG2jN3n2)
 
 ### ChatGPT Prompt to Blur Behind a Subject: Portrait, Product
 

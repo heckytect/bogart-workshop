@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://bogart-workshop.duckdns.org/</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/medchartweek.html</loc></url>
+<url><loc>https://bogart-workshop.duckdns.org/p/zoteroaihelper.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/kidneydietchart.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/explaintopics.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/executepermsetprompts.html</loc></url>
@@ -120,7 +121,6 @@
 <url><loc>https://bogart-workshop.duckdns.org/p/bookrecapprompts.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/bodymeasurechart.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/xsiamprompts.html</loc></url>
-<url><loc>https://bogart-workshop.duckdns.org/p/xraybasics.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/blurbehindprompts.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/binhexkit.html</loc></url>
 <url><loc>https://bogart-workshop.duckdns.org/p/bgswapprompts.html</loc></url>
