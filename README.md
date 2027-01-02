@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template Extension: Add-On Blocks for Any Prompt
+
+Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you extend a basic prompt template with add-on blocks such as role, format, tone, limits, examples, clarifying questions and self-checks. Useful for anyone who reuses prompts for work, study or writing and wants them to give 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5WesidnNhvDpH1BwBHKTcgYaQbmKH6tjfNP230TpZcy)
+
 ### ChatGPT Zukunft: 14 Fragen für Karriere, Ziele, Leben
 
 14 fertige Vorlagen für ChatGPT, Claude oder Gemini, die helfen, über die eigene Zukunft klar nachzudenken: Zukunftsbilder, Szenarien, Karriere, Fähigkeiten, Entscheidungen und erste Schritte. Für Menschen, die vor einem Wendepunkt stehen oder ihre nächsten Jahre bewusster gestalten wollen. Die Vorl
