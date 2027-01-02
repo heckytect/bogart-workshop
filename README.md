@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Zwart Wit Foto: 14 Opdrachten voor Sfeer
+
+Veertien invulbare opdrachten voor ChatGPT, Claude of Gemini om betere zwart-witfoto's te maken: beoordelen of een scène geschikt is, foto's omzetten en bewerken, een fotoshoot plannen en zwart-witbeelden laten genereren. Voor hobbyfotografen, beginners en iedereen die meer sfeer en contrast uit zij
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_GcxFgea4p6VC2DNVjQbxfa8k34iOMh3pxzugy03lVfZ)
+
 ### Prompt Template Extension: Add-On Blocks for Any Prompt
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you extend a basic prompt template with add-on blocks such as role, format, tone, limits, examples, clarifying questions and self-checks. Useful for anyone who reuses prompts for work, study or writing and wants them to give 
@@ -635,12 +641,6 @@ Twelve ready-to-paste prompts that help you choose and use AI clipping tools to 
 Fourteen ready-to-paste chatbot prompts for people who deal with xrays: patients who want a report explained in plain words, students and technologists who want to learn and teach, and clinic staff weighing AI software. It supports learning, communication and planning. It does not diagnose or replac
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5iWCzqOKpW6vnkO7ChiPgppbLx1e31tLY6J8J4YuV5V)
-
-### AI Tool for XLS: Clean Data, Formulas and Sheet Merges
-
-Four Agent Skills that help your AI agent work with old XLS files: clean messy data, write and explain formulas that work in legacy files, merge and compare sheets, and check an XLS before converting it to a newer format. They help office workers, students and small business owners who still receive
-
-6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_bXnODJ1sQ8sKjnZch19uOCBvC6O8y0schs5IK2s4Ce2)
 
 ### ChatGPT Prompt to Be Unbiased: 12 Fair, Balanced Prompts
 
