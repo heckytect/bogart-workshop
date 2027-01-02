@@ -1,5 +1,11 @@
 ## Products
 
+### Daily Task Template: Priorities, Hours and Wrap-Up
+
+Seven printable pages for running your day on paper: a daily task page with priorities, an hour by hour schedule, a brain dump sorter, a waiting-on and carry-over page, a weekly repeat grid, a start and finish routine, and a weekly wrap-up. It helps students, workers, parents and anyone who wants on
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_voNptHifClJc6kuYIQn4nMWQXHyDNId8Z19XO3uto25)
+
 ### How to Use ChatGPT for Bathroom Remodel: Quotes and Scope
 
 A specialist assistant that helps you think through a bathroom remodel: define what you want, write a clear scope of work, compare contractor quotes, sequence the jobs in the right order, and prepare questions before you hire or buy. It helps homeowners and renters-with-permission who want to feel p
@@ -659,12 +665,6 @@ Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you w
 A ready-to-set-up assistant that turns a few answers about your business into tested prompts and drafts for every part of a website: page plans, wording, wireframe outlines, SEO basics, and a launch check. It helps small business owners, freelancers and first-time site builders who do not know what 
 
 7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_9Xouv30wcQ7PAA0D4ciBCW0ZXT9DZCAuJIJwh3oLVmZ)
-
-### Wall Height Chart in CM: Growth Log and Wall Marks
-
-Six pages for measuring and recording height in centimetres: a growth log, a birthday-by-birthday record, a centimetres to feet and inches table, a wall marks key, a checklist for hanging a height chart on the wall, and a checklist for measuring day. It helps parents, grandparents, teachers and anyo
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_xbdbwRR00AYcutkLXAhmkXkrGuEd3gJXJCKUv0gmuXJ)
 
 ### Best AI Prompts for Beautiful Women: Looks, Heroines, Glow
 
