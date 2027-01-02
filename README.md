@@ -1,5 +1,11 @@
 ## Products
 
+### Zip Manifest Kit: Peek Inside Before Repacking
+
+Five small awk tools that turn an unzip -l listing into a clean manifest, then check it for the files an APK or mcpack needs, total it by folder and extension, and flag unsafe paths. They help anyone who has a zip and wants to rename, repack or burn it into another format without guessing what is in
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_HHIhQogE25LoIjMT6zyWDfzDJOJg5DSJDll1j2gla9Y)
+
 ### AI Tool for Zerodha: Kite, Coin and Holdings Templates
 
 Twelve fill-in templates for ChatGPT, Claude or Gemini that help Zerodha users understand Kite terms, order types, charges, mutual funds on Coin, their own holdings and capital gains basics. They are for new and self-directed Indian investors who want plain explanations and better questions, not tip
@@ -671,12 +677,6 @@ Four Agent Skills that help an AI agent support people around X-rays, including 
 A printable guide to using a new X pen, whether it is a drawing-tablet pen or a writing pen. It covers identifying your pen, setting it up, the right grip, pressure and button settings, daily stroke drills and fixes for common problems. It helps first-time owners get comfortable in a week.
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_6LpLvDNiR6mo3dtqW12Ym6x2fa72fPxhJULYr13fhxo)
-
-### ChatGPT Prompt XML Tags: Structured Prompt Templates
-
-Twelve fill-in-the-blank prompts that use XML-style tags to keep instructions, background, examples and pasted text clearly separated when you talk to ChatGPT, Claude or Gemini. They help anyone who gets muddled, ignored or inconsistent answers from long prompts, including writers, students, markete
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_T8uxN1rus8EJ85bOzQurbsbDcz63fZQB76zkv3ReQal)
 
 ### ChatGPT Prompt to Blur Behind a Subject: Portrait, Product
 
