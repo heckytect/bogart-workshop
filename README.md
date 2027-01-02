@@ -1,5 +1,11 @@
 ## Products
 
+### Dremel Bit Guide Chart: Bits, Speeds and Materials
+
+Seven printable pages that show which rotary tool bit to use, at what speed, and on which material. The pack has a bit chart, a materials chart, a task finder, a pre-start checklist, a quick-fix page, a bit collection sheet and a test cut notes page. It helps hobbyists, crafters and home fixers choo
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Fszfu1oNHh6ePx20tSeEgQ9I1nyJKYHiLBpTm0X5CUP)
+
 ### ChatGPT Zwart Wit Foto: 14 Opdrachten voor Sfeer
 
 Veertien invulbare opdrachten voor ChatGPT, Claude of Gemini om betere zwart-witfoto's te maken: beoordelen of een scène geschikt is, foto's omzetten en bewerken, een fotoshoot plannen en zwart-witbeelden laten genereren. Voor hobbyfotografen, beginners en iedereen die meer sfeer en contrast uit zij
