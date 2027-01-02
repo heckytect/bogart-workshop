@@ -1,5 +1,11 @@
 ## Products
 
+### Yuan to Peso Money Exchange Tools
+
+Five small awk tools for anyone who has to turn Chinese yuan into pesos: clean up messy amounts, convert them at a rate you type in, work backwards from a peso target, compare exchange providers after flat fees, and total everything by label. It helps travellers, online buyers, students and small im
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_5jaRcqY4XiC2BSbphWhmun0ThVOE1Yrq7hHmx0eMOsP)
+
 ### Popular AI Tools Explained: Which One Suits You
 
 A specialist assistant that explains the main kinds of popular AI tools in plain words, such as chat assistants, AI search, image makers, writing aids, coding aids, transcription and translation. It asks what you want to get done, suggests the kind of tool that fits, and helps you try it safely. It 
@@ -665,12 +671,6 @@ Twelve fill-in-the-blank prompts that use XML-style tags to keep instructions, b
 Three Agent Skills that help you decide when the highest reasoning effort setting (often shown as xhigh) is worth using, write prompts that suit a slow, deep-thinking model, and check the answers you get back. They help ChatGPT users, Codex users and API users who want better results without wasting
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_HyZiqJPAAzME7gWvCFC23bQ4uGZeujNm1mAaq0ZDWEI)
-
-### AI Tools for Xero: Bank Rec, Invoice and Month-End Prompts
-
-A specialist assistant for people who use Xero to keep their small business books. It helps you work through bank reconciliation questions, chase late invoices, run a month-end routine, read your reports in plain English and tidy spreadsheet exports before import. It helps owners, office managers an
-
-5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_beZBkQUH5awI96ZnhTqRenFSSS5on1eVN5BI43xyIpf)
 
 ### ChatGPT Prompt to Blur Behind a Subject: Portrait, Product
 
