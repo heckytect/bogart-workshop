@@ -1,5 +1,11 @@
 ## Products
 
+### Dollar to Peso Rate Kit: Quotes, Margins, Payouts
+
+Five small awk tools for anyone sending or spending US dollars in the Philippines. They turn dollar amounts into pesos, rank provider quotes by what actually arrives, show the hidden margin against a mid-market rate, summarise a rate history, and work out how many dollars to send for a peso target. 
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_RZ2u00U6aMu4NXfxmfBKe71NhrmMMF57drCW521k0WW)
+
 ### Mediterranean Diet Chart: Weekly Servings, Menus, Shopping
 
 Seven printable pages for eating the Mediterranean way: a food group chart, a weekly servings tally, a weekly menu, a shopping list, a swap chart, a pantry checklist and a new recipe page. It helps beginners and busy families turn a general idea into a simple routine they can stick on the fridge.
