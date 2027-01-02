@@ -6,6 +6,12 @@ A printable cheat sheet for machine embroidery beginners who bought no-show or c
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_XenKPnZlWGB4Vo9pZvnk9rWgq65p14Ssz6M3d2y8zPb)
 
+### Diabetic Meal Chart: Starch and Sugar Grams Log
+
+Six printable pages: a chart of about 20 everyday foods with approximate carb grams, a daily meal log, a weekly plan, a label-reading log, a list of your own go-to meals, and a question list for your care team. It helps people with diabetes, and those who cook for them, keep track of the starch and 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_E1iGuuhAmY5SRBgQmeptZAeMFShzjKZ9t5tSW4Lwp1m)
+
 ### Cruise Ship Essentials: Bags, Cabin, Shore Trips, Tips
 
 Eight printable pages for getting ready for a cruise: a countdown list, a documents log, a bag and clothing list, a cabin items list, a port stop planner, a daily schedule, a spending log and a going-home list. It helps first-time and returning cruisers keep everything in one place on paper.
