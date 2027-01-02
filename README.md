@@ -1,5 +1,11 @@
 ## Products
 
+### Prompt Template for Software Engineer: Debug, Commit, Incident
+
+Four Agent Skills that give your AI agent reliable prompt templates for everyday engineering work: debugging a failing bug, writing commit messages and pull request descriptions, running incident notes and postmortems, and turning any repeated task into your own fill-in template. They help software 
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_I7HDzaE5tUnt7srp6kvA5G9nUt3s4nwCXaBro3RLIlc)
+
 ### ChatGPT Prompts for English Speaking: 14 Talk Prompts
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that turn a chatbot into a patient English speaking partner. They cover role-plays, gentle corrections, pronunciation help, vocabulary, interview rehearsal and a weekly plan. Made for English learners who want more speaking practice be
