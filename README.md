@@ -1,5 +1,11 @@
 ## Products
 
+### AI Tool for Zerodha: Kite, Coin and Holdings Templates
+
+Twelve fill-in templates for ChatGPT, Claude or Gemini that help Zerodha users understand Kite terms, order types, charges, mutual funds on Coin, their own holdings and capital gains basics. They are for new and self-directed Indian investors who want plain explanations and better questions, not tip
+
+4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_EGHgL98er2sUow641HG3hY881k2PON2gWW6WW3UWYZd)
+
 ### Yuan to Peso Money Exchange Tools
 
 Five small awk tools for anyone who has to turn Chinese yuan into pesos: clean up messy amounts, convert them at a rate you type in, work backwards from a peso target, compare exchange providers after flat fees, and total everything by label. It helps travellers, online buyers, students and small im
@@ -671,12 +677,6 @@ A printable guide to using a new X pen, whether it is a drawing-tablet pen or a 
 Twelve fill-in-the-blank prompts that use XML-style tags to keep instructions, background, examples and pasted text clearly separated when you talk to ChatGPT, Claude or Gemini. They help anyone who gets muddled, ignored or inconsistent answers from long prompts, including writers, students, markete
 
 4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_T8uxN1rus8EJ85bOzQurbsbDcz63fZQB76zkv3ReQal)
-
-### How to Use ChatGPT xhigh: Reasoning Effort Guide
-
-Three Agent Skills that help you decide when the highest reasoning effort setting (often shown as xhigh) is worth using, write prompts that suit a slow, deep-thinking model, and check the answers you get back. They help ChatGPT users, Codex users and API users who want better results without wasting
-
-4.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_HyZiqJPAAzME7gWvCFC23bQ4uGZeujNm1mAaq0ZDWEI)
 
 ### ChatGPT Prompt to Blur Behind a Subject: Portrait, Product
 
