@@ -6,6 +6,12 @@ A set of 14 fill-in prompts that boys (about 9 to 17) can use with ChatGPT, Clau
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_TAEf6fK4WgM4prATlr6qXtL5eukQJobQVW8uO2BAWD0)
 
+### Diabetes Food Log Template: Meals, Glucose, Snack Pages
+
+A fill-in food log for people managing diabetes. It has daily meal pages with a glucose reading before and after eating, a weekly pattern page, and a checklist for appointments. It helps people with type 1, type 2 or gestational diabetes, and their caregivers, spot which meals affect their numbers s
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_PepVCrvRxmTznEqOrSLYbPyyNY8fFjfzACoAQ1nx4fS)
+
 ### How to Use ChatGPT for Blender: Modeling, Nodes, Python
 
 Four Agent Skills that turn your AI agent into a patient Blender helper. They give step-by-step instructions with menu paths, diagnose common problems like missing objects, pink textures and slow renders, write and review small Blender Python scripts, and plan a whole project from reference to final
