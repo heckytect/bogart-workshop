@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompt to Draw Me: 14 Comic and Sketch Prompts
+
+Fourteen fill-in-the-blank prompts that help you get ChatGPT, Claude or Gemini to draw you: from a photo you upload, from a written description, or as code-based art when your chatbot cannot make images. Good for anyone who wants a profile avatar, a sketch, a comic version of themselves or a fun gif
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Ptzn0QvFN9feVi5kzMQZSs9XLiakRn4s2uAAN01SL5j)
+
 ### Salesforce Prompt Template Deployment: Sandbox Release Kit
 
 Three Agent Skills that help your AI agent write Salesforce prompt templates with clean merge fields, map every dependency before a release, and verify the template after it lands in the target org. They help admins, developers and consultants who move prompt templates from sandbox to a live org and
