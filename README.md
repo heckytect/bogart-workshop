@@ -1,5 +1,11 @@
 ## Products
 
+### How to Use ChatGPT for Blender: Modeling, Nodes, Python
+
+Four Agent Skills that turn your AI agent into a patient Blender helper. They give step-by-step instructions with menu paths, diagnose common problems like missing objects, pink textures and slow renders, write and review small Blender Python scripts, and plan a whole project from reference to final
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_bkSeWwR1c1ZFU6Bx14SQMemuowHLVRxflBqqH28rDf6)
+
 ### Degrees to Radians: Angle Math Pocket Tools
 
 Five small command-line tools that convert angles between degrees and radians, write common angles as fractions of pi, wrap angles into a standard range, and turn decimal degrees into degrees, minutes and seconds. They help students, programmers and makers who work with angles and want quick, checka
@@ -665,12 +671,6 @@ Six printed sheets to plan who sits where at a wedding reception: a guest tracke
 A specialist assistant that helps you write, structure and test reusable prompt templates for Amazon Bedrock. It turns a rough task into a template with {{variables}}, a system prompt, output rules and test cases, adapted to Claude, Titan, Llama, Mistral and Nova style models. It helps developers, a
 
 5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eWXuKS08jNgDvjwgj75I3Wzy3e0s7wl1zuC3R4ek5im)
-
-### ChatGPT Prompts for Wedding Invitations: 14 Invite Prompts
-
-Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you write wedding invitations, save-the-dates, RSVP cards, dress code lines and polite notices for tricky situations. It is for couples, parents and friends who are staring at a blank card and want clear, warm wording in the 
-
-3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_MnCwvRTIFGKu36ET7DmDjh3b6QpGAw80XeIxy2sgQpA)
 
 ### Best AI Prompts for Beautiful Women: Looks, Heroines, Glow
 
