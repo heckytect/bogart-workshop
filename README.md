@@ -1,5 +1,11 @@
 ## Products
 
+### Diaper Chart for Infants and Toddlers: Daily Diaper Log
+
+Seven printable pages for recording diaper changes in a home or small group setting: a daily log, a weekly count, a supply tracker, a parent report slip, a station cleaning checklist, a potty training log and a rash watch log. It helps home providers, nannies, small centre staff and parents who shar
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_hEE7lBNDg9xD5NR4jEJN1jUeqKcDPbEcY6INl0LVncp)
+
 ### How to Use Mesh Stabilizer in Embroidery: Cheat Sheet
 
 A printable cheat sheet for machine embroidery beginners who bought no-show or cut-away mesh stabilizer and are not sure how to use it. It covers when to choose mesh, how to hoop and fuse it, how to trim it, what goes wrong, and a log to record your results.
