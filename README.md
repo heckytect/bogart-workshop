@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Zukunft: 14 Fragen für Karriere, Ziele, Leben
+
+14 fertige Vorlagen für ChatGPT, Claude oder Gemini, die helfen, über die eigene Zukunft klar nachzudenken: Zukunftsbilder, Szenarien, Karriere, Fähigkeiten, Entscheidungen und erste Schritte. Für Menschen, die vor einem Wendepunkt stehen oder ihre nächsten Jahre bewusster gestalten wollen. Die Vorl
+
+3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_sPw4qjc0874NNngZQdlkt5YiNOZKbSTwq6Xu04A1CdK)
+
 ### Dollar to Peso Rate Kit: Quotes, Margins, Payouts
 
 Five small awk tools for anyone sending or spending US dollars in the Philippines. They turn dollar amounts into pesos, rank provider quotes by what actually arrives, show the hidden margin against a mid-market rate, summarise a rate history, and work out how many dollars to send for a peso target. 
@@ -719,12 +725,6 @@ Four Agent Skills that turn ChatGPT-style book summary prompts into a reliable w
 Six pages for writing down and following your body measurements over time: a monthly chart, a how-to-measure checklist, a starting point and goal chart, a weekly weight and waist page, a clothes fit page and a monthly check-in list. It helps anyone who wants a simple paper record of changes for fitn
 
 3.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_mBhRbCFdF7V59rh75ju3ITXHcQssNRHpBOrrS3taVml)
-
-### AI Prompts for XSIAM: Alert Triage, XQL Queries, Case Handoffs
-
-Four Agent Skills that turn your AI agent into a careful helper for Cortex XSIAM work: triage an alert or incident, draft and tune XQL queries, write clean case handoffs and closure notes, and plan automation playbooks. They help SOC staff, incident responders and security engineers who want consist
-
-7.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_eecBTqP6FIY3QyUztNEI66tHpz3Tki4d5z93C19yl2X)
 
 ### ChatGPT Prompt to Blur Behind a Subject: Portrait, Product
 
