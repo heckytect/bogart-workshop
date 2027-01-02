@@ -1,5 +1,11 @@
 ## Products
 
+### ChatGPT Prompts for Ecommerce Website: 15 Store Prompts
+
+Fifteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you plan, write and improve an online store website. They cover store positioning, site structure, homepage, product and category pages, policies, FAQs, emails, checkout review and a launch checklist. Good for new store owners
+
+5.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_MdjycmE7JTNKtYGBGD5FsCxhEr0cYL6orRP3h2FqJdR)
+
 ### DOCX to PDF: Queue, Names and Verify Tools
 
 Five small awk tools that prepare and verify a batch DOCX to PDF conversion from a plain file listing. They pick out the real Word files, flag risky file names, find name collisions, print ready-to-run LibreOffice commands, and afterwards show which files still have no PDF. They help anyone converti
