@@ -1,5 +1,11 @@
 ## Products
 
+### Kidney Diet Chart: Daily Intake, Labs and Meal Pages
+
+Eight printable pages for a kidney diet: your daily limits, a daily food and drink chart, a two-week salt and fluid chart, food lists, meal ideas, a lab record, a label checklist and appointment questions. It helps people with kidney problems and the family who cook for them. You fill in the numbers
+
+6.00 USD - [Get it on Polar](https://buy.polar.sh/polar_cl_Do4hnVKmEU68F2mEBLQVZ3PbDGpvcJsIIGm1s1slz0S)
+
 ### ChatGPT Prompts for Explaining Topics: 14 Simple Prompts
 
 Fourteen fill-in-the-blank prompts for ChatGPT, Claude or Gemini that help you get clear explanations of any topic, or explain one to someone else. They suit curious learners, parents, teachers, and anyone who has to make a complex idea understandable.
